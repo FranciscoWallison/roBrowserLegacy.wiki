@@ -2,7 +2,7 @@
 
 =====================
 
-## 0x64
+## 0x64 PACKET_CA_LOGIN
 --------------------------
 
     struct PACKET_CA_LOGIN {
@@ -13,7 +13,7 @@
      /* this+0x36 */ unsigned char clienttype
     }
 
-## 0x65
+## 0x65 PACKET_CH_ENTER
 --------------------------
 
     struct PACKET_CH_ENTER {
@@ -25,7 +25,7 @@
      /* this+0x10 */ unsigned char Sex
     }
 
-## 0x66
+## 0x66 PACKET_CH_SELECT_CHAR
 --------------------------
 
     struct PACKET_CH_SELECT_CHAR {
@@ -33,7 +33,7 @@
      /* this+0x2 */ unsigned char CharNum
     }
 
-## 0x67
+## 0x67 PACKET_CH_MAKE_CHAR
 --------------------------
 
     struct PACKET_CH_MAKE_CHAR {
@@ -50,7 +50,7 @@
      /* this+0x23 */ short head
     }
 
-## 0x68
+## 0x68 PACKET_CH_DELETE_CHAR
 --------------------------
 
     struct PACKET_CH_DELETE_CHAR {
@@ -59,7 +59,7 @@
      /* this+0x6 */ char key[40]
     }
 
-## 0x69
+## 0x69 PACKET_AC_ACCEPT_LOGIN
 --------------------------
 
     struct PACKET_AC_ACCEPT_LOGIN {
@@ -71,7 +71,9 @@
      /* this+0x10 */ unsigned long lastLoginIP
      /* this+0x14 */ char lastLoginTime[26]
      /* this+0x2e */ unsigned char Sex
-     /* this+0x2f */ struct SERVER_ADDR ServerList[...] { // Size 32
+     /* this+0x2f */ struct SERVER_ADDR ServerList[...] 
+     { 
+        // Size 32
        /* this+0x0 */ unsigned long ip
        /* this+0x4 */ short port
        /* this+0x6 */ unsigned char name[20]
@@ -81,7 +83,7 @@
      }
     }
 
-## 0x6a
+## 0x6a PACKET_AC_REFUSE_LOGIN
 --------------------------
 
     struct PACKET_AC_REFUSE_LOGIN {
@@ -90,7 +92,7 @@
      /* this+0x3 */ char blockDate[20]
     }
 
-## 0x6b
+## 0x6b PACKET_HC_ACCEPT_ENTER_NEO_UNION
 --------------------------
 
     struct PACKET_HC_ACCEPT_ENTER_NEO_UNION {
@@ -104,7 +106,9 @@
      /* this+0xc */ unsigned long time1
      /* this+0x10 */ unsigned long time2
      /* this+0x14 */ char dummy2_endbilling[7]
-     /* this+0x1b */ struct CHARACTER_INFO_NEO_UNION charInfo[...] { // Size 144
+     /* this+0x1b */ struct CHARACTER_INFO_NEO_UNION charInfo[...] 
+     { 
+        // Size 144
        /* this+0x0 */ unsigned long GID
        /* this+0x4 */ int exp
        /* this+0x8 */ int money
@@ -150,7 +154,7 @@
      }
     }
 
-## 0x6c
+## 0x6c PACKET_HC_REFUSE_ENTER
 --------------------------
 
     struct PACKET_HC_REFUSE_ENTER {
@@ -158,7 +162,7 @@
      /* this+0x2 */ unsigned char ErrorCode
     }
 
-## 0x6d
+## 0x6d PACKET_HC_ACCEPT_MAKECHAR_NEO_UNION
 --------------------------
 
     struct PACKET_HC_ACCEPT_MAKECHAR_NEO_UNION {
@@ -204,7 +208,7 @@
      }
     }
 
-## 0x6e
+## 0x6e PACKET_HC_REFUSE_MAKECHAR
 --------------------------
 
     struct PACKET_HC_REFUSE_MAKECHAR {
@@ -212,14 +216,14 @@
      /* this+0x2 */ unsigned char ErrorCode
     }
 
-## 0x6f
+## 0x6f PACKET_HC_ACCEPT_DELETECHAR
 --------------------------
 
     struct PACKET_HC_ACCEPT_DELETECHAR {
      /* this+0x0 */ short PacketType
     }
 
-## 0x70
+## 0x70 PACKET_HC_REFUSE_DELETECHAR
 --------------------------
 
     struct PACKET_HC_REFUSE_DELETECHAR {
@@ -227,7 +231,7 @@
      /* this+0x2 */ unsigned char ErrorCode
     }
 
-## 0x71
+## 0x71 PACKET_HC_NOTIFY_ZONESVR
 --------------------------
 
     struct PACKET_HC_NOTIFY_ZONESVR {
@@ -240,7 +244,7 @@
      }
     }
 
-## 0x72
+## 0x72 PACKET_CZ_ENTER
 --------------------------
 
     struct PACKET_CZ_ENTER {
@@ -252,7 +256,7 @@
      /* this+0x12 */ unsigned char Sex
     }
 
-## 0x73
+## 0x73 PACKET_ZC_ACCEPT_ENTER
 --------------------------
 
     struct PACKET_ZC_ACCEPT_ENTER {
@@ -263,7 +267,7 @@
      /* this+0xa */ unsigned char ySize
     }
 
-## 0x74
+## 0x74 PACKET_ZC_REFUSE_ENTER
 --------------------------
 
     struct PACKET_ZC_REFUSE_ENTER {
@@ -271,7 +275,7 @@
      /* this+0x2 */ unsigned char ErrorCode
     }
 
-## 0x75
+## 0x75 PACKET_ZC_NOTIFY_INITCHAR
 --------------------------
 
     struct PACKET_ZC_NOTIFY_INITCHAR {
@@ -282,7 +286,7 @@
      /* this+0xa */ unsigned char Item
     }
 
-## 0x76
+## 0x76 PACKET_ZC_NOTIFY_UPDATECHAR
 --------------------------
 
     struct PACKET_ZC_NOTIFY_UPDATECHAR {
@@ -292,7 +296,7 @@
      /* this+0x8 */ unsigned char Item
     }
 
-## 0x77
+## 0x77 PACKET_ZC_NOTIFY_UPDATEPLAYER
 --------------------------
 
     struct PACKET_ZC_NOTIFY_UPDATEPLAYER {
@@ -301,7 +305,7 @@
      /* this+0x4 */ unsigned char Item
     }
 
-## 0x78
+## 0x78 PACKET_ZC_NOTIFY_STANDENTRY
 --------------------------
 
     struct PACKET_ZC_NOTIFY_STANDENTRY {
@@ -335,7 +339,7 @@
      /* this+0x35 */ short clevel
     }
 
-## 0x79
+## 0x79 PACKET_ZC_NOTIFY_NEWENTRY
 --------------------------
 
     struct PACKET_ZC_NOTIFY_NEWENTRY {
@@ -367,7 +371,7 @@
      /* this+0x33 */ short clevel
     }
 
-## 0x7a
+## 0x7a PACKET_ZC_NOTIFY_ACTENTRY
 --------------------------
 
     struct PACKET_ZC_NOTIFY_ACTENTRY {
@@ -401,7 +405,7 @@
      /* this+0x38 */ short clevel
     }
 
-## 0x7b
+## 0x7b PACKET_ZC_NOTIFY_MOVEENTRY
 --------------------------
 
     struct PACKET_ZC_NOTIFY_MOVEENTRY {
@@ -434,7 +438,7 @@
      /* this+0x3a */ short clevel
     }
 
-## 0x7c
+## 0x7c PACKET_ZC_NOTIFY_STANDENTRY_NPC
 --------------------------
 
     struct PACKET_ZC_NOTIFY_STANDENTRY_NPC {
@@ -462,14 +466,14 @@
      /* this+0x29 */ unsigned char ySize
     }
 
-## 0x7d
+## 0x7d PACKET_CZ_NOTIFY_ACTORINIT
 --------------------------
 
     struct PACKET_CZ_NOTIFY_ACTORINIT {
      /* this+0x0 */ short PacketType
     }
 
-## 0x7e
+## 0x7e PACKET_CZ_REQUEST_TIME
 --------------------------
 
     struct PACKET_CZ_REQUEST_TIME {
@@ -477,7 +481,7 @@
      /* this+0x2 */ unsigned long clientTime
     }
 
-## 0x7f
+## 0x7f PACKET_ZC_NOTIFY_TIME
 --------------------------
 
     struct PACKET_ZC_NOTIFY_TIME {
@@ -485,7 +489,7 @@
      /* this+0x2 */ unsigned long time
     }
 
-## 0x80
+## 0x80 PACKET_ZC_NOTIFY_VANISH
 --------------------------
 
     struct PACKET_ZC_NOTIFY_VANISH {
@@ -494,7 +498,7 @@
      /* this+0x6 */ unsigned char type
     }
 
-## 0x81
+## 0x81 PACKET_SC_NOTIFY_BAN
 --------------------------
 
     struct PACKET_SC_NOTIFY_BAN {
@@ -502,28 +506,28 @@
      /* this+0x2 */ unsigned char ErrorCode
     }
 
-## 0x82
+## 0x82 PACKET_CZ_REQUEST_QUIT
 --------------------------
 
     struct PACKET_CZ_REQUEST_QUIT {
      /* this+0x0 */ short PacketType
     }
 
-## 0x83
+## 0x83 PACKET_ZC_ACCEPT_QUIT
 --------------------------
 
     struct PACKET_ZC_ACCEPT_QUIT {
      /* this+0x0 */ short PacketType
     }
 
-## 0x84
+## 0x84 PACKET_ZC_REFUSE_QUIT
 --------------------------
 
     struct PACKET_ZC_REFUSE_QUIT {
      /* this+0x0 */ short PacketType
     }
 
-## 0x85
+## 0x85 PACKET_CZ_REQUEST_MOVE
 --------------------------
 
     struct PACKET_CZ_REQUEST_MOVE {
@@ -531,7 +535,7 @@
      /* this+0x2 */ unsigned char dest[3]
     }
 
-## 0x86
+## 0x86 PACKET_ZC_NOTIFY_MOVE
 --------------------------
 
     struct PACKET_ZC_NOTIFY_MOVE {
@@ -541,7 +545,7 @@
      /* this+0xc */ unsigned long moveStartTime
     }
 
-## 0x87
+## 0x87 PACKET_ZC_NOTIFY_PLAYERMOVE
 --------------------------
 
     struct PACKET_ZC_NOTIFY_PLAYERMOVE {
@@ -550,7 +554,7 @@
      /* this+0x6 */ unsigned char MoveData[6]
     }
 
-## 0x88
+## 0x88 PACKET_ZC_STOPMOVE
 --------------------------
 
     struct PACKET_ZC_STOPMOVE {
@@ -560,7 +564,7 @@
      /* this+0x8 */ short yPos
     }
 
-## 0x89
+## 0x89 PACKET_CZ_REQUEST_ACT
 --------------------------
 
     struct PACKET_CZ_REQUEST_ACT {
@@ -569,7 +573,7 @@
      /* this+0x6 */ unsigned char action
     }
 
-## 0x8a
+## 0x8a PACKET_ZC_NOTIFY_ACT
 --------------------------
 
     struct PACKET_ZC_NOTIFY_ACT {
@@ -585,7 +589,7 @@
      /* this+0x1b */ short leftDamage
     }
 
-## 0x8b
+## 0x8b PACKET_ZC_NOTIFY_ACT_POSITION
 --------------------------
 
     struct PACKET_ZC_NOTIFY_ACT_POSITION {
@@ -600,7 +604,7 @@
      /* this+0x16 */ unsigned char action
     }
 
-## 0x8c
+## 0x8c PACKET_CZ_REQUEST_CHAT
 --------------------------
 
     struct PACKET_CZ_REQUEST_CHAT {
@@ -609,7 +613,7 @@
      /* this+0x4 */ char msg[...]
     }
 
-## 0x8d
+## 0x8d PACKET_ZC_NOTIFY_CHAT
 --------------------------
 
     struct PACKET_ZC_NOTIFY_CHAT {
@@ -619,7 +623,7 @@
      /* this+0x8 */ char msg[...]
     }
 
-## 0x8e
+## 0x8e PACKET_ZC_NOTIFY_PLAYERCHAT
 --------------------------
 
     struct PACKET_ZC_NOTIFY_PLAYERCHAT {
@@ -628,7 +632,7 @@
      /* this+0x4 */ char msg[...]
     }
 
-## 0x8f
+## 0x8f PACKET_SERVER_ENTRY_ACK
 --------------------------
 
     struct PACKET_SERVER_ENTRY_ACK {
@@ -636,7 +640,7 @@
      /* this+0x2 */ int AID
     }
 
-## 0x90
+## 0x90 PACKET_CZ_CONTACTNPC
 --------------------------
 
     struct PACKET_CZ_CONTACTNPC {
@@ -645,7 +649,7 @@
      /* this+0x6 */ unsigned char type
     }
 
-## 0x91
+## 0x91 PACKET_ZC_NPCACK_MAPMOVE
 --------------------------
 
     struct PACKET_ZC_NPCACK_MAPMOVE {
@@ -655,7 +659,7 @@
      /* this+0x14 */ short yPos
     }
 
-## 0x92
+## 0x92 PACKET_ZC_NPCACK_SERVERMOVE
 --------------------------
 
     struct PACKET_ZC_NPCACK_SERVERMOVE {
@@ -669,14 +673,14 @@
      }
     }
 
-## 0x93
+## 0x93 PACKET_ZC_NPCACK_ENABLE
 --------------------------
 
     struct PACKET_ZC_NPCACK_ENABLE {
      /* this+0x0 */ short PacketType
     }
 
-## 0x94
+## 0x94 PACKET_CZ_REQNAME
 --------------------------
 
     struct PACKET_CZ_REQNAME {
@@ -684,7 +688,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x95
+## 0x95 PACKET_ZC_ACK_REQNAME
 --------------------------
 
     struct PACKET_ZC_ACK_REQNAME {
@@ -693,7 +697,7 @@
      /* this+0x6 */ char CName[24]
     }
 
-## 0x96
+## 0x96 PACKET_CZ_WHISPER
 --------------------------
 
     struct PACKET_CZ_WHISPER {
@@ -703,7 +707,7 @@
      /* this+0x2c */ char msg[...]
     }
 
-## 0x97
+## 0x97 PACKET_ZC_WHISPER
 --------------------------
 
     struct PACKET_ZC_WHISPER {
@@ -713,7 +717,7 @@
      /* this+0x2c */ char msg[...]
     }
 
-## 0x98
+## 0x98 PACKET_ZC_ACK_WHISPER
 --------------------------
 
     struct PACKET_ZC_ACK_WHISPER {
@@ -721,7 +725,7 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0x99
+## 0x99 PACKET_CZ_BROADCAST
 --------------------------
 
     struct PACKET_CZ_BROADCAST {
@@ -730,7 +734,7 @@
      /* this+0x4 */ char msg[...]
     }
 
-## 0x9a
+## 0x9a PACKET_ZC_BROADCAST
 --------------------------
 
     struct PACKET_ZC_BROADCAST {
@@ -739,7 +743,7 @@
      /* this+0x4 */ char msg[...]
     }
 
-## 0x9b
+## 0x9b PACKET_CZ_CHANGE_DIRECTION
 --------------------------
 
     struct PACKET_CZ_CHANGE_DIRECTION {
@@ -748,7 +752,7 @@
      /* this+0x4 */ unsigned char dir
     }
 
-## 0x9c
+## 0x9c PACKET_ZC_CHANGE_DIRECTION
 --------------------------
 
     struct PACKET_ZC_CHANGE_DIRECTION {
@@ -758,7 +762,7 @@
      /* this+0x8 */ unsigned char dir
     }
 
-## 0x9d
+## 0x9d PACKET_ZC_ITEM_ENTRY
 --------------------------
 
     struct PACKET_ZC_ITEM_ENTRY {
@@ -773,7 +777,7 @@
      /* this+0x10 */ unsigned char subY
     }
 
-## 0x9e
+## 0x9e PACKET_ZC_ITEM_FALL_ENTRY
 --------------------------
 
     struct PACKET_ZC_ITEM_FALL_ENTRY {
@@ -788,7 +792,7 @@
      /* this+0xf */ short count
     }
 
-## 0x9f
+## 0x9f PACKET_CZ_ITEM_PICKUP
 --------------------------
 
     struct PACKET_CZ_ITEM_PICKUP {
@@ -796,7 +800,7 @@
      /* this+0x2 */ unsigned long ITAID
     }
 
-## 0xa0
+## 0xa0 PACKET_ZC_ITEM_PICKUP_ACK
 --------------------------
 
     struct PACKET_ZC_ITEM_PICKUP_ACK {
@@ -818,7 +822,7 @@
      /* this+0x16 */ unsigned char result
     }
 
-## 0xa1
+## 0xa1 PACKET_ZC_ITEM_DISAPPEAR
 --------------------------
 
     struct PACKET_ZC_ITEM_DISAPPEAR {
@@ -826,7 +830,7 @@
      /* this+0x2 */ unsigned long ITAID
     }
 
-## 0xa2
+## 0xa2 PACKET_CZ_ITEM_THROW
 --------------------------
 
     struct PACKET_CZ_ITEM_THROW {
@@ -835,13 +839,15 @@
      /* this+0x4 */ short count
     }
 
-## 0xa3
+## 0xa3 PACKET_ZC_NORMAL_ITEMLIST
 --------------------------
 
     struct PACKET_ZC_NORMAL_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct NORMALITEM_EXTRAINFO itemInfo[...] { // Size 10
+     /* this+0x4 */ struct NORMALITEM_EXTRAINFO itemInfo[...] 
+     { 
+        // Size 10
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -851,13 +857,15 @@
      }
     }
 
-## 0xa4
+## 0xa4 PACKET_ZC_EQUIPMENT_ITEMLIST
 --------------------------
 
     struct PACKET_ZC_EQUIPMENT_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO itemInfo[...] { // Size 20
+     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO itemInfo[...] 
+     { 
+        // Size 20
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -875,13 +883,15 @@
      }
     }
 
-## 0xa5
+## 0xa5 PACKET_ZC_STORE_NORMAL_ITEMLIST
 --------------------------
 
     struct PACKET_ZC_STORE_NORMAL_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct NORMALITEM_EXTRAINFO itemInfo[...] { // Size 10
+     /* this+0x4 */ struct NORMALITEM_EXTRAINFO itemInfo[...] 
+     { 
+        // Size 10
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -891,13 +901,15 @@
      }
     }
 
-## 0xa6
+## 0xa6 PACKET_ZC_STORE_EQUIPMENT_ITEMLIST
 --------------------------
 
     struct PACKET_ZC_STORE_EQUIPMENT_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO itemInfo[...] { // Size 20
+     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO itemInfo[...] 
+     { 
+        // Size 20
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -915,7 +927,7 @@
      }
     }
 
-## 0xa7
+## 0xa7 PACKET_CZ_USE_ITEM
 --------------------------
 
     struct PACKET_CZ_USE_ITEM {
@@ -924,7 +936,7 @@
      /* this+0x4 */ unsigned long AID
     }
 
-## 0xa8
+## 0xa8 PACKET_ZC_USE_ITEM_ACK
 --------------------------
 
     struct PACKET_ZC_USE_ITEM_ACK {
@@ -934,7 +946,7 @@
      /* this+0x6 */ bool result
     }
 
-## 0xa9
+## 0xa9 PACKET_CZ_REQ_WEAR_EQUIP
 --------------------------
 
     struct PACKET_CZ_REQ_WEAR_EQUIP {
@@ -943,7 +955,7 @@
      /* this+0x4 */ unsigned short wearLocation
     }
 
-## 0xaa
+## 0xaa PACKET_ZC_REQ_WEAR_EQUIP_ACK
 --------------------------
 
     struct PACKET_ZC_REQ_WEAR_EQUIP_ACK {
@@ -953,7 +965,7 @@
      /* this+0x6 */ unsigned char result
     }
 
-## 0xab
+## 0xab PACKET_CZ_REQ_TAKEOFF_EQUIP
 --------------------------
 
     struct PACKET_CZ_REQ_TAKEOFF_EQUIP {
@@ -961,7 +973,7 @@
      /* this+0x2 */ unsigned short index
     }
 
-## 0xac
+## 0xac PACKET_ZC_REQ_TAKEOFF_EQUIP_ACK
 --------------------------
 
     struct PACKET_ZC_REQ_TAKEOFF_EQUIP_ACK {
@@ -971,7 +983,7 @@
      /* this+0x6 */ bool result
     }
 
-## 0xaf
+## 0xaf PACKET_ZC_ITEM_THROW_ACK
 --------------------------
 
     struct PACKET_ZC_ITEM_THROW_ACK {
@@ -980,7 +992,7 @@
      /* this+0x4 */ short count
     }
 
-## 0xb0
+## 0xb0 PACKET_ZC_PAR_CHANGE
 --------------------------
 
     struct PACKET_ZC_PAR_CHANGE {
@@ -989,7 +1001,7 @@
      /* this+0x4 */ int count
     }
 
-## 0xb1
+## 0xb1 PACKET_ZC_LONGPAR_CHANGE
 --------------------------
 
     struct PACKET_ZC_LONGPAR_CHANGE {
@@ -998,7 +1010,7 @@
      /* this+0x4 */ int amount
     }
 
-## 0xb2
+## 0xb2 PACKET_CZ_RESTART
 --------------------------
 
     struct PACKET_CZ_RESTART {
@@ -1006,7 +1018,7 @@
      /* this+0x2 */ unsigned char type
     }
 
-## 0xb3
+## 0xb3 PACKET_ZC_RESTART_ACK
 --------------------------
 
     struct PACKET_ZC_RESTART_ACK {
@@ -1014,7 +1026,7 @@
      /* this+0x2 */ unsigned char type
     }
 
-## 0xb4
+## 0xb4 PACKET_ZC_SAY_DIALOG
 --------------------------
 
     struct PACKET_ZC_SAY_DIALOG {
@@ -1024,7 +1036,7 @@
      /* this+0x8 */ char msg[...]
     }
 
-## 0xb5
+## 0xb5 PACKET_ZC_WAIT_DIALOG
 --------------------------
 
     struct PACKET_ZC_WAIT_DIALOG {
@@ -1032,7 +1044,7 @@
      /* this+0x2 */ unsigned long NAID
     }
 
-## 0xb6
+## 0xb6 PACKET_ZC_CLOSE_DIALOG
 --------------------------
 
     struct PACKET_ZC_CLOSE_DIALOG {
@@ -1040,7 +1052,7 @@
      /* this+0x2 */ unsigned long NAID
     }
 
-## 0xb7
+## 0xb7 PACKET_ZC_MENU_LIST
 --------------------------
 
     struct PACKET_ZC_MENU_LIST {
@@ -1050,7 +1062,7 @@
      /* this+0x8 */ char msg[...]
     }
 
-## 0xb8
+## 0xb8 PACKET_CZ_CHOOSE_MENU
 --------------------------
 
     struct PACKET_CZ_CHOOSE_MENU {
@@ -1059,7 +1071,7 @@
      /* this+0x6 */ unsigned char num
     }
 
-## 0xb9
+## 0xb9 PACKET_CZ_REQ_NEXT_SCRIPT
 --------------------------
 
     struct PACKET_CZ_REQ_NEXT_SCRIPT {
@@ -1067,14 +1079,14 @@
      /* this+0x2 */ unsigned long NAID
     }
 
-## 0xba
+## 0xba PACKET_CZ_REQ_STATUS
 --------------------------
 
     struct PACKET_CZ_REQ_STATUS {
      /* this+0x0 */ short PacketType
     }
 
-## 0xbb
+## 0xbb PACKET_CZ_STATUS_CHANGE
 --------------------------
 
     struct PACKET_CZ_STATUS_CHANGE {
@@ -1083,7 +1095,7 @@
      /* this+0x4 */ unsigned char changeAmount
     }
 
-## 0xbc
+## 0xbc PACKET_ZC_STATUS_CHANGE_ACK
 --------------------------
 
     struct PACKET_ZC_STATUS_CHANGE_ACK {
@@ -1093,7 +1105,7 @@
      /* this+0x5 */ unsigned char value
     }
 
-## 0xbd
+## 0xbd PACKET_ZC_STATUS
 --------------------------
 
     struct PACKET_ZC_STATUS {
@@ -1127,7 +1139,7 @@
      /* this+0x2a */ short plusASPD
     }
 
-## 0xbe
+## 0xbe PACKET_ZC_STATUS_CHANGE
 --------------------------
 
     struct PACKET_ZC_STATUS_CHANGE {
@@ -1136,7 +1148,7 @@
      /* this+0x4 */ unsigned char value
     }
 
-## 0xbf
+## 0xbf PACKET_CZ_REQ_EMOTION
 --------------------------
 
     struct PACKET_CZ_REQ_EMOTION {
@@ -1144,7 +1156,7 @@
      /* this+0x2 */ unsigned char type
     }
 
-## 0xc0
+## 0xc0 PACKET_ZC_EMOTION
 --------------------------
 
     struct PACKET_ZC_EMOTION {
@@ -1153,14 +1165,14 @@
      /* this+0x6 */ unsigned char type
     }
 
-## 0xc1
+## 0xc1 PACKET_CZ_REQ_USER_COUNT
 --------------------------
 
     struct PACKET_CZ_REQ_USER_COUNT {
      /* this+0x0 */ short PacketType
     }
 
-## 0xc2
+## 0xc2 PACKET_ZC_USER_COUNT
 --------------------------
 
     struct PACKET_ZC_USER_COUNT {
@@ -1168,7 +1180,7 @@
      /* this+0x2 */ int count
     }
 
-## 0xc3
+## 0xc3 PACKET_ZC_SPRITE_CHANGE
 --------------------------
 
     struct PACKET_ZC_SPRITE_CHANGE {
@@ -1178,7 +1190,7 @@
      /* this+0x7 */ unsigned char value
     }
 
-## 0xc4
+## 0xc4 PACKET_ZC_SELECT_DEALTYPE
 --------------------------
 
     struct PACKET_ZC_SELECT_DEALTYPE {
@@ -1186,7 +1198,7 @@
      /* this+0x2 */ unsigned long NAID
     }
 
-## 0xc5
+## 0xc5 PACKET_CZ_ACK_SELECT_DEALTYPE
 --------------------------
 
     struct PACKET_CZ_ACK_SELECT_DEALTYPE {
@@ -1195,13 +1207,15 @@
      /* this+0x6 */ unsigned char type
     }
 
-## 0xc6
+## 0xc6 PACKET_ZC_PC_PURCHASE_ITEMLIST
 --------------------------
 
     struct PACKET_ZC_PC_PURCHASE_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct PURCHASE_ITEM itemList[...] { // Size 11
+     /* this+0x4 */ struct PURCHASE_ITEM itemList[...] 
+     { 
+        // Size 11
        /* this+0x0 */ int price
        /* this+0x4 */ int discountprice
        /* this+0x8 */ unsigned char type
@@ -1209,44 +1223,50 @@
      }
     }
 
-## 0xc7
+## 0xc7 PACKET_ZC_PC_SELL_ITEMLIST
 --------------------------
 
     struct PACKET_ZC_PC_SELL_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct SELL_ITEM itemList[...] { // Size 10
+     /* this+0x4 */ struct SELL_ITEM itemList[...] 
+     { 
+        // Size 10
        /* this+0x0 */ short index
        /* this+0x2 */ int price
        /* this+0x6 */ int overchargeprice
      }
     }
 
-## 0xc8
+## 0xc8 PACKET_CZ_PC_PURCHASE_ITEMLIST
 --------------------------
 
     struct PACKET_CZ_PC_PURCHASE_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct CZ_PURCHASE_ITEM itemList[...] { // Size 4
+     /* this+0x4 */ struct CZ_PURCHASE_ITEM itemList[...] 
+     { 
+        // Size 4
        /* this+0x0 */ short count
        /* this+0x2 */ unsigned short ITID
      }
     }
 
-## 0xc9
+## 0xc9 PACKET_CZ_PC_SELL_ITEMLIST
 --------------------------
 
     struct PACKET_CZ_PC_SELL_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct CZ_SELL_ITEM itemList[...] { // Size 4
+     /* this+0x4 */ struct CZ_SELL_ITEM itemList[...] 
+     { 
+        // Size 4
        /* this+0x0 */ short index
        /* this+0x2 */ short count
      }
     }
 
-## 0xca
+## 0xca PACKET_ZC_PC_PURCHASE_RESULT
 --------------------------
 
     struct PACKET_ZC_PC_PURCHASE_RESULT {
@@ -1254,7 +1274,7 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0xcb
+## 0xcb PACKET_ZC_PC_SELL_RESULT
 --------------------------
 
     struct PACKET_ZC_PC_SELL_RESULT {
@@ -1262,7 +1282,7 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0xcc
+## 0xcc PACKET_CZ_DISCONNECT_CHARACTER
 --------------------------
 
     struct PACKET_CZ_DISCONNECT_CHARACTER {
@@ -1270,7 +1290,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0xcd
+## 0xcd PACKET_ZC_ACK_DISCONNECT_CHARACTER
 --------------------------
 
     struct PACKET_ZC_ACK_DISCONNECT_CHARACTER {
@@ -1278,14 +1298,14 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0xce
+## 0xce PACKET_CZ_DISCONNECT_ALL_CHARACTER
 --------------------------
 
     struct PACKET_CZ_DISCONNECT_ALL_CHARACTER {
      /* this+0x0 */ short PacketType
     }
 
-## 0xcf
+## 0xcf PACKET_CZ_SETTING_WHISPER_PC
 --------------------------
 
     struct PACKET_CZ_SETTING_WHISPER_PC {
@@ -1294,7 +1314,7 @@
      /* this+0x1a */ unsigned char type
     }
 
-## 0xd0
+## 0xd0 PACKET_CZ_SETTING_WHISPER_STATE
 --------------------------
 
     struct PACKET_CZ_SETTING_WHISPER_STATE {
@@ -1302,7 +1322,7 @@
      /* this+0x2 */ unsigned char type
     }
 
-## 0xd1
+## 0xd1 PACKET_ZC_SETTING_WHISPER_PC
 --------------------------
 
     struct PACKET_ZC_SETTING_WHISPER_PC {
@@ -1311,7 +1331,7 @@
      /* this+0x3 */ unsigned char result
     }
 
-## 0xd2
+## 0xd2 PACKET_ZC_SETTING_WHISPER_STATE
 --------------------------
 
     struct PACKET_ZC_SETTING_WHISPER_STATE {
@@ -1320,25 +1340,27 @@
      /* this+0x3 */ unsigned char result
     }
 
-## 0xd3
+## 0xd3 PACKET_CZ_REQ_WHISPER_LIST
 --------------------------
 
     struct PACKET_CZ_REQ_WHISPER_LIST {
      /* this+0x0 */ short PacketType
     }
 
-## 0xd4
+## 0xd4 PACKET_ZC_WHISPER_LIST
 --------------------------
 
     struct PACKET_ZC_WHISPER_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct WHISPER_ITEM wisperList[...] { // Size 24
+     /* this+0x4 */ struct WHISPER_ITEM wisperList[...] 
+     { 
+        // Size 24
        /* this+0x0 */ char name[24]
      }
     }
 
-## 0xd5
+## 0xd5 PACKET_CZ_CREATE_CHATROOM
 --------------------------
 
     struct PACKET_CZ_CREATE_CHATROOM {
@@ -1350,7 +1372,7 @@
      /* this+0xf */ char title[...]
     }
 
-## 0xd6
+## 0xd6 PACKET_ZC_ACK_CREATE_CHATROOM
 --------------------------
 
     struct PACKET_ZC_ACK_CREATE_CHATROOM {
@@ -1358,7 +1380,7 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0xd7
+## 0xd7 PACKET_ZC_ROOM_NEWENTRY
 --------------------------
 
     struct PACKET_ZC_ROOM_NEWENTRY {
@@ -1372,7 +1394,7 @@
      /* this+0x11 */ char title[...]
     }
 
-## 0xd8
+## 0xd8 PACKET_ZC_DESTROY_ROOM
 --------------------------
 
     struct PACKET_ZC_DESTROY_ROOM {
@@ -1380,7 +1402,7 @@
      /* this+0x2 */ unsigned long roomID
     }
 
-## 0xd9
+## 0xd9 PACKET_CZ_REQ_ENTER_ROOM
 --------------------------
 
     struct PACKET_CZ_REQ_ENTER_ROOM {
@@ -1389,7 +1411,7 @@
      /* this+0x6 */ char passwd[8]
     }
 
-## 0xda
+## 0xda PACKET_ZC_REFUSE_ENTER_ROOM
 --------------------------
 
     struct PACKET_ZC_REFUSE_ENTER_ROOM {
@@ -1397,20 +1419,22 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0xdb
+## 0xdb PACKET_ZC_ENTER_ROOM
 --------------------------
 
     struct PACKET_ZC_ENTER_ROOM {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ unsigned long roomID
-     /* this+0x8 */ struct ROOM_MEMBER memberList[...] { // Size 28
+     /* this+0x8 */ struct ROOM_MEMBER memberList[...] 
+     { 
+        // Size 28
        /* this+0x0 */ unsigned long role
        /* this+0x4 */ char name[24]
      }
     }
 
-## 0xdc
+## 0xdc PACKET_ZC_MEMBER_NEWENTRY
 --------------------------
 
     struct PACKET_ZC_MEMBER_NEWENTRY {
@@ -1419,7 +1443,7 @@
      /* this+0x4 */ char name[24]
     }
 
-## 0xdd
+## 0xdd PACKET_ZC_MEMBER_EXIT
 --------------------------
 
     struct PACKET_ZC_MEMBER_EXIT {
@@ -1429,7 +1453,7 @@
      /* this+0x1c */ unsigned char type
     }
 
-## 0xde
+## 0xde PACKET_CZ_CHANGE_CHATROOM
 --------------------------
 
     struct PACKET_CZ_CHANGE_CHATROOM {
@@ -1441,7 +1465,7 @@
      /* this+0xf */ char title[...]
     }
 
-## 0xdf
+## 0xdf PACKET_ZC_CHANGE_CHATROOM
 --------------------------
 
     struct PACKET_ZC_CHANGE_CHATROOM {
@@ -1455,7 +1479,7 @@
      /* this+0x11 */ char title[...]
     }
 
-## 0xe0
+## 0xe0 PACKET_CZ_REQ_ROLE_CHANGE
 --------------------------
 
     struct PACKET_CZ_REQ_ROLE_CHANGE {
@@ -1464,7 +1488,7 @@
      /* this+0x6 */ char name[24]
     }
 
-## 0xe1
+## 0xe1 PACKET_ZC_ROLE_CHANGE
 --------------------------
 
     struct PACKET_ZC_ROLE_CHANGE {
@@ -1473,7 +1497,7 @@
      /* this+0x6 */ char name[24]
     }
 
-## 0xe2
+## 0xe2 PACKET_CZ_REQ_EXPEL_MEMBER
 --------------------------
 
     struct PACKET_CZ_REQ_EXPEL_MEMBER {
@@ -1481,14 +1505,14 @@
      /* this+0x2 */ char name[24]
     }
 
-## 0xe3
+## 0xe3 PACKET_CZ_EXIT_ROOM
 --------------------------
 
     struct PACKET_CZ_EXIT_ROOM {
      /* this+0x0 */ short PacketType
     }
 
-## 0xe4
+## 0xe4 PACKET_CZ_REQ_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_CZ_REQ_EXCHANGE_ITEM {
@@ -1496,7 +1520,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0xe5
+## 0xe5 PACKET_ZC_REQ_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_ZC_REQ_EXCHANGE_ITEM {
@@ -1504,7 +1528,7 @@
      /* this+0x2 */ char name[24]
     }
 
-## 0xe6
+## 0xe6 PACKET_CZ_ACK_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_CZ_ACK_EXCHANGE_ITEM {
@@ -1512,7 +1536,7 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0xe7
+## 0xe7 PACKET_ZC_ACK_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_ZC_ACK_EXCHANGE_ITEM {
@@ -1520,7 +1544,7 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0xe8
+## 0xe8 PACKET_CZ_ADD_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_CZ_ADD_EXCHANGE_ITEM {
@@ -1529,7 +1553,7 @@
      /* this+0x4 */ int count
     }
 
-## 0xe9
+## 0xe9 PACKET_ZC_ADD_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_ZC_ADD_EXCHANGE_ITEM {
@@ -1547,7 +1571,7 @@
      }
     }
 
-## 0xea
+## 0xea PACKET_ZC_ACK_ADD_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_ZC_ACK_ADD_EXCHANGE_ITEM {
@@ -1556,14 +1580,14 @@
      /* this+0x4 */ unsigned char result
     }
 
-## 0xeb
+## 0xeb PACKET_CZ_CONCLUDE_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_CZ_CONCLUDE_EXCHANGE_ITEM {
      /* this+0x0 */ short PacketType
     }
 
-## 0xec
+## 0xec PACKET_ZC_CONCLUDE_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_ZC_CONCLUDE_EXCHANGE_ITEM {
@@ -1571,28 +1595,28 @@
      /* this+0x2 */ unsigned char who
     }
 
-## 0xed
+## 0xed PACKET_CZ_CANCEL_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_CZ_CANCEL_EXCHANGE_ITEM {
      /* this+0x0 */ short PacketType
     }
 
-## 0xee
+## 0xee PACKET_ZC_CANCEL_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_ZC_CANCEL_EXCHANGE_ITEM {
      /* this+0x0 */ short PacketType
     }
 
-## 0xef
+## 0xef PACKET_CZ_EXEC_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_CZ_EXEC_EXCHANGE_ITEM {
      /* this+0x0 */ short PacketType
     }
 
-## 0xf0
+## 0xf0 PACKET_ZC_EXEC_EXCHANGE_ITEM
 --------------------------
 
     struct PACKET_ZC_EXEC_EXCHANGE_ITEM {
@@ -1600,14 +1624,14 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0xf1
+## 0xf1 PACKET_ZC_EXCHANGEITEM_UNDO
 --------------------------
 
     struct PACKET_ZC_EXCHANGEITEM_UNDO {
      /* this+0x0 */ short PacketType
     }
 
-## 0xf2
+## 0xf2 PACKET_ZC_NOTIFY_STOREITEM_COUNTINFO
 --------------------------
 
     struct PACKET_ZC_NOTIFY_STOREITEM_COUNTINFO {
@@ -1616,7 +1640,7 @@
      /* this+0x4 */ short maxCount
     }
 
-## 0xf3
+## 0xf3 PACKET_CZ_MOVE_ITEM_FROM_BODY_TO_STORE
 --------------------------
 
     struct PACKET_CZ_MOVE_ITEM_FROM_BODY_TO_STORE {
@@ -1625,7 +1649,7 @@
      /* this+0x4 */ int count
     }
 
-## 0xf4
+## 0xf4 PACKET_ZC_ADD_ITEM_TO_STORE
 --------------------------
 
     struct PACKET_ZC_ADD_ITEM_TO_STORE {
@@ -1644,7 +1668,7 @@
      }
     }
 
-## 0xf5
+## 0xf5 PACKET_CZ_MOVE_ITEM_FROM_STORE_TO_BODY
 --------------------------
 
     struct PACKET_CZ_MOVE_ITEM_FROM_STORE_TO_BODY {
@@ -1653,7 +1677,7 @@
      /* this+0x4 */ int count
     }
 
-## 0xf6
+## 0xf6 PACKET_ZC_DELETE_ITEM_FROM_STORE
 --------------------------
 
     struct PACKET_ZC_DELETE_ITEM_FROM_STORE {
@@ -1662,21 +1686,21 @@
      /* this+0x4 */ int count
     }
 
-## 0xf7
+## 0xf7 PACKET_CZ_CLOSE_STORE
 --------------------------
 
     struct PACKET_CZ_CLOSE_STORE {
      /* this+0x0 */ short PacketType
     }
 
-## 0xf8
+## 0xf8 PACKET_ZC_CLOSE_STORE
 --------------------------
 
     struct PACKET_ZC_CLOSE_STORE {
      /* this+0x0 */ short PacketType
     }
 
-## 0xf9
+## 0xf9 PACKET_CZ_MAKE_GROUP
 --------------------------
 
     struct PACKET_CZ_MAKE_GROUP {
@@ -1684,7 +1708,7 @@
      /* this+0x2 */ char groupName[24]
     }
 
-## 0xfa
+## 0xfa PACKET_ZC_ACK_MAKE_GROUP
 --------------------------
 
     struct PACKET_ZC_ACK_MAKE_GROUP {
@@ -1692,14 +1716,16 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0xfb
+## 0xfb PACKET_ZC_GROUP_LIST
 --------------------------
 
     struct PACKET_ZC_GROUP_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ char groupName[24]
-     /* this+0x1c */ struct GROUPMEMBER_INFO groupInfo[...] { // Size 46
+     /* this+0x1c */ struct GROUPMEMBER_INFO groupInfo[...] 
+     { 
+        // Size 46
        /* this+0x0 */ unsigned long AID
        /* this+0x4 */ char characterName[24]
        /* this+0x1c */ char mapName[16]
@@ -1708,7 +1734,7 @@
      }
     }
 
-## 0xfc
+## 0xfc PACKET_CZ_REQ_JOIN_GROUP
 --------------------------
 
     struct PACKET_CZ_REQ_JOIN_GROUP {
@@ -1716,7 +1742,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0xfd
+## 0xfd PACKET_ZC_ACK_REQ_JOIN_GROUP
 --------------------------
 
     struct PACKET_ZC_ACK_REQ_JOIN_GROUP {
@@ -1725,7 +1751,7 @@
      /* this+0x1a */ unsigned char answer
     }
 
-## 0xfe
+## 0xfe PACKET_ZC_REQ_JOIN_GROUP
 --------------------------
 
     struct PACKET_ZC_REQ_JOIN_GROUP {
@@ -1734,7 +1760,7 @@
      /* this+0x6 */ char groupName[24]
     }
 
-## 0xff
+## 0xff PACKET_CZ_JOIN_GROUP
 --------------------------
 
     struct PACKET_CZ_JOIN_GROUP {
@@ -1743,14 +1769,14 @@
      /* this+0x6 */ int answer
     }
 
-## 0x100
+## 0x100 PACKET_CZ_REQ_LEAVE_GROUP
 ----------------------------
 
     struct PACKET_CZ_REQ_LEAVE_GROUP {
      /* this+0x0 */ short PacketType
     }
 
-## 0x101
+## 0x101 PACKET_ZC_GROUPINFO_CHANGE
 ----------------------------
 
     struct PACKET_ZC_GROUPINFO_CHANGE {
@@ -1758,7 +1784,7 @@
      /* this+0x2 */ unsigned long expOption
     }
 
-## 0x102
+## 0x102 PACKET_CZ_CHANGE_GROUPEXPOPTION
 ----------------------------
 
     struct PACKET_CZ_CHANGE_GROUPEXPOPTION {
@@ -1766,7 +1792,7 @@
      /* this+0x2 */ unsigned long expOption
     }
 
-## 0x103
+## 0x103 PACKET_CZ_REQ_EXPEL_GROUP_MEMBER
 ----------------------------
 
     struct PACKET_CZ_REQ_EXPEL_GROUP_MEMBER {
@@ -1775,7 +1801,7 @@
      /* this+0x6 */ char characterName[24]
     }
 
-## 0x104
+## 0x104 PACKET_ZC_ADD_MEMBER_TO_GROUP
 ----------------------------
 
     struct PACKET_ZC_ADD_MEMBER_TO_GROUP {
@@ -1790,7 +1816,7 @@
      /* this+0x3f */ char mapName[16]
     }
 
-## 0x105
+## 0x105 PACKET_ZC_DELETE_MEMBER_FROM_GROUP
 ----------------------------
 
     struct PACKET_ZC_DELETE_MEMBER_FROM_GROUP {
@@ -1800,7 +1826,7 @@
      /* this+0x1e */ unsigned char result
     }
 
-## 0x106
+## 0x106 PACKET_ZC_NOTIFY_HP_TO_GROUPM
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_HP_TO_GROUPM {
@@ -1810,7 +1836,7 @@
      /* this+0x8 */ short maxhp
     }
 
-## 0x107
+## 0x107 PACKET_ZC_NOTIFY_POSITION_TO_GROUPM
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_POSITION_TO_GROUPM {
@@ -1820,7 +1846,7 @@
      /* this+0x8 */ short yPos
     }
 
-## 0x108
+## 0x108 PACKET_CZ_REQUEST_CHAT_PARTY
 ----------------------------
 
     struct PACKET_CZ_REQUEST_CHAT_PARTY {
@@ -1829,7 +1855,7 @@
      /* this+0x4 */ char msg[...]
     }
 
-## 0x109
+## 0x109 PACKET_ZC_NOTIFY_CHAT_PARTY
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_CHAT_PARTY {
@@ -1839,7 +1865,7 @@
      /* this+0x8 */ char msg[...]
     }
 
-## 0x10a
+## 0x10a PACKET_ZC_MVP_GETTING_ITEM
 ----------------------------
 
     struct PACKET_ZC_MVP_GETTING_ITEM {
@@ -1847,7 +1873,7 @@
      /* this+0x2 */ unsigned short ITID
     }
 
-## 0x10b
+## 0x10b PACKET_ZC_MVP_GETTING_SPECIAL_EXP
 ----------------------------
 
     struct PACKET_ZC_MVP_GETTING_SPECIAL_EXP {
@@ -1855,7 +1881,7 @@
      /* this+0x2 */ unsigned long exp
     }
 
-## 0x10c
+## 0x10c PACKET_ZC_MVP
 ----------------------------
 
     struct PACKET_ZC_MVP {
@@ -1863,14 +1889,14 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x10d
+## 0x10d PACKET_ZC_THROW_MVPITEM
 ----------------------------
 
     struct PACKET_ZC_THROW_MVPITEM {
      /* this+0x0 */ short PacketType
     }
 
-## 0x10e
+## 0x10e PACKET_ZC_SKILLINFO_UPDATE
 ----------------------------
 
     struct PACKET_ZC_SKILLINFO_UPDATE {
@@ -1882,13 +1908,15 @@
      /* this+0xa */ bool upgradable
     }
 
-## 0x10f
+## 0x10f PACKET_ZC_SKILLINFO_LIST
 ----------------------------
 
     struct PACKET_ZC_SKILLINFO_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct SKILLINFO skillList[...] { // Size 37
+     /* this+0x4 */ struct SKILLINFO skillList[...] 
+     { 
+        // Size 37
        /* this+0x0 */ short SKID
        /* this+0x2 */ int type
        /* this+0x6 */ short level
@@ -1899,7 +1927,7 @@
      }
     }
 
-## 0x110
+## 0x110 PACKET_ZC_ACK_TOUSESKILL
 ----------------------------
 
     struct PACKET_ZC_ACK_TOUSESKILL {
@@ -1910,7 +1938,7 @@
      /* this+0x9 */ unsigned char cause
     }
 
-## 0x111
+## 0x111 PACKET_ZC_ADD_SKILL
 ----------------------------
 
     struct PACKET_ZC_ADD_SKILL {
@@ -1926,7 +1954,7 @@
      }
     }
 
-## 0x112
+## 0x112 PACKET_CZ_UPGRADE_SKILLLEVEL
 ----------------------------
 
     struct PACKET_CZ_UPGRADE_SKILLLEVEL {
@@ -1934,7 +1962,7 @@
      /* this+0x2 */ unsigned short SKID
     }
 
-## 0x113
+## 0x113 PACKET_CZ_USE_SKILL
 ----------------------------
 
     struct PACKET_CZ_USE_SKILL {
@@ -1944,7 +1972,7 @@
      /* this+0x6 */ unsigned long targetID
     }
 
-## 0x114
+## 0x114 PACKET_ZC_NOTIFY_SKILL
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_SKILL {
@@ -1961,7 +1989,7 @@
      /* this+0x1e */ unsigned char action
     }
 
-## 0x115
+## 0x115 PACKET_ZC_NOTIFY_SKILL_POSITION
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_SKILL_POSITION {
@@ -1980,7 +2008,7 @@
      /* this+0x22 */ unsigned char action
     }
 
-## 0x116
+## 0x116 PACKET_CZ_USE_SKILL_TOGROUND
 ----------------------------
 
     struct PACKET_CZ_USE_SKILL_TOGROUND {
@@ -1991,7 +2019,7 @@
      /* this+0x8 */ short yPos
     }
 
-## 0x117
+## 0x117 PACKET_ZC_NOTIFY_GROUNDSKILL
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_GROUNDSKILL {
@@ -2004,14 +2032,14 @@
      /* this+0xe */ unsigned long startTime
     }
 
-## 0x118
+## 0x118 PACKET_CZ_CANCEL_LOCKON
 ----------------------------
 
     struct PACKET_CZ_CANCEL_LOCKON {
      /* this+0x0 */ short PacketType
     }
 
-## 0x119
+## 0x119 PACKET_ZC_STATE_CHANGE
 ----------------------------
 
     struct PACKET_ZC_STATE_CHANGE {
@@ -2023,7 +2051,7 @@
      /* this+0xc */ bool isPKModeON
     }
 
-## 0x11a
+## 0x11a PACKET_ZC_USE_SKILL
 ----------------------------
 
     struct PACKET_ZC_USE_SKILL {
@@ -2035,7 +2063,7 @@
      /* this+0xe */ bool result
     }
 
-## 0x11b
+## 0x11b PACKET_CZ_SELECT_WARPPOINT
 ----------------------------
 
     struct PACKET_CZ_SELECT_WARPPOINT {
@@ -2044,7 +2072,7 @@
      /* this+0x4 */ char mapName[16]
     }
 
-## 0x11c
+## 0x11c PACKET_ZC_WARPLIST
 ----------------------------
 
     struct PACKET_ZC_WARPLIST {
@@ -2053,14 +2081,14 @@
      /* this+0x4 */ char mapName[4][16]
     }
 
-## 0x11d
+## 0x11d PACKET_CZ_REMEMBER_WARPPOINT
 ----------------------------
 
     struct PACKET_CZ_REMEMBER_WARPPOINT {
      /* this+0x0 */ short PacketType
     }
 
-## 0x11e
+## 0x11e PACKET_ZC_ACK_REMEMBER_WARPPOINT
 ----------------------------
 
     struct PACKET_ZC_ACK_REMEMBER_WARPPOINT {
@@ -2068,7 +2096,7 @@
      /* this+0x2 */ unsigned char errorCode
     }
 
-## 0x11f
+## 0x11f PACKET_ZC_SKILL_ENTRY
 ----------------------------
 
     struct PACKET_ZC_SKILL_ENTRY {
@@ -2081,7 +2109,7 @@
      /* this+0xf */ bool isVisible
     }
 
-## 0x120
+## 0x120 PACKET_ZC_SKILL_DISAPPEAR
 ----------------------------
 
     struct PACKET_ZC_SKILL_DISAPPEAR {
@@ -2089,7 +2117,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x121
+## 0x121 PACKET_ZC_NOTIFY_CARTITEM_COUNTINFO
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_CARTITEM_COUNTINFO {
@@ -2100,13 +2128,15 @@
      /* this+0xa */ int maxWeight
     }
 
-## 0x122
+## 0x122 PACKET_ZC_CART_EQUIPMENT_ITEMLIST
 ----------------------------
 
     struct PACKET_ZC_CART_EQUIPMENT_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO itemInfo[...] { // Size 20
+     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO itemInfo[...] 
+     { 
+        // Size 20
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -2124,13 +2154,15 @@
      }
     }
 
-## 0x123
+## 0x123 PACKET_ZC_CART_NORMAL_ITEMLIST
 ----------------------------
 
     struct PACKET_ZC_CART_NORMAL_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct NORMALITEM_EXTRAINFO itemInfo[...] { // Size 10
+     /* this+0x4 */ struct NORMALITEM_EXTRAINFO itemInfo[...] 
+     { 
+        // Size 10
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -2140,7 +2172,7 @@
      }
     }
 
-## 0x124
+## 0x124 PACKET_ZC_ADD_ITEM_TO_CART
 ----------------------------
 
     struct PACKET_ZC_ADD_ITEM_TO_CART {
@@ -2159,7 +2191,7 @@
      }
     }
 
-## 0x125
+## 0x125 PACKET_ZC_DELETE_ITEM_FROM_CART
 ----------------------------
 
     struct PACKET_ZC_DELETE_ITEM_FROM_CART {
@@ -2168,7 +2200,7 @@
      /* this+0x4 */ int count
     }
 
-## 0x126
+## 0x126 PACKET_CZ_MOVE_ITEM_FROM_BODY_TO_CART
 ----------------------------
 
     struct PACKET_CZ_MOVE_ITEM_FROM_BODY_TO_CART {
@@ -2177,7 +2209,7 @@
      /* this+0x4 */ int count
     }
 
-## 0x127
+## 0x127 PACKET_CZ_MOVE_ITEM_FROM_CART_TO_BODY
 ----------------------------
 
     struct PACKET_CZ_MOVE_ITEM_FROM_CART_TO_BODY {
@@ -2186,7 +2218,7 @@
      /* this+0x4 */ int count
     }
 
-## 0x128
+## 0x128 PACKET_CZ_MOVE_ITEM_FROM_STORE_TO_CART
 ----------------------------
 
     struct PACKET_CZ_MOVE_ITEM_FROM_STORE_TO_CART {
@@ -2195,7 +2227,7 @@
      /* this+0x4 */ int count
     }
 
-## 0x129
+## 0x129 PACKET_CZ_MOVE_ITEM_FROM_CART_TO_STORE
 ----------------------------
 
     struct PACKET_CZ_MOVE_ITEM_FROM_CART_TO_STORE {
@@ -2204,21 +2236,21 @@
      /* this+0x4 */ int count
     }
 
-## 0x12a
+## 0x12a PACKET_CZ_REQ_CARTOFF
 ----------------------------
 
     struct PACKET_CZ_REQ_CARTOFF {
      /* this+0x0 */ short PacketType
     }
 
-## 0x12b
+## 0x12b PACKET_ZC_CARTOFF
 ----------------------------
 
     struct PACKET_ZC_CARTOFF {
      /* this+0x0 */ short PacketType
     }
 
-## 0x12c
+## 0x12c PACKET_ZC_ACK_ADDITEM_TO_CART
 ----------------------------
 
     struct PACKET_ZC_ACK_ADDITEM_TO_CART {
@@ -2226,7 +2258,7 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0x12d
+## 0x12d PACKET_ZC_OPENSTORE
 ----------------------------
 
     struct PACKET_ZC_OPENSTORE {
@@ -2234,28 +2266,30 @@
      /* this+0x2 */ short itemcount
     }
 
-## 0x12e
+## 0x12e PACKET_CZ_REQ_CLOSESTORE
 ----------------------------
 
     struct PACKET_CZ_REQ_CLOSESTORE {
      /* this+0x0 */ short PacketType
     }
 
-## 0x12f
+## 0x12f PACKET_CZ_REQ_OPENSTORE
 ----------------------------
 
     struct PACKET_CZ_REQ_OPENSTORE {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ char storeName[80]
-     /* this+0x54 */ struct STORE_ITEM storeList[...] { // Size 8
+     /* this+0x54 */ struct STORE_ITEM storeList[...] 
+     { 
+        // Size 8
        /* this+0x0 */ short index
        /* this+0x2 */ short count
        /* this+0x4 */ int Price
      }
     }
 
-## 0x130
+## 0x130 PACKET_CZ_REQ_BUY_FROMMC
 ----------------------------
 
     struct PACKET_CZ_REQ_BUY_FROMMC {
@@ -2263,7 +2297,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x131
+## 0x131 PACKET_ZC_STORE_ENTRY
 ----------------------------
 
     struct PACKET_ZC_STORE_ENTRY {
@@ -2272,7 +2306,7 @@
      /* this+0x6 */ char storeName[80]
     }
 
-## 0x132
+## 0x132 PACKET_ZC_DISAPPEAR_ENTRY
 ----------------------------
 
     struct PACKET_ZC_DISAPPEAR_ENTRY {
@@ -2280,14 +2314,16 @@
      /* this+0x2 */ unsigned long makerAID
     }
 
-## 0x133
+## 0x133 PACKET_ZC_PC_PURCHASE_ITEMLIST_FROMMC
 ----------------------------
 
     struct PACKET_ZC_PC_PURCHASE_ITEMLIST_FROMMC {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ unsigned long AID
-     /* this+0x8 */ struct PURCHASE_ITEM_FROMMC itemList[...] { // Size 22
+     /* this+0x8 */ struct PURCHASE_ITEM_FROMMC itemList[...] 
+     { 
+        // Size 22
        /* this+0x0 */ int price
        /* this+0x4 */ short count
        /* this+0x6 */ short index
@@ -2305,20 +2341,22 @@
      }
     }
 
-## 0x134
+## 0x134 PACKET_CZ_PC_PURCHASE_ITEMLIST_FROMMC
 ----------------------------
 
     struct PACKET_CZ_PC_PURCHASE_ITEMLIST_FROMMC {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ unsigned long AID
-     /* this+0x8 */ struct CZ_PURCHASE_ITEM_FROMMC itemList[...] { // Size 4
+     /* this+0x8 */ struct CZ_PURCHASE_ITEM_FROMMC itemList[...] 
+     { 
+        // Size 4
        /* this+0x0 */ short count
        /* this+0x2 */ short index
      }
     }
 
-## 0x135
+## 0x135 PACKET_ZC_PC_PURCHASE_RESULT_FROMMC
 ----------------------------
 
     struct PACKET_ZC_PC_PURCHASE_RESULT_FROMMC {
@@ -2328,14 +2366,16 @@
      /* this+0x6 */ unsigned char result
     }
 
-## 0x136
+## 0x136 PACKET_ZC_PC_PURCHASE_MYITEMLIST
 ----------------------------
 
     struct PACKET_ZC_PC_PURCHASE_MYITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ unsigned long AID
-     /* this+0x8 */ struct PURCHASE_MYITEM itemList[...] { // Size 22
+     /* this+0x8 */ struct PURCHASE_MYITEM itemList[...] 
+     { 
+        // Size 22
        /* this+0x0 */ int price
        /* this+0x4 */ short index
        /* this+0x6 */ short count
@@ -2353,7 +2393,7 @@
      }
     }
 
-## 0x137
+## 0x137 PACKET_ZC_DELETEITEM_FROM_MCSTORE
 ----------------------------
 
     struct PACKET_ZC_DELETEITEM_FROM_MCSTORE {
@@ -2362,7 +2402,7 @@
      /* this+0x4 */ short count
     }
 
-## 0x138
+## 0x138 PACKET_CZ_PKMODE_CHANGE
 ----------------------------
 
     struct PACKET_CZ_PKMODE_CHANGE {
@@ -2370,7 +2410,7 @@
      /* this+0x2 */ bool isTurnOn
     }
 
-## 0x139
+## 0x139 PACKET_ZC_ATTACK_FAILURE_FOR_DISTANCE
 ----------------------------
 
     struct PACKET_ZC_ATTACK_FAILURE_FOR_DISTANCE {
@@ -2383,7 +2423,7 @@
      /* this+0xe */ short currentAttRange
     }
 
-## 0x13a
+## 0x13a PACKET_ZC_ATTACK_RANGE
 ----------------------------
 
     struct PACKET_ZC_ATTACK_RANGE {
@@ -2391,7 +2431,7 @@
      /* this+0x2 */ short currentAttRange
     }
 
-## 0x13b
+## 0x13b PACKET_ZC_ACTION_FAILURE
 ----------------------------
 
     struct PACKET_ZC_ACTION_FAILURE {
@@ -2399,7 +2439,7 @@
      /* this+0x2 */ short errorCode
     }
 
-## 0x13c
+## 0x13c PACKET_ZC_EQUIP_ARROW
 ----------------------------
 
     struct PACKET_ZC_EQUIP_ARROW {
@@ -2407,7 +2447,7 @@
      /* this+0x2 */ short index
     }
 
-## 0x13d
+## 0x13d PACKET_ZC_RECOVERY
 ----------------------------
 
     struct PACKET_ZC_RECOVERY {
@@ -2416,7 +2456,7 @@
      /* this+0x4 */ short amount
     }
 
-## 0x13e
+## 0x13e PACKET_ZC_USESKILL_ACK
 ----------------------------
 
     struct PACKET_ZC_USESKILL_ACK {
@@ -2430,7 +2470,7 @@
      /* this+0x14 */ unsigned long delayTime
     }
 
-## 0x13f
+## 0x13f PACKET_CZ_ITEM_CREATE
 ----------------------------
 
     struct PACKET_CZ_ITEM_CREATE {
@@ -2438,7 +2478,7 @@
      /* this+0x2 */ char itemName[24]
     }
 
-## 0x140
+## 0x140 PACKET_CZ_MOVETO_MAP
 ----------------------------
 
     struct PACKET_CZ_MOVETO_MAP {
@@ -2448,7 +2488,7 @@
      /* this+0x14 */ short yPos
     }
 
-## 0x141
+## 0x141 PACKET_ZC_COUPLESTATUS
 ----------------------------
 
     struct PACKET_ZC_COUPLESTATUS {
@@ -2458,7 +2498,7 @@
      /* this+0xa */ int plusStatus
     }
 
-## 0x142
+## 0x142 PACKET_ZC_OPEN_EDITDLG
 ----------------------------
 
     struct PACKET_ZC_OPEN_EDITDLG {
@@ -2466,7 +2506,7 @@
      /* this+0x2 */ unsigned long NAID
     }
 
-## 0x143
+## 0x143 PACKET_CZ_INPUT_EDITDLG
 ----------------------------
 
     struct PACKET_CZ_INPUT_EDITDLG {
@@ -2475,7 +2515,7 @@
      /* this+0x6 */ int value
     }
 
-## 0x144
+## 0x144 PACKET_ZC_COMPASS
 ----------------------------
 
     struct PACKET_ZC_COMPASS {
@@ -2488,7 +2528,7 @@
      /* this+0x13 */ unsigned long color
     }
 
-## 0x145
+## 0x145 PACKET_ZC_SHOW_IMAGE
 ----------------------------
 
     struct PACKET_ZC_SHOW_IMAGE {
@@ -2497,7 +2537,7 @@
      /* this+0x12 */ unsigned char type
     }
 
-## 0x146
+## 0x146 PACKET_CZ_CLOSE_DIALOG
 ----------------------------
 
     struct PACKET_CZ_CLOSE_DIALOG {
@@ -2505,7 +2545,7 @@
      /* this+0x2 */ unsigned long NAID
     }
 
-## 0x147
+## 0x147 PACKET_ZC_AUTORUN_SKILL
 ----------------------------
 
     struct PACKET_ZC_AUTORUN_SKILL {
@@ -2521,7 +2561,7 @@
      }
     }
 
-## 0x148
+## 0x148 PACKET_ZC_RESURRECTION
 ----------------------------
 
     struct PACKET_ZC_RESURRECTION {
@@ -2530,7 +2570,7 @@
      /* this+0x6 */ short type
     }
 
-## 0x149
+## 0x149 PACKET_CZ_REQ_GIVE_MANNER_POINT
 ----------------------------
 
     struct PACKET_CZ_REQ_GIVE_MANNER_POINT {
@@ -2540,7 +2580,7 @@
      /* this+0x7 */ short point
     }
 
-## 0x14a
+## 0x14a PACKET_ZC_ACK_GIVE_MANNER_POINT
 ----------------------------
 
     struct PACKET_ZC_ACK_GIVE_MANNER_POINT {
@@ -2548,7 +2588,7 @@
      /* this+0x2 */ unsigned long result
     }
 
-## 0x14b
+## 0x14b PACKET_ZC_NOTIFY_MANNER_POINT_GIVEN
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_MANNER_POINT_GIVEN {
@@ -2557,27 +2597,29 @@
      /* this+0x3 */ char otherCharName[24]
     }
 
-## 0x14c
+## 0x14c PACKET_ZC_MYGUILD_BASIC_INFO
 ----------------------------
 
     struct PACKET_ZC_MYGUILD_BASIC_INFO {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct RELATED_GUILD relatedGuildList[...] { // Size 32
+     /* this+0x4 */ struct RELATED_GUILD relatedGuildList[...] 
+     { 
+        // Size 32
        /* this+0x0 */ int GDID
        /* this+0x4 */ int relation
        /* this+0x8 */ char GuildName[24]
      }
     }
 
-## 0x14d
+## 0x14d PACKET_CZ_REQ_GUILD_MENUINTERFACE
 ----------------------------
 
     struct PACKET_CZ_REQ_GUILD_MENUINTERFACE {
      /* this+0x0 */ short PacketType
     }
 
-## 0x14e
+## 0x14e PACKET_ZC_ACK_GUILD_MENUINTERFACE
 ----------------------------
 
     struct PACKET_ZC_ACK_GUILD_MENUINTERFACE {
@@ -2585,7 +2627,7 @@
      /* this+0x2 */ int guildMemuFlag
     }
 
-## 0x14f
+## 0x14f PACKET_CZ_REQ_GUILD_MENU
 ----------------------------
 
     struct PACKET_CZ_REQ_GUILD_MENU {
@@ -2593,7 +2635,7 @@
      /* this+0x2 */ int Type
     }
 
-## 0x150
+## 0x150 PACKET_ZC_GUILD_INFO
 ----------------------------
 
     struct PACKET_ZC_GUILD_INFO {
@@ -2614,7 +2656,7 @@
      /* this+0x5e */ char manageLand[16]
     }
 
-## 0x151
+## 0x151 PACKET_CZ_REQ_GUILD_EMBLEM_IMG
 ----------------------------
 
     struct PACKET_CZ_REQ_GUILD_EMBLEM_IMG {
@@ -2622,7 +2664,7 @@
      /* this+0x2 */ int GDID
     }
 
-## 0x152
+## 0x152 PACKET_ZC_GUILD_EMBLEM_IMG
 ----------------------------
 
     struct PACKET_ZC_GUILD_EMBLEM_IMG {
@@ -2633,7 +2675,7 @@
      /* this+0xc */ unsigned char img[...]
     }
 
-## 0x153
+## 0x153 PACKET_CZ_REGISTER_GUILD_EMBLEM_IMG
 ----------------------------
 
     struct PACKET_CZ_REGISTER_GUILD_EMBLEM_IMG {
@@ -2642,13 +2684,15 @@
      /* this+0x4 */ unsigned char img[...]
     }
 
-## 0x154
+## 0x154 PACKET_ZC_MEMBERMGR_INFO
 ----------------------------
 
     struct PACKET_ZC_MEMBERMGR_INFO {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct GUILD_MEMBERMGR_INFO memberInfo[...] { // Size 104
+     /* this+0x4 */ struct GUILD_MEMBERMGR_INFO memberInfo[...] 
+     { 
+        // Size 104
        /* this+0x0 */ unsigned long AID
        /* this+0x4 */ unsigned long GID
        /* this+0x8 */ short HeadType
@@ -2664,33 +2708,37 @@
      }
     }
 
-## 0x155
+## 0x155 PACKET_CZ_REQ_CHANGE_MEMBERPOS
 ----------------------------
 
     struct PACKET_CZ_REQ_CHANGE_MEMBERPOS {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct MEMBER_POSITION_INFO memberInfo[...] { // Size 12
+     /* this+0x4 */ struct MEMBER_POSITION_INFO memberInfo[...] 
+     { 
+        // Size 12
        /* this+0x0 */ int AID
        /* this+0x4 */ int GID
        /* this+0x8 */ int positionID
      }
     }
 
-## 0x156
+## 0x156 PACKET_ZC_ACK_REQ_CHANGE_MEMBERS
 ----------------------------
 
     struct PACKET_ZC_ACK_REQ_CHANGE_MEMBERS {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct MEMBER_POSITION_INFO memberInfo[...] { // Size 12
+     /* this+0x4 */ struct MEMBER_POSITION_INFO memberInfo[...] 
+     { 
+        // Size 12
        /* this+0x0 */ int AID
        /* this+0x4 */ int GID
        /* this+0x8 */ int positionID
      }
     }
 
-## 0x157
+## 0x157 PACKET_CZ_REQ_OPEN_MEMBER_INFO
 ----------------------------
 
     struct PACKET_CZ_REQ_OPEN_MEMBER_INFO {
@@ -2698,14 +2746,14 @@
      /* this+0x2 */ int AID
     }
 
-## 0x158
+## 0x158 PACKET_ZC_ACK_OPEN_MEMBER_INFO
 ----------------------------
 
     struct PACKET_ZC_ACK_OPEN_MEMBER_INFO {
      /* this+0x0 */ short PacketType
     }
 
-## 0x159
+## 0x159 PACKET_CZ_REQ_LEAVE_GUILD
 ----------------------------
 
     struct PACKET_CZ_REQ_LEAVE_GUILD {
@@ -2716,7 +2764,7 @@
      /* this+0xe */ char reasonDesc[40]
     }
 
-## 0x15a
+## 0x15a PACKET_ZC_ACK_LEAVE_GUILD
 ----------------------------
 
     struct PACKET_ZC_ACK_LEAVE_GUILD {
@@ -2725,7 +2773,7 @@
      /* this+0x1a */ char reasonDesc[40]
     }
 
-## 0x15b
+## 0x15b PACKET_CZ_REQ_BAN_GUILD
 ----------------------------
 
     struct PACKET_CZ_REQ_BAN_GUILD {
@@ -2736,7 +2784,7 @@
      /* this+0xe */ char reasonDesc[40]
     }
 
-## 0x15c
+## 0x15c PACKET_ZC_ACK_BAN_GUILD
 ----------------------------
 
     struct PACKET_ZC_ACK_BAN_GUILD {
@@ -2746,7 +2794,7 @@
      /* this+0x42 */ char account[24]
     }
 
-## 0x15d
+## 0x15d PACKET_CZ_REQ_DISORGANIZE_GUILD
 ----------------------------
 
     struct PACKET_CZ_REQ_DISORGANIZE_GUILD {
@@ -2754,7 +2802,7 @@
      /* this+0x2 */ char key[40]
     }
 
-## 0x15e
+## 0x15e PACKET_ZC_ACK_DISORGANIZE_GUILD_RESULT
 ----------------------------
 
     struct PACKET_ZC_ACK_DISORGANIZE_GUILD_RESULT {
@@ -2762,7 +2810,7 @@
      /* this+0x2 */ int reason
     }
 
-## 0x15f
+## 0x15f PACKET_ZC_ACK_DISORGANIZE_GUILD
 ----------------------------
 
     struct PACKET_ZC_ACK_DISORGANIZE_GUILD {
@@ -2770,13 +2818,15 @@
      /* this+0x2 */ char reasonDesc[40]
     }
 
-## 0x160
+## 0x160 PACKET_ZC_POSITION_INFO
 ----------------------------
 
     struct PACKET_ZC_POSITION_INFO {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct GUILD_MEMBER_POSITION_INFO memberInfo[...] { // Size 16
+     /* this+0x4 */ struct GUILD_MEMBER_POSITION_INFO memberInfo[...] 
+     { 
+        // Size 16
        /* this+0x0 */ int positionID
        /* this+0x4 */ int right
        /* this+0x8 */ int ranking
@@ -2784,13 +2834,15 @@
      }
     }
 
-## 0x161
+## 0x161 PACKET_CZ_REG_CHANGE_GUILD_POSITIONINFO
 ----------------------------
 
     struct PACKET_CZ_REG_CHANGE_GUILD_POSITIONINFO {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct GUILD_REG_POSITION_INFO memberList[...] { // Size 40
+     /* this+0x4 */ struct GUILD_REG_POSITION_INFO memberList[...] 
+     { 
+        // Size 40
        /* this+0x0 */ int positionID
        /* this+0x4 */ int right
        /* this+0x8 */ int ranking
@@ -2799,14 +2851,16 @@
      }
     }
 
-## 0x162
+## 0x162 PACKET_ZC_GUILD_SKILLINFO
 ----------------------------
 
     struct PACKET_ZC_GUILD_SKILLINFO {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ short skillPoint
-     /* this+0x6 */ struct SKILLINFO skillList[...] { // Size 37
+     /* this+0x6 */ struct SKILLINFO skillList[...] 
+     { 
+        // Size 37
        /* this+0x0 */ unsigned short SKID
        /* this+0x2 */ int type
        /* this+0x6 */ short level
@@ -2817,26 +2871,30 @@
      }
     }
 
-## 0x163
+## 0x163 PACKET_ZC_BAN_LIST
 ----------------------------
 
     struct PACKET_ZC_BAN_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct GUILD_BAN_INFO banList[...] { // Size 88
+     /* this+0x4 */ struct GUILD_BAN_INFO banList[...] 
+     { 
+        // Size 88
        /* this+0x0 */ char charname[24]
        /* this+0x18 */ char account[24]
        /* this+0x30 */ char reason[40]
      }
     }
 
-## 0x164
+## 0x164 PACKET_ZC_OTHER_GUILD_LIST
 ----------------------------
 
     struct PACKET_ZC_OTHER_GUILD_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct OTHER_GUILD_INFO guildList[...] { // Size 36
+     /* this+0x4 */ struct OTHER_GUILD_INFO guildList[...] 
+     { 
+        // Size 36
        /* this+0x0 */ char guildname[24]
        /* this+0x18 */ int guildLevel
        /* this+0x1c */ int guildMemberSize
@@ -2844,7 +2902,7 @@
      }
     }
 
-## 0x165
+## 0x165 PACKET_CZ_REQ_MAKE_GUILD
 ----------------------------
 
     struct PACKET_CZ_REQ_MAKE_GUILD {
@@ -2853,19 +2911,21 @@
      /* this+0x6 */ char GName[24]
     }
 
-## 0x166
+## 0x166 PACKET_ZC_POSITION_ID_NAME_INFO
 ----------------------------
 
     struct PACKET_ZC_POSITION_ID_NAME_INFO {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct MEMBER_POSITION_ID_NAME_INFO memberList[...] { // Size 28
+     /* this+0x4 */ struct MEMBER_POSITION_ID_NAME_INFO memberList[...] 
+     { 
+        // Size 28
        /* this+0x0 */ int positionID
        /* this+0x4 */ char posName[24]
      }
     }
 
-## 0x167
+## 0x167 PACKET_ZC_RESULT_MAKE_GUILD
 ----------------------------
 
     struct PACKET_ZC_RESULT_MAKE_GUILD {
@@ -2873,7 +2933,7 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0x168
+## 0x168 PACKET_CZ_REQ_JOIN_GUILD
 ----------------------------
 
     struct PACKET_CZ_REQ_JOIN_GUILD {
@@ -2883,7 +2943,7 @@
      /* this+0xa */ unsigned long MyGID
     }
 
-## 0x169
+## 0x169 PACKET_ZC_ACK_REQ_JOIN_GUILD
 ----------------------------
 
     struct PACKET_ZC_ACK_REQ_JOIN_GUILD {
@@ -2891,7 +2951,7 @@
      /* this+0x2 */ unsigned char answer
     }
 
-## 0x16a
+## 0x16a PACKET_ZC_REQ_JOIN_GUILD
 ----------------------------
 
     struct PACKET_ZC_REQ_JOIN_GUILD {
@@ -2900,7 +2960,7 @@
      /* this+0x6 */ char guildName[24]
     }
 
-## 0x16b
+## 0x16b PACKET_CZ_JOIN_GUILD
 ----------------------------
 
     struct PACKET_CZ_JOIN_GUILD {
@@ -2909,7 +2969,7 @@
      /* this+0x6 */ int answer
     }
 
-## 0x16c
+## 0x16c PACKET_ZC_UPDATE_GDID
 ----------------------------
 
     struct PACKET_ZC_UPDATE_GDID {
@@ -2922,7 +2982,7 @@
      /* this+0x13 */ char GName[24]
     }
 
-## 0x16d
+## 0x16d PACKET_ZC_UPDATE_CHARSTAT
 ----------------------------
 
     struct PACKET_ZC_UPDATE_CHARSTAT {
@@ -2932,7 +2992,7 @@
      /* this+0xa */ int status
     }
 
-## 0x16e
+## 0x16e PACKET_CZ_GUILD_NOTICE
 ----------------------------
 
     struct PACKET_CZ_GUILD_NOTICE {
@@ -2942,7 +3002,7 @@
      /* this+0x42 */ char notice[120]
     }
 
-## 0x16f
+## 0x16f PACKET_ZC_GUILD_NOTICE
 ----------------------------
 
     struct PACKET_ZC_GUILD_NOTICE {
@@ -2951,7 +3011,7 @@
      /* this+0x3e */ char notice[120]
     }
 
-## 0x170
+## 0x170 PACKET_CZ_REQ_ALLY_GUILD
 ----------------------------
 
     struct PACKET_CZ_REQ_ALLY_GUILD {
@@ -2961,7 +3021,7 @@
      /* this+0xa */ unsigned long MyGID
     }
 
-## 0x171
+## 0x171 PACKET_ZC_REQ_ALLY_GUILD
 ----------------------------
 
     struct PACKET_ZC_REQ_ALLY_GUILD {
@@ -2970,7 +3030,7 @@
      /* this+0x6 */ char guildName[24]
     }
 
-## 0x172
+## 0x172 PACKET_CZ_ALLY_GUILD
 ----------------------------
 
     struct PACKET_CZ_ALLY_GUILD {
@@ -2979,7 +3039,7 @@
      /* this+0x6 */ int answer
     }
 
-## 0x173
+## 0x173 PACKET_ZC_ACK_REQ_ALLY_GUILD
 ----------------------------
 
     struct PACKET_ZC_ACK_REQ_ALLY_GUILD {
@@ -2987,13 +3047,15 @@
      /* this+0x2 */ unsigned char answer
     }
 
-## 0x174
+## 0x174 PACKET_ZC_ACK_CHANGE_GUILD_POSITIONINFO
 ----------------------------
 
     struct PACKET_ZC_ACK_CHANGE_GUILD_POSITIONINFO {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct GUILD_REG_POSITION_INFO memberList[...] { // Size 30
+     /* this+0x4 */ struct GUILD_REG_POSITION_INFO memberList[...] 
+     { 
+        // Size 30
        /* this+0x0 */ int positionID
        /* this+0x4 */ int right
        /* this+0x8 */ int ranking
@@ -3002,7 +3064,7 @@
      }
     }
 
-## 0x175
+## 0x175 PACKET_CZ_REQ_GUILD_MEMBER_INFO
 ----------------------------
 
     struct PACKET_CZ_REQ_GUILD_MEMBER_INFO {
@@ -3010,7 +3072,7 @@
      /* this+0x2 */ int GID
     }
 
-## 0x176
+## 0x176 PACKET_ZC_ACK_GUILD_MEMBER_INFO
 ----------------------------
 
     struct PACKET_ZC_ACK_GUILD_MEMBER_INFO {
@@ -3031,7 +3093,7 @@
      }
     }
 
-## 0x177
+## 0x177 PACKET_ZC_ITEMIDENTIFY_LIST
 ----------------------------
 
     struct PACKET_ZC_ITEMIDENTIFY_LIST {
@@ -3040,7 +3102,7 @@
      /* this+0x4 */ unsigned short ITIDList[...]
     }
 
-## 0x178
+## 0x178 PACKET_CZ_REQ_ITEMIDENTIFY
 ----------------------------
 
     struct PACKET_CZ_REQ_ITEMIDENTIFY {
@@ -3048,7 +3110,7 @@
      /* this+0x2 */ short index
     }
 
-## 0x179
+## 0x179 PACKET_ZC_ACK_ITEMIDENTIFY
 ----------------------------
 
     struct PACKET_ZC_ACK_ITEMIDENTIFY {
@@ -3057,7 +3119,7 @@
      /* this+0x4 */ unsigned char result
     }
 
-## 0x17a
+## 0x17a PACKET_CZ_REQ_ITEMCOMPOSITION_LIST
 ----------------------------
 
     struct PACKET_CZ_REQ_ITEMCOMPOSITION_LIST {
@@ -3065,7 +3127,7 @@
      /* this+0x2 */ short cardIndex
     }
 
-## 0x17b
+## 0x17b PACKET_ZC_ITEMCOMPOSITION_LIST
 ----------------------------
 
     struct PACKET_ZC_ITEMCOMPOSITION_LIST {
@@ -3074,7 +3136,7 @@
      /* this+0x4 */ unsigned short ITIDList[...]
     }
 
-## 0x17c
+## 0x17c PACKET_CZ_REQ_ITEMCOMPOSITION
 ----------------------------
 
     struct PACKET_CZ_REQ_ITEMCOMPOSITION {
@@ -3083,7 +3145,7 @@
      /* this+0x4 */ short equipIndex
     }
 
-## 0x17d
+## 0x17d PACKET_ZC_ACK_ITEMCOMPOSITION
 ----------------------------
 
     struct PACKET_ZC_ACK_ITEMCOMPOSITION {
@@ -3093,7 +3155,7 @@
      /* this+0x6 */ unsigned char result
     }
 
-## 0x17e
+## 0x17e PACKET_CZ_GUILD_CHAT
 ----------------------------
 
     struct PACKET_CZ_GUILD_CHAT {
@@ -3102,7 +3164,7 @@
      /* this+0x4 */ char msg[...]
     }
 
-## 0x17f
+## 0x17f PACKET_ZC_GUILD_CHAT
 ----------------------------
 
     struct PACKET_ZC_GUILD_CHAT {
@@ -3111,7 +3173,7 @@
      /* this+0x4 */ char msg[...]
     }
 
-## 0x180
+## 0x180 PACKET_CZ_REQ_HOSTILE_GUILD
 ----------------------------
 
     struct PACKET_CZ_REQ_HOSTILE_GUILD {
@@ -3119,7 +3181,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x181
+## 0x181 PACKET_ZC_ACK_REQ_HOSTILE_GUILD
 ----------------------------
 
     struct PACKET_ZC_ACK_REQ_HOSTILE_GUILD {
@@ -3127,7 +3189,7 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0x182
+## 0x182 PACKET_ZC_MEMBER_ADD
 ----------------------------
 
     struct PACKET_ZC_MEMBER_ADD {
@@ -3148,7 +3210,7 @@
      }
     }
 
-## 0x183
+## 0x183 PACKET_CZ_REQ_DELETE_RELATED_GUILD
 ----------------------------
 
     struct PACKET_CZ_REQ_DELETE_RELATED_GUILD {
@@ -3157,7 +3219,7 @@
      /* this+0x6 */ int Relation
     }
 
-## 0x184
+## 0x184 PACKET_ZC_DELETE_RELATED_GUILD
 ----------------------------
 
     struct PACKET_ZC_DELETE_RELATED_GUILD {
@@ -3166,7 +3228,7 @@
      /* this+0x6 */ int Relation
     }
 
-## 0x185
+## 0x185 PACKET_ZC_ADD_RELATED_GUILD
 ----------------------------
 
     struct PACKET_ZC_ADD_RELATED_GUILD {
@@ -3178,7 +3240,7 @@
      }
     }
 
-## 0x186
+## 0x186 PACKET_COLLECTORDEAD
 ----------------------------
 
     struct PACKET_COLLECTORDEAD {
@@ -3186,7 +3248,7 @@
      /* this+0x2 */ unsigned long ServerID
     }
 
-## 0x187
+## 0x187 PACKET_PING
 ----------------------------
 
     struct PACKET_PING {
@@ -3194,7 +3256,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x188
+## 0x188 PACKET_ZC_ACK_ITEMREFINING
 ----------------------------
 
     struct PACKET_ZC_ACK_ITEMREFINING {
@@ -3204,7 +3266,7 @@
      /* this+0x6 */ short refiningLevel
     }
 
-## 0x189
+## 0x189 PACKET_ZC_NOTIFY_MAPINFO
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_MAPINFO {
@@ -3212,7 +3274,7 @@
      /* this+0x2 */ short type
     }
 
-## 0x18a
+## 0x18a PACKET_CZ_REQ_DISCONNECT
 ----------------------------
 
     struct PACKET_CZ_REQ_DISCONNECT {
@@ -3220,7 +3282,7 @@
      /* this+0x2 */ short type
     }
 
-## 0x18b
+## 0x18b PACKET_ZC_ACK_REQ_DISCONNECT
 ----------------------------
 
     struct PACKET_ZC_ACK_REQ_DISCONNECT {
@@ -3228,7 +3290,7 @@
      /* this+0x2 */ short result
     }
 
-## 0x18c
+## 0x18c PACKET_ZC_MONSTER_INFO
 ----------------------------
 
     struct PACKET_ZC_MONSTER_INFO {
@@ -3254,7 +3316,7 @@
      }
     }
 
-## 0x18d
+## 0x18d PACKET_ZC_MAKABLEITEMLIST
 ----------------------------
 
     struct PACKET_ZC_MAKABLEITEMLIST {
@@ -3266,7 +3328,7 @@
      }
     }
 
-## 0x18e
+## 0x18e PACKET_CZ_REQMAKINGITEM
 ----------------------------
 
     struct PACKET_CZ_REQMAKINGITEM {
@@ -3277,7 +3339,7 @@
      }
     }
 
-## 0x18f
+## 0x18f PACKET_ZC_ACK_REQMAKINGITEM
 ----------------------------
 
     struct PACKET_ZC_ACK_REQMAKINGITEM {
@@ -3286,7 +3348,7 @@
      /* this+0x4 */ unsigned short ITID
     }
 
-## 0x190
+## 0x190 PACKET_CZ_USE_SKILL_TOGROUND_WITHTALKBOX
 ----------------------------
 
     struct PACKET_CZ_USE_SKILL_TOGROUND_WITHTALKBOX {
@@ -3298,7 +3360,7 @@
      /* this+0xa */ char contents[80]
     }
 
-## 0x191
+## 0x191 PACKET_ZC_TALKBOX_CHATCONTENTS
 ----------------------------
 
     struct PACKET_ZC_TALKBOX_CHATCONTENTS {
@@ -3307,7 +3369,7 @@
      /* this+0x6 */ char contents[80]
     }
 
-## 0x192
+## 0x192 PACKET_ZC_UPDATE_MAPINFO
 ----------------------------
 
     struct PACKET_ZC_UPDATE_MAPINFO {
@@ -3318,7 +3380,7 @@
      /* this+0x8 */ char mapName[16]
     }
 
-## 0x193
+## 0x193 PACKET_CZ_REQNAME_BYGID
 ----------------------------
 
     struct PACKET_CZ_REQNAME_BYGID {
@@ -3326,7 +3388,7 @@
      /* this+0x2 */ unsigned long GID
     }
 
-## 0x194
+## 0x194 PACKET_ZC_ACK_REQNAME_BYGID
 ----------------------------
 
     struct PACKET_ZC_ACK_REQNAME_BYGID {
@@ -3335,7 +3397,7 @@
      /* this+0x6 */ char CName[24]
     }
 
-## 0x195
+## 0x195 PACKET_ZC_ACK_REQNAMEALL
 ----------------------------
 
     struct PACKET_ZC_ACK_REQNAMEALL {
@@ -3347,7 +3409,7 @@
      /* this+0x4e */ char RName[24]
     }
 
-## 0x196
+## 0x196 PACKET_ZC_MSG_STATE_CHANGE
 ----------------------------
 
     struct PACKET_ZC_MSG_STATE_CHANGE {
@@ -3357,7 +3419,7 @@
      /* this+0x8 */ bool state
     }
 
-## 0x197
+## 0x197 PACKET_CZ_RESET
 ----------------------------
 
     struct PACKET_CZ_RESET {
@@ -3365,7 +3427,7 @@
      /* this+0x2 */ short type
     }
 
-## 0x198
+## 0x198 PACKET_CZ_CHANGE_MAPTYPE
 ----------------------------
 
     struct PACKET_CZ_CHANGE_MAPTYPE {
@@ -3375,7 +3437,7 @@
      /* this+0x6 */ short type
     }
 
-## 0x199
+## 0x199 PACKET_ZC_NOTIFY_MAPPROPERTY
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_MAPPROPERTY {
@@ -3383,7 +3445,7 @@
      /* this+0x2 */ short type
     }
 
-## 0x19a
+## 0x19a PACKET_ZC_NOTIFY_RANKING
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_RANKING {
@@ -3393,7 +3455,7 @@
      /* this+0xa */ int total
     }
 
-## 0x19b
+## 0x19b PACKET_ZC_NOTIFY_EFFECT
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_EFFECT {
@@ -3402,7 +3464,7 @@
      /* this+0x6 */ int effectID
     }
 
-## 0x19d
+## 0x19d PACKET_CZ_CHANGE_EFFECTSTATE
 ----------------------------
 
     struct PACKET_CZ_CHANGE_EFFECTSTATE {
@@ -3410,14 +3472,14 @@
      /* this+0x2 */ int EffectState
     }
 
-## 0x19e
+## 0x19e PACKET_ZC_START_CAPTURE
 ----------------------------
 
     struct PACKET_ZC_START_CAPTURE {
      /* this+0x0 */ short PacketType
     }
 
-## 0x19f
+## 0x19f PACKET_CZ_TRYCAPTURE_MONSTER
 ----------------------------
 
     struct PACKET_CZ_TRYCAPTURE_MONSTER {
@@ -3425,7 +3487,7 @@
      /* this+0x2 */ unsigned long targetAID
     }
 
-## 0x1a0
+## 0x1a0 PACKET_ZC_TRYCAPTURE_MONSTER
 ----------------------------
 
     struct PACKET_ZC_TRYCAPTURE_MONSTER {
@@ -3433,7 +3495,7 @@
      /* this+0x2 */ unsigned char result
     }
 
-## 0x1a1
+## 0x1a1 PACKET_CZ_COMMAND_PET
 ----------------------------
 
     struct PACKET_CZ_COMMAND_PET {
@@ -3441,7 +3503,7 @@
      /* this+0x2 */ char cSub
     }
 
-## 0x1a2
+## 0x1a2 PACKET_ZC_PROPERTY_PET
 ----------------------------
 
     struct PACKET_ZC_PROPERTY_PET {
@@ -3455,7 +3517,7 @@
      /* this+0x23 */ short job
     }
 
-## 0x1a3
+## 0x1a3 PACKET_ZC_FEED_PET
 ----------------------------
 
     struct PACKET_ZC_FEED_PET {
@@ -3464,7 +3526,7 @@
      /* this+0x3 */ unsigned short ITID
     }
 
-## 0x1a4
+## 0x1a4 PACKET_ZC_CHANGESTATE_PET
 ----------------------------
 
     struct PACKET_ZC_CHANGESTATE_PET {
@@ -3474,7 +3536,7 @@
      /* this+0x7 */ int data
     }
 
-## 0x1a5
+## 0x1a5 PACKET_CZ_RENAME_PET
 ----------------------------
 
     struct PACKET_CZ_RENAME_PET {
@@ -3482,18 +3544,20 @@
      /* this+0x2 */ char szName[24]
     }
 
-## 0x1a6
+## 0x1a6 PACKET_ZC_PETEGG_LIST
 ----------------------------
 
     struct PACKET_ZC_PETEGG_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct PETEGGITEM_INFO eggList[...] { // Size 2
+     /* this+0x4 */ struct PETEGGITEM_INFO eggList[...] 
+     { 
+        // Size 2
        /* this+0x0 */ short index
      }
     }
 
-## 0x1a7
+## 0x1a7 PACKET_CZ_SELECT_PETEGG
 ----------------------------
 
     struct PACKET_CZ_SELECT_PETEGG {
@@ -3501,7 +3565,7 @@
      /* this+0x2 */ short index
     }
 
-## 0x1a8
+## 0x1a8 PACKET_CZ_PETEGG_INFO
 ----------------------------
 
     struct PACKET_CZ_PETEGG_INFO {
@@ -3509,7 +3573,7 @@
      /* this+0x2 */ short index
     }
 
-## 0x1a9
+## 0x1a9 PACKET_CZ_PET_ACT
 ----------------------------
 
     struct PACKET_CZ_PET_ACT {
@@ -3517,7 +3581,7 @@
      /* this+0x2 */ int data
     }
 
-## 0x1aa
+## 0x1aa PACKET_ZC_PET_ACT
 ----------------------------
 
     struct PACKET_ZC_PET_ACT {
@@ -3526,7 +3590,7 @@
      /* this+0x6 */ int data
     }
 
-## 0x1ab
+## 0x1ab PACKET_ZC_PAR_CHANGE_USER
 ----------------------------
 
     struct PACKET_ZC_PAR_CHANGE_USER {
@@ -3536,7 +3600,7 @@
      /* this+0x8 */ int count
     }
 
-## 0x1ac
+## 0x1ac PACKET_ZC_SKILL_UPDATE
 ----------------------------
 
     struct PACKET_ZC_SKILL_UPDATE {
@@ -3544,18 +3608,20 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x1ad
+## 0x1ad PACKET_ZC_MAKINGARROW_LIST
 ----------------------------
 
     struct PACKET_ZC_MAKINGARROW_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct ARROWITEM_INFO arrowList[...] { // Size 2
+     /* this+0x4 */ struct ARROWITEM_INFO arrowList[...] 
+     { 
+        // Size 2
        /* this+0x0 */ short index
      }
     }
 
-## 0x1ae
+## 0x1ae PACKET_CZ_REQ_MAKINGARROW
 ----------------------------
 
     struct PACKET_CZ_REQ_MAKINGARROW {
@@ -3563,7 +3629,7 @@
      /* this+0x2 */ unsigned short id
     }
 
-## 0x1af
+## 0x1af PACKET_CZ_REQ_CHANGECART
 ----------------------------
 
     struct PACKET_CZ_REQ_CHANGECART {
@@ -3571,7 +3637,7 @@
      /* this+0x2 */ short num
     }
 
-## 0x1b0
+## 0x1b0 PACKET_ZC_NPCSPRITE_CHANGE
 ----------------------------
 
     struct PACKET_ZC_NPCSPRITE_CHANGE {
@@ -3581,7 +3647,7 @@
      /* this+0x7 */ unsigned long value
     }
 
-## 0x1b1
+## 0x1b1 PACKET_ZC_SHOWDIGIT
 ----------------------------
 
     struct PACKET_ZC_SHOWDIGIT {
@@ -3590,7 +3656,7 @@
      /* this+0x3 */ int value
     }
 
-## 0x1b2
+## 0x1b2 PACKET_CZ_REQ_OPENSTORE2
 ----------------------------
 
     struct PACKET_CZ_REQ_OPENSTORE2 {
@@ -3598,14 +3664,16 @@
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ char storeName[80]
      /* this+0x54 */ bool result
-     /* this+0x55 */ struct STORE_ITEM storeList[...] { // Size 8
+     /* this+0x55 */ struct STORE_ITEM storeList[...] 
+     { 
+        // Size 8
        /* this+0x0 */ short index
        /* this+0x2 */ short count
        /* this+0x4 */ int Price
      }
     }
 
-## 0x1b3
+## 0x1b3 PACKET_ZC_SHOW_IMAGE2
 ----------------------------
 
     struct PACKET_ZC_SHOW_IMAGE2 {
@@ -3614,7 +3682,7 @@
      /* this+0x42 */ unsigned char type
     }
 
-## 0x1b4
+## 0x1b4 PACKET_ZC_CHANGE_GUILD
 ----------------------------
 
     struct PACKET_ZC_CHANGE_GUILD {
@@ -3624,7 +3692,7 @@
      /* this+0xa */ short emblemVersion
     }
 
-## 0x1b5
+## 0x1b5 PACKET_SC_BILLING_INFO
 ----------------------------
 
     struct PACKET_SC_BILLING_INFO {
@@ -3635,7 +3703,7 @@
      /* this+0xe */ unsigned long dwReserved2
     }
 
-## 0x1b6
+## 0x1b6 PACKET_ZC_GUILD_INFO2
 ----------------------------
 
     struct PACKET_ZC_GUILD_INFO2 {
@@ -3657,7 +3725,7 @@
      /* this+0x6e */ int zeny
     }
 
-## 0x1b7
+## 0x1b7 PACKET_CZ_GUILD_ZENY
 ----------------------------
 
     struct PACKET_CZ_GUILD_ZENY {
@@ -3665,7 +3733,7 @@
      /* this+0x2 */ int zeny
     }
 
-## 0x1b8
+## 0x1b8 PACKET_ZC_GUILD_ZENY_ACK
 ----------------------------
 
     struct PACKET_ZC_GUILD_ZENY_ACK {
@@ -3673,7 +3741,7 @@
      /* this+0x2 */ unsigned char ret
     }
 
-## 0x1b9
+## 0x1b9 PACKET_ZC_DISPEL
 ----------------------------
 
     struct PACKET_ZC_DISPEL {
@@ -3681,7 +3749,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x1ba
+## 0x1ba PACKET_CZ_REMOVE_AID
 ----------------------------
 
     struct PACKET_CZ_REMOVE_AID {
@@ -3689,7 +3757,7 @@
      /* this+0x2 */ char AccountName[24]
     }
 
-## 0x1bb
+## 0x1bb PACKET_CZ_SHIFT
 ----------------------------
 
     struct PACKET_CZ_SHIFT {
@@ -3697,7 +3765,7 @@
      /* this+0x2 */ char CharacterName[24]
     }
 
-## 0x1bc
+## 0x1bc PACKET_CZ_RECALL
 ----------------------------
 
     struct PACKET_CZ_RECALL {
@@ -3705,7 +3773,7 @@
      /* this+0x2 */ char AccountName[24]
     }
 
-## 0x1bd
+## 0x1bd PACKET_CZ_RECALL_GID
 ----------------------------
 
     struct PACKET_CZ_RECALL_GID {
@@ -3713,14 +3781,14 @@
      /* this+0x2 */ char CharacterName[24]
     }
 
-## 0x1be
+## 0x1be PACKET_AC_ASK_PNGAMEROOM
 ----------------------------
 
     struct PACKET_AC_ASK_PNGAMEROOM {
      /* this+0x0 */ short PacketType
     }
 
-## 0x1bf
+## 0x1bf PACKET_CA_REPLY_PNGAMEROOM
 ----------------------------
 
     struct PACKET_CA_REPLY_PNGAMEROOM {
@@ -3728,14 +3796,14 @@
      /* this+0x2 */ unsigned char Permission
     }
 
-## 0x1c0
+## 0x1c0 PACKET_CZ_REQ_REMAINTIME
 ----------------------------
 
     struct PACKET_CZ_REQ_REMAINTIME {
      /* this+0x0 */ short PacketType
     }
 
-## 0x1c1
+## 0x1c1 PACKET_ZC_REPLY_REMAINTIME
 ----------------------------
 
     struct PACKET_ZC_REPLY_REMAINTIME {
@@ -3745,7 +3813,7 @@
      /* this+0xa */ int RemainTime
     }
 
-## 0x1c2
+## 0x1c2 PACKET_ZC_INFO_REMAINTIME
 ----------------------------
 
     struct PACKET_ZC_INFO_REMAINTIME {
@@ -3754,7 +3822,7 @@
      /* this+0x6 */ int RemainTime
     }
 
-## 0x1c3
+## 0x1c3 PACKET_ZC_BROADCAST2
 ----------------------------
 
     struct PACKET_ZC_BROADCAST2 {
@@ -3768,7 +3836,7 @@
      /* this+0x10 */ char msg[...]
     }
 
-## 0x1c4
+## 0x1c4 PACKET_ZC_ADD_ITEM_TO_STORE2
 ----------------------------
 
     struct PACKET_ZC_ADD_ITEM_TO_STORE2 {
@@ -3788,7 +3856,7 @@
      }
     }
 
-## 0x1c5
+## 0x1c5 PACKET_ZC_ADD_ITEM_TO_CART2
 ----------------------------
 
     struct PACKET_ZC_ADD_ITEM_TO_CART2 {
@@ -3808,7 +3876,7 @@
      }
     }
 
-## 0x1c6
+## 0x1c6 PACKET_CS_REQ_ENCRYPTION
 ----------------------------
 
     struct PACKET_CS_REQ_ENCRYPTION {
@@ -3817,14 +3885,14 @@
      /* this+0x3 */ char decCount
     }
 
-## 0x1c7
+## 0x1c7 PACKET_SC_ACK_ENCRYPTION
 ----------------------------
 
     struct PACKET_SC_ACK_ENCRYPTION {
      /* this+0x0 */ short PacketType
     }
 
-## 0x1c8
+## 0x1c8 PACKET_ZC_USE_ITEM_ACK2
 ----------------------------
 
     struct PACKET_ZC_USE_ITEM_ACK2 {
@@ -3836,7 +3904,7 @@
      /* this+0xc */ bool result
     }
 
-## 0x1c9
+## 0x1c9 PACKET_ZC_SKILL_ENTRY2
 ----------------------------
 
     struct PACKET_ZC_SKILL_ENTRY2 {
@@ -3851,7 +3919,7 @@
      /* this+0x11 */ char msg[80]
     }
 
-## 0x1ca
+## 0x1ca PACKET_CZ_REQMAKINGHOMUN
 ----------------------------
 
     struct PACKET_CZ_REQMAKINGHOMUN {
@@ -3859,7 +3927,7 @@
      /* this+0x2 */ bool result
     }
 
-## 0x1cb
+## 0x1cb PACKET_CZ_MONSTER_TALK
 ----------------------------
 
     struct PACKET_CZ_MONSTER_TALK {
@@ -3870,7 +3938,7 @@
      /* this+0x8 */ unsigned char arg1
     }
 
-## 0x1cc
+## 0x1cc PACKET_ZC_MONSTER_TALK
 ----------------------------
 
     struct PACKET_ZC_MONSTER_TALK {
@@ -3881,7 +3949,7 @@
      /* this+0x8 */ unsigned char arg1
     }
 
-## 0x1cd
+## 0x1cd PACKET_ZC_AUTOSPELLLIST
 ----------------------------
 
     struct PACKET_ZC_AUTOSPELLLIST {
@@ -3889,7 +3957,7 @@
      /* this+0x2 */ int SKID[7]
     }
 
-## 0x1ce
+## 0x1ce PACKET_CZ_SELECTAUTOSPELL
 ----------------------------
 
     struct PACKET_CZ_SELECTAUTOSPELL {
@@ -3897,7 +3965,7 @@
      /* this+0x2 */ int SKID
     }
 
-## 0x1cf
+## 0x1cf PACKET_ZC_DEVOTIONLIST
 ----------------------------
 
     struct PACKET_ZC_DEVOTIONLIST {
@@ -3907,7 +3975,7 @@
      /* this+0x1a */ short range
     }
 
-## 0x1d0
+## 0x1d0 PACKET_ZC_SPIRITS
 ----------------------------
 
     struct PACKET_ZC_SPIRITS {
@@ -3916,7 +3984,7 @@
      /* this+0x6 */ short num
     }
 
-## 0x1d1
+## 0x1d1 PACKET_ZC_BLADESTOP
 ----------------------------
 
     struct PACKET_ZC_BLADESTOP {
@@ -3926,7 +3994,7 @@
      /* this+0xa */ int flag
     }
 
-## 0x1d2
+## 0x1d2 PACKET_ZC_COMBODELAY
 ----------------------------
 
     struct PACKET_ZC_COMBODELAY {
@@ -3935,7 +4003,7 @@
      /* this+0x6 */ unsigned long delayTime
     }
 
-## 0x1d3
+## 0x1d3 PACKET_ZC_SOUND
 ----------------------------
 
     struct PACKET_ZC_SOUND {
@@ -3946,7 +4014,7 @@
      /* this+0x1f */ unsigned long NAID
     }
 
-## 0x1d4
+## 0x1d4 PACKET_ZC_OPEN_EDITDLGSTR
 ----------------------------
 
     struct PACKET_ZC_OPEN_EDITDLGSTR {
@@ -3954,7 +4022,7 @@
      /* this+0x2 */ unsigned long NAID
     }
 
-## 0x1d5
+## 0x1d5 PACKET_CZ_INPUT_EDITDLGSTR
 ----------------------------
 
     struct PACKET_CZ_INPUT_EDITDLGSTR {
@@ -3964,7 +4032,7 @@
      /* this+0x8 */ char msg[...]
     }
 
-## 0x1d6
+## 0x1d6 PACKET_ZC_NOTIFY_MAPPROPERTY2
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_MAPPROPERTY2 {
@@ -3972,7 +4040,7 @@
      /* this+0x2 */ short type
     }
 
-## 0x1d7
+## 0x1d7 PACKET_ZC_SPRITE_CHANGE2
 ----------------------------
 
     struct PACKET_ZC_SPRITE_CHANGE2 {
@@ -3982,7 +4050,7 @@
      /* this+0x7 */ int value
     }
 
-## 0x1d8
+## 0x1d8 PACKET_ZC_NOTIFY_STANDENTRY2
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_STANDENTRY2 {
@@ -4014,7 +4082,7 @@
      /* this+0x34 */ short clevel
     }
 
-## 0x1d9
+## 0x1d9 PACKET_ZC_NOTIFY_NEWENTRY2
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_NEWENTRY2 {
@@ -4045,7 +4113,7 @@
      /* this+0x33 */ short clevel
     }
 
-## 0x1da
+## 0x1da PACKET_ZC_NOTIFY_MOVEENTRY2
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_MOVEENTRY2 {
@@ -4077,14 +4145,14 @@
      /* this+0x3a */ short clevel
     }
 
-## 0x1db
+## 0x1db PACKET_CA_REQ_HASH
 ----------------------------
 
     struct PACKET_CA_REQ_HASH {
      /* this+0x0 */ short PacketType
     }
 
-## 0x1dc
+## 0x1dc PACKET_AC_ACK_HASH
 ----------------------------
 
     struct PACKET_AC_ACK_HASH {
@@ -4093,7 +4161,7 @@
      /* this+0x4 */ unsigned char secret[...]
     }
 
-## 0x1dd
+## 0x1dd PACKET_CA_LOGIN2
 ----------------------------
 
     struct PACKET_CA_LOGIN2 {
@@ -4104,7 +4172,7 @@
      /* this+0x2e */ unsigned char clienttype
     }
 
-## 0x1de
+## 0x1de PACKET_ZC_NOTIFY_SKILL2
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_SKILL2 {
@@ -4121,7 +4189,7 @@
      /* this+0x20 */ unsigned char action
     }
 
-## 0x1df
+## 0x1df PACKET_CZ_REQ_ACCOUNTNAME
 ----------------------------
 
     struct PACKET_CZ_REQ_ACCOUNTNAME {
@@ -4129,7 +4197,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x1e0
+## 0x1e0 PACKET_ZC_ACK_ACCOUNTNAME
 ----------------------------
 
     struct PACKET_ZC_ACK_ACCOUNTNAME {
@@ -4138,7 +4206,7 @@
      /* this+0x6 */ char name[24]
     }
 
-## 0x1e1
+## 0x1e1 PACKET_ZC_SPIRITS2
 ----------------------------
 
     struct PACKET_ZC_SPIRITS2 {
@@ -4147,7 +4215,7 @@
      /* this+0x6 */ short num
     }
 
-## 0x1e2
+## 0x1e2 PACKET_ZC_REQ_COUPLE
 ----------------------------
 
     struct PACKET_ZC_REQ_COUPLE {
@@ -4157,7 +4225,7 @@
      /* this+0xa */ char name[24]
     }
 
-## 0x1e3
+## 0x1e3 PACKET_CZ_JOIN_COUPLE
 ----------------------------
 
     struct PACKET_CZ_JOIN_COUPLE {
@@ -4167,14 +4235,14 @@
      /* this+0xa */ int answer
     }
 
-## 0x1e4
+## 0x1e4 PACKET_ZC_START_COUPLE
 ----------------------------
 
     struct PACKET_ZC_START_COUPLE {
      /* this+0x0 */ short PacketType
     }
 
-## 0x1e5
+## 0x1e5 PACKET_CZ_REQ_JOIN_COUPLE
 ----------------------------
 
     struct PACKET_CZ_REQ_JOIN_COUPLE {
@@ -4182,7 +4250,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x1e6
+## 0x1e6 PACKET_ZC_COUPLENAME
 ----------------------------
 
     struct PACKET_ZC_COUPLENAME {
@@ -4190,14 +4258,14 @@
      /* this+0x2 */ char CoupleName[24]
     }
 
-## 0x1e7
+## 0x1e7 PACKET_CZ_DORIDORI
 ----------------------------
 
     struct PACKET_CZ_DORIDORI {
      /* this+0x0 */ short PacketType
     }
 
-## 0x1e8
+## 0x1e8 PACKET_CZ_MAKE_GROUP2
 ----------------------------
 
     struct PACKET_CZ_MAKE_GROUP2 {
@@ -4207,7 +4275,7 @@
      /* this+0x1b */ unsigned char ItemDivisionRule
     }
 
-## 0x1e9
+## 0x1e9 PACKET_ZC_ADD_MEMBER_TO_GROUP2
 ----------------------------
 
     struct PACKET_ZC_ADD_MEMBER_TO_GROUP2 {
@@ -4224,7 +4292,7 @@
      /* this+0x50 */ unsigned char ItemDivisionRule
     }
 
-## 0x1ea
+## 0x1ea PACKET_ZC_CONGRATULATION
 ----------------------------
 
     struct PACKET_ZC_CONGRATULATION {
@@ -4232,7 +4300,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x1eb
+## 0x1eb PACKET_ZC_NOTIFY_POSITION_TO_GUILDM
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_POSITION_TO_GUILDM {
@@ -4242,7 +4310,7 @@
      /* this+0x8 */ short yPos
     }
 
-## 0x1ec
+## 0x1ec PACKET_ZC_GUILD_MEMBER_MAP_CHANGE
 ----------------------------
 
     struct PACKET_ZC_GUILD_MEMBER_MAP_CHANGE {
@@ -4252,20 +4320,22 @@
      /* this+0xa */ char mapName[16]
     }
 
-## 0x1ed
+## 0x1ed PACKET_CZ_CHOPOKGI
 ----------------------------
 
     struct PACKET_CZ_CHOPOKGI {
      /* this+0x0 */ short PacketType
     }
 
-## 0x1ee
+## 0x1ee PACKET_ZC_NORMAL_ITEMLIST2
 ----------------------------
 
     struct PACKET_ZC_NORMAL_ITEMLIST2 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct NORMALITEM_EXTRAINFO2 ItemInfo[...] { // Size 18
+     /* this+0x4 */ struct NORMALITEM_EXTRAINFO2 ItemInfo[...] 
+     { 
+        // Size 18
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -4281,13 +4351,15 @@
      }
     }
 
-## 0x1ef
+## 0x1ef PACKET_ZC_CART_NORMAL_ITEMLIST2
 ----------------------------
 
     struct PACKET_ZC_CART_NORMAL_ITEMLIST2 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct NORMALITEM_EXTRAINFO2 ItemInfo[...] { // Size 18
+     /* this+0x4 */ struct NORMALITEM_EXTRAINFO2 ItemInfo[...] 
+     { 
+        // Size 18
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -4303,13 +4375,15 @@
      }
     }
 
-## 0x1f0
+## 0x1f0 PACKET_ZC_STORE_NORMAL_ITEMLIST2
 ----------------------------
 
     struct PACKET_ZC_STORE_NORMAL_ITEMLIST2 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct NORMALITEM_EXTRAINFO2 ItemInfo[...] { // Size 18
+     /* this+0x4 */ struct NORMALITEM_EXTRAINFO2 ItemInfo[...] 
+     { 
+        // Size 18
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -4325,7 +4399,7 @@
      }
     }
 
-## 0x1f1
+## 0x1f1 PACKET_AC_NOTIFY_ERROR
 ----------------------------
 
     struct PACKET_AC_NOTIFY_ERROR {
@@ -4334,7 +4408,7 @@
      /* this+0x4 */ char msg[...]
     }
 
-## 0x1f2
+## 0x1f2 PACKET_ZC_UPDATE_CHARSTAT2
 ----------------------------
 
     struct PACKET_ZC_UPDATE_CHARSTAT2 {
@@ -4347,7 +4421,7 @@
      /* this+0x12 */ short headPalette
     }
 
-## 0x1f3
+## 0x1f3 PACKET_ZC_NOTIFY_EFFECT2
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_EFFECT2 {
@@ -4356,7 +4430,7 @@
      /* this+0x6 */ int effectID
     }
 
-## 0x1f4
+## 0x1f4 PACKET_ZC_REQ_EXCHANGE_ITEM2
 ----------------------------
 
     struct PACKET_ZC_REQ_EXCHANGE_ITEM2 {
@@ -4366,7 +4440,7 @@
      /* this+0x1e */ short level
     }
 
-## 0x1f5
+## 0x1f5 PACKET_ZC_ACK_EXCHANGE_ITEM2
 ----------------------------
 
     struct PACKET_ZC_ACK_EXCHANGE_ITEM2 {
@@ -4376,7 +4450,7 @@
      /* this+0x7 */ short level
     }
 
-## 0x1f6
+## 0x1f6 PACKET_ZC_REQ_BABY
 ----------------------------
 
     struct PACKET_ZC_REQ_BABY {
@@ -4386,7 +4460,7 @@
      /* this+0xa */ char name[24]
     }
 
-## 0x1f7
+## 0x1f7 PACKET_CZ_JOIN_BABY
 ----------------------------
 
     struct PACKET_CZ_JOIN_BABY {
@@ -4396,14 +4470,14 @@
      /* this+0xa */ int answer
     }
 
-## 0x1f8
+## 0x1f8 PACKET_ZC_START_BABY
 ----------------------------
 
     struct PACKET_ZC_START_BABY {
      /* this+0x0 */ short PacketType
     }
 
-## 0x1f9
+## 0x1f9 PACKET_CZ_REQ_JOIN_BABY
 ----------------------------
 
     struct PACKET_CZ_REQ_JOIN_BABY {
@@ -4411,7 +4485,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x1fa
+## 0x1fa PACKET_CA_LOGIN3
 ----------------------------
 
     struct PACKET_CA_LOGIN3 {
@@ -4423,7 +4497,7 @@
      /* this+0x2f */ unsigned char ClientInfo
     }
 
-## 0x1fb
+## 0x1fb PACKET_CH_DELETE_CHAR2
 ----------------------------
 
     struct PACKET_CH_DELETE_CHAR2 {
@@ -4432,13 +4506,15 @@
      /* this+0x6 */ char key[50]
     }
 
-## 0x1fc
+## 0x1fc PACKET_ZC_REPAIRITEMLIST
 ----------------------------
 
     struct PACKET_ZC_REPAIRITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct REPAIRITEM_INFO itemList[...] { // Size 13
+     /* this+0x4 */ struct REPAIRITEM_INFO itemList[...] 
+     { 
+        // Size 13
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char refiningLevel
@@ -4451,7 +4527,7 @@
      }
     }
 
-## 0x1fd
+## 0x1fd PACKET_CZ_REQ_ITEMREPAIR
 ----------------------------
 
     struct PACKET_CZ_REQ_ITEMREPAIR {
@@ -4469,7 +4545,7 @@
      }
     }
 
-## 0x1fe
+## 0x1fe PACKET_ZC_ACK_ITEMREPAIR
 ----------------------------
 
     struct PACKET_ZC_ACK_ITEMREPAIR {
@@ -4478,7 +4554,7 @@
      /* this+0x4 */ unsigned char result
     }
 
-## 0x1ff
+## 0x1ff PACKET_ZC_HIGHJUMP
 ----------------------------
 
     struct PACKET_ZC_HIGHJUMP {
@@ -4488,7 +4564,7 @@
      /* this+0x8 */ short yPos
     }
 
-## 0x200
+## 0x200 PACKET_CA_CONNECT_INFO_CHANGED
 ----------------------------
 
     struct PACKET_CA_CONNECT_INFO_CHANGED {
@@ -4496,20 +4572,22 @@
      /* this+0x2 */ unsigned char ID[24]
     }
 
-## 0x201
+## 0x201 PACKET_ZC_FRIENDS_LIST
 ----------------------------
 
     struct PACKET_ZC_FRIENDS_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct STRUCT_FRIEND friendList[...] { // Size 32
+     /* this+0x4 */ struct STRUCT_FRIEND friendList[...] 
+     { 
+        // Size 32
        /* this+0x0 */ unsigned long AID
        /* this+0x4 */ unsigned long GID
        /* this+0x8 */ char Name[24]
      }
     }
 
-## 0x202
+## 0x202 PACKET_CZ_ADD_FRIENDS
 ----------------------------
 
     struct PACKET_CZ_ADD_FRIENDS {
@@ -4517,7 +4595,7 @@
      /* this+0x2 */ char name[24]
     }
 
-## 0x203
+## 0x203 PACKET_CZ_DELETE_FRIENDS
 ----------------------------
 
     struct PACKET_CZ_DELETE_FRIENDS {
@@ -4526,7 +4604,7 @@
      /* this+0x6 */ unsigned long GID
     }
 
-## 0x204
+## 0x204 PACKET_CA_EXE_HASHCHECK
 ----------------------------
 
     struct PACKET_CA_EXE_HASHCHECK {
@@ -4534,7 +4612,7 @@
      /* this+0x2 */ unsigned char HashValue[16]
     }
 
-## 0x205
+## 0x205 PACKET_ZC_DIVORCE
 ----------------------------
 
     struct PACKET_ZC_DIVORCE {
@@ -4542,7 +4620,7 @@
      /* this+0x2 */ char name[24]
     }
 
-## 0x206
+## 0x206 PACKET_ZC_FRIENDS_STATE
 ----------------------------
 
     struct PACKET_ZC_FRIENDS_STATE {
@@ -4552,7 +4630,7 @@
      /* this+0xa */ bool State
     }
 
-## 0x207
+## 0x207 PACKET_ZC_REQ_ADD_FRIENDS
 ----------------------------
 
     struct PACKET_ZC_REQ_ADD_FRIENDS {
@@ -4562,7 +4640,7 @@
      /* this+0xa */ char Name[24]
     }
 
-## 0x208
+## 0x208 PACKET_CZ_ACK_REQ_ADD_FRIENDS
 ----------------------------
 
     struct PACKET_CZ_ACK_REQ_ADD_FRIENDS {
@@ -4572,7 +4650,7 @@
      /* this+0xa */ int Result
     }
 
-## 0x209
+## 0x209 PACKET_ZC_ADD_FRIENDS_LIST
 ----------------------------
 
     struct PACKET_ZC_ADD_FRIENDS_LIST {
@@ -4583,7 +4661,7 @@
      /* this+0xc */ char Name[24]
     }
 
-## 0x20a
+## 0x20a PACKET_ZC_DELETE_FRIENDS
 ----------------------------
 
     struct PACKET_ZC_DELETE_FRIENDS {
@@ -4592,7 +4670,7 @@
      /* this+0x6 */ unsigned long GID
     }
 
-## 0x20b
+## 0x20b PACKET_CH_EXE_HASHCHECK
 ----------------------------
 
     struct PACKET_CH_EXE_HASHCHECK {
@@ -4601,7 +4679,7 @@
      /* this+0x3 */ unsigned char HashValue[16]
     }
 
-## 0x20c
+## 0x20c PACKET_CZ_EXE_HASHCHECK
 ----------------------------
 
     struct PACKET_CZ_EXE_HASHCHECK {
@@ -4610,19 +4688,21 @@
      /* this+0x3 */ unsigned char HashValue[16]
     }
 
-## 0x20d
+## 0x20d PACKET_HC_BLOCK_CHARACTER
 ----------------------------
 
     struct PACKET_HC_BLOCK_CHARACTER {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct TAG_CHARACTER_BLOCK_INFO characterList[...] { // Size 24
+     /* this+0x4 */ struct TAG_CHARACTER_BLOCK_INFO characterList[...] 
+     { 
+        // Size 24
        /* this+0x0 */ unsigned long GID
        /* this+0x4 */ char szExpireDate[20]
      }
     }
 
-## 0x20e
+## 0x20e PACKET_ZC_STARSKILL
 ----------------------------
 
     struct PACKET_ZC_STARSKILL {
@@ -4633,7 +4713,7 @@
      /* this+0x1f */ unsigned char result
     }
 
-## 0x20f
+## 0x20f PACKET_CZ_REQ_PVPPOINT
 ----------------------------
 
     struct PACKET_CZ_REQ_PVPPOINT {
@@ -4642,7 +4722,7 @@
      /* this+0x6 */ unsigned long GID
     }
 
-## 0x210
+## 0x210 PACKET_ZC_ACK_PVPPOINT
 ----------------------------
 
     struct PACKET_ZC_ACK_PVPPOINT {
@@ -4656,7 +4736,7 @@
      }
     }
 
-## 0x211
+## 0x211 PACKET_ZH_MOVE_PVPWORLD
 ----------------------------
 
     struct PACKET_ZH_MOVE_PVPWORLD {
@@ -4664,7 +4744,7 @@
      /* this+0x2 */ unsigned long GID
     }
 
-## 0x212
+## 0x212 PACKET_CZ_REQ_GIVE_MANNER_BYNAME
 ----------------------------
 
     struct PACKET_CZ_REQ_GIVE_MANNER_BYNAME {
@@ -4672,7 +4752,7 @@
      /* this+0x2 */ char CharName[24]
     }
 
-## 0x213
+## 0x213 PACKET_CZ_REQ_STATUS_GM
 ----------------------------
 
     struct PACKET_CZ_REQ_STATUS_GM {
@@ -4680,7 +4760,7 @@
      /* this+0x2 */ char CharName[24]
     }
 
-## 0x214
+## 0x214 PACKET_ZC_ACK_STATUS_GM
 ----------------------------
 
     struct PACKET_ZC_ACK_STATUS_GM {
@@ -4713,7 +4793,7 @@
      /* this+0x28 */ short plusASPD
     }
 
-## 0x215
+## 0x215 PACKET_ZC_SKILLMSG
 ----------------------------
 
     struct PACKET_ZC_SKILLMSG {
@@ -4721,7 +4801,7 @@
      /* this+0x2 */ int MsgNo
     }
 
-## 0x216
+## 0x216 PACKET_ZC_BABYMSG
 ----------------------------
 
     struct PACKET_ZC_BABYMSG {
@@ -4729,21 +4809,21 @@
      /* this+0x2 */ int MsgNo
     }
 
-## 0x217
+## 0x217 PACKET_CZ_BLACKSMITH_RANK
 ----------------------------
 
     struct PACKET_CZ_BLACKSMITH_RANK {
      /* this+0x0 */ short PacketType
     }
 
-## 0x218
+## 0x218 PACKET_CZ_ALCHEMIST_RANK
 ----------------------------
 
     struct PACKET_CZ_ALCHEMIST_RANK {
      /* this+0x0 */ short PacketType
     }
 
-## 0x219
+## 0x219 PACKET_ZC_BLACKSMITH_RANK
 ----------------------------
 
     struct PACKET_ZC_BLACKSMITH_RANK {
@@ -4752,7 +4832,7 @@
      /* this+0xf2 */ int Point[10]
     }
 
-## 0x21a
+## 0x21a PACKET_ZC_ALCHEMIST_RANK
 ----------------------------
 
     struct PACKET_ZC_ALCHEMIST_RANK {
@@ -4761,7 +4841,7 @@
      /* this+0xf2 */ int Point[10]
     }
 
-## 0x21b
+## 0x21b PACKET_ZC_BLACKSMITH_POINT
 ----------------------------
 
     struct PACKET_ZC_BLACKSMITH_POINT {
@@ -4770,7 +4850,7 @@
      /* this+0x6 */ int TotalPoint
     }
 
-## 0x21c
+## 0x21c PACKET_ZC_ALCHEMIST_POINT
 ----------------------------
 
     struct PACKET_ZC_ALCHEMIST_POINT {
@@ -4779,7 +4859,7 @@
      /* this+0x6 */ int TotalPoint
     }
 
-## 0x21d
+## 0x21d PACKET_CZ_LESSEFFECT
 ----------------------------
 
     struct PACKET_CZ_LESSEFFECT {
@@ -4787,7 +4867,7 @@
      /* this+0x2 */ int isLess
     }
 
-## 0x21e
+## 0x21e PACKET_ZC_LESSEFFECT
 ----------------------------
 
     struct PACKET_ZC_LESSEFFECT {
@@ -4795,7 +4875,7 @@
      /* this+0x2 */ int isLess
     }
 
-## 0x21f
+## 0x21f PACKET_ZC_NOTIFY_PKINFO
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_PKINFO {
@@ -4810,7 +4890,7 @@
      }
     }
 
-## 0x220
+## 0x220 PACKET_ZC_NOTIFY_CRAZYKILLER
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_CRAZYKILLER {
@@ -4819,13 +4899,15 @@
      /* this+0x6 */ int isCrazyKiller
     }
 
-## 0x221
+## 0x221 PACKET_ZC_NOTIFY_WEAPONITEMLIST
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_WEAPONITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct REPAIRITEM_INFO itemList[...] { // Size 13
+     /* this+0x4 */ struct REPAIRITEM_INFO itemList[...] 
+     { 
+        // Size 13
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char refiningLevel
@@ -4838,7 +4920,7 @@
      }
     }
 
-## 0x222
+## 0x222 PACKET_CZ_REQ_WEAPONREFINE
 ----------------------------
 
     struct PACKET_CZ_REQ_WEAPONREFINE {
@@ -4846,7 +4928,7 @@
      /* this+0x2 */ int Index
     }
 
-## 0x223
+## 0x223 PACKET_ZC_ACK_WEAPONREFINE
 ----------------------------
 
     struct PACKET_ZC_ACK_WEAPONREFINE {
@@ -4855,7 +4937,7 @@
      /* this+0x6 */ unsigned short ITID
     }
 
-## 0x224
+## 0x224 PACKET_ZC_TAEKWON_POINT
 ----------------------------
 
     struct PACKET_ZC_TAEKWON_POINT {
@@ -4864,14 +4946,14 @@
      /* this+0x6 */ int TotalPoint
     }
 
-## 0x225
+## 0x225 PACKET_CZ_TAEKWON_RANK
 ----------------------------
 
     struct PACKET_CZ_TAEKWON_RANK {
      /* this+0x0 */ short PacketType
     }
 
-## 0x226
+## 0x226 PACKET_ZC_TAEKWON_RANK
 ----------------------------
 
     struct PACKET_ZC_TAEKWON_RANK {
@@ -4880,7 +4962,7 @@
      /* this+0xf2 */ int Point[10]
     }
 
-## 0x227
+## 0x227 PACKET_ZC_GAME_GUARD
 ----------------------------
 
     struct PACKET_ZC_GAME_GUARD {
@@ -4888,7 +4970,7 @@
      /* this+0x2 */ unsigned long AuthData[4]
     }
 
-## 0x228
+## 0x228 PACKET_CZ_ACK_GAME_GUARD
 ----------------------------
 
     struct PACKET_CZ_ACK_GAME_GUARD {
@@ -4896,7 +4978,7 @@
      /* this+0x2 */ unsigned long AuthData[4]
     }
 
-## 0x229
+## 0x229 PACKET_ZC_STATE_CHANGE3
 ----------------------------
 
     struct PACKET_ZC_STATE_CHANGE3 {
@@ -4908,7 +4990,7 @@
      /* this+0xe */ bool isPKModeON
     }
 
-## 0x22a
+## 0x22a PACKET_ZC_NOTIFY_STANDENTRY3
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_STANDENTRY3 {
@@ -4940,7 +5022,7 @@
      /* this+0x38 */ short clevel
     }
 
-## 0x22b
+## 0x22b PACKET_ZC_NOTIFY_NEWENTRY3
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_NEWENTRY3 {
@@ -4971,7 +5053,7 @@
      /* this+0x37 */ short clevel
     }
 
-## 0x22c
+## 0x22c PACKET_ZC_NOTIFY_MOVEENTRY3
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_MOVEENTRY3 {
@@ -5004,7 +5086,7 @@
      /* this+0x3f */ short clevel
     }
 
-## 0x22d
+## 0x22d PACKET_CZ_COMMAND_MER
 ----------------------------
 
     struct PACKET_CZ_COMMAND_MER {
@@ -5013,7 +5095,7 @@
      /* this+0x4 */ char command
     }
 
-## 0x22e
+## 0x22e PACKET_ZC_PROPERTY_HOMUN
 ----------------------------
 
     struct PACKET_ZC_PROPERTY_HOMUN {
@@ -5042,7 +5124,7 @@
      /* this+0x45 */ short ATKRange
     }
 
-## 0x230
+## 0x230 PACKET_ZC_CHANGESTATE_MER
 ----------------------------
 
     struct PACKET_ZC_CHANGESTATE_MER {
@@ -5053,7 +5135,7 @@
      /* this+0x8 */ int data
     }
 
-## 0x231
+## 0x231 PACKET_CZ_RENAME_MER
 ----------------------------
 
     struct PACKET_CZ_RENAME_MER {
@@ -5061,7 +5143,7 @@
      /* this+0x2 */ char name[24]
     }
 
-## 0x232
+## 0x232 PACKET_CZ_REQUEST_MOVENPC
 ----------------------------
 
     struct PACKET_CZ_REQUEST_MOVENPC {
@@ -5070,7 +5152,7 @@
      /* this+0x6 */ unsigned char dest[3]
     }
 
-## 0x233
+## 0x233 PACKET_CZ_REQUEST_ACTNPC
 ----------------------------
 
     struct PACKET_CZ_REQUEST_ACTNPC {
@@ -5080,7 +5162,7 @@
      /* this+0xa */ unsigned char action
     }
 
-## 0x234
+## 0x234 PACKET_CZ_REQUEST_MOVETOOWNER
 ----------------------------
 
     struct PACKET_CZ_REQUEST_MOVETOOWNER {
@@ -5088,7 +5170,7 @@
      /* this+0x2 */ unsigned long GID
     }
 
-## 0x23a
+## 0x23a PACKET_ZC_REQ_STORE_PASSWORD
 ----------------------------
 
     struct PACKET_ZC_REQ_STORE_PASSWORD {
@@ -5096,7 +5178,7 @@
      /* this+0x2 */ short Info
     }
 
-## 0x23b
+## 0x23b PACKET_CZ_ACK_STORE_PASSWORD
 ----------------------------
 
     struct PACKET_CZ_ACK_STORE_PASSWORD {
@@ -5106,7 +5188,7 @@
      /* this+0x14 */ unsigned char NewPassword[16]
     }
 
-## 0x23c
+## 0x23c PACKET_ZC_RESULT_STORE_PASSWORD
 ----------------------------
 
     struct PACKET_ZC_RESULT_STORE_PASSWORD {
@@ -5115,7 +5197,7 @@
      /* this+0x4 */ short ErrorCount
     }
 
-## 0x23d
+## 0x23d PACKET_AC_EVENT_RESULT
 ----------------------------
 
     struct PACKET_AC_EVENT_RESULT {
@@ -5123,7 +5205,7 @@
      /* this+0x2 */ unsigned long EventItemCount
     }
 
-## 0x23e
+## 0x23e PACKET_HC_REQUEST_CHARACTER_PASSWORD
 ----------------------------
 
     struct PACKET_HC_REQUEST_CHARACTER_PASSWORD {
@@ -5132,21 +5214,23 @@
      /* this+0x4 */ unsigned long dummyValue
     }
 
-## 0x23f
+## 0x23f PACKET_CZ_MAIL_GET_LIST
 ----------------------------
 
     struct PACKET_CZ_MAIL_GET_LIST {
      /* this+0x0 */ short PacketType
     }
 
-## 0x240
+## 0x240 PACKET_ZC_MAIL_REQ_GET_LIST
 ----------------------------
 
     struct PACKET_ZC_MAIL_REQ_GET_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ int MailNumber
-     /* this+0x8 */ struct MAIL_LIST mailList[...] { // Size 73
+     /* this+0x8 */ struct MAIL_LIST mailList[...] 
+     { 
+        // Size 73
        /* this+0x0 */ unsigned long MailID
        /* this+0x4 */ char HEADER[40]
        /* this+0x2c */ char isOpen
@@ -5155,7 +5239,7 @@
      }
     }
 
-## 0x241
+## 0x241 PACKET_CZ_MAIL_OPEN
 ----------------------------
 
     struct PACKET_CZ_MAIL_OPEN {
@@ -5163,7 +5247,7 @@
      /* this+0x2 */ int MailID
     }
 
-## 0x242
+## 0x242 PACKET_ZC_MAIL_REQ_OPEN
 ----------------------------
 
     struct PACKET_ZC_MAIL_REQ_OPEN {
@@ -5190,7 +5274,7 @@
      /* this+0x64 */ char msg[...]
     }
 
-## 0x243
+## 0x243 PACKET_CZ_MAIL_DELETE
 ----------------------------
 
     struct PACKET_CZ_MAIL_DELETE {
@@ -5198,7 +5282,7 @@
      /* this+0x2 */ int MailID
     }
 
-## 0x244
+## 0x244 PACKET_CZ_MAIL_GET_ITEM
 ----------------------------
 
     struct PACKET_CZ_MAIL_GET_ITEM {
@@ -5206,7 +5290,7 @@
      /* this+0x2 */ int MailID
     }
 
-## 0x245
+## 0x245 PACKET_ZC_MAIL_REQ_GET_ITEM
 ----------------------------
 
     struct PACKET_ZC_MAIL_REQ_GET_ITEM {
@@ -5214,7 +5298,7 @@
      /* this+0x2 */ char Result
     }
 
-## 0x246
+## 0x246 PACKET_CZ_MAIL_RESET_ITEM
 ----------------------------
 
     struct PACKET_CZ_MAIL_RESET_ITEM {
@@ -5222,7 +5306,7 @@
      /* this+0x2 */ short Type
     }
 
-## 0x247
+## 0x247 PACKET_CZ_MAIL_ADD_ITEM
 ----------------------------
 
     struct PACKET_CZ_MAIL_ADD_ITEM {
@@ -5231,7 +5315,7 @@
      /* this+0x4 */ int count
     }
 
-## 0x248
+## 0x248 PACKET_CZ_MAIL_SEND
 ----------------------------
 
     struct PACKET_CZ_MAIL_SEND {
@@ -5243,7 +5327,7 @@
      /* this+0x48 */ char msg[...]
     }
 
-## 0x249
+## 0x249 PACKET_ZC_MAIL_REQ_SEND
 ----------------------------
 
     struct PACKET_ZC_MAIL_REQ_SEND {
@@ -5251,7 +5335,7 @@
      /* this+0x2 */ char Result
     }
 
-## 0x24a
+## 0x24a PACKET_ZC_MAIL_RECEIVE
 ----------------------------
 
     struct PACKET_ZC_MAIL_RECEIVE {
@@ -5261,7 +5345,7 @@
      /* this+0x2e */ char FromName[24]
     }
 
-## 0x24b
+## 0x24b PACKET_CZ_AUCTION_CREATE
 ----------------------------
 
     struct PACKET_CZ_AUCTION_CREATE {
@@ -5269,7 +5353,7 @@
      /* this+0x2 */ short Type
     }
 
-## 0x24c
+## 0x24c PACKET_CZ_AUCTION_ADD_ITEM
 ----------------------------
 
     struct PACKET_CZ_AUCTION_ADD_ITEM {
@@ -5278,7 +5362,7 @@
      /* this+0x4 */ int count
     }
 
-## 0x24d
+## 0x24d PACKET_CZ_AUCTION_ADD
 ----------------------------
 
     struct PACKET_CZ_AUCTION_ADD {
@@ -5288,7 +5372,7 @@
      /* this+0xa */ short DeleteHour
     }
 
-## 0x24e
+## 0x24e PACKET_CZ_AUCTION_ADD_CANCEL
 ----------------------------
 
     struct PACKET_CZ_AUCTION_ADD_CANCEL {
@@ -5296,7 +5380,7 @@
      /* this+0x2 */ unsigned long AuctionID
     }
 
-## 0x24f
+## 0x24f PACKET_CZ_AUCTION_BUY
 ----------------------------
 
     struct PACKET_CZ_AUCTION_BUY {
@@ -5305,7 +5389,7 @@
      /* this+0x6 */ unsigned long Money
     }
 
-## 0x250
+## 0x250 PACKET_ZC_AUCTION_RESULT
 ----------------------------
 
     struct PACKET_ZC_AUCTION_RESULT {
@@ -5313,7 +5397,7 @@
      /* this+0x2 */ char Result
     }
 
-## 0x251
+## 0x251 PACKET_CZ_AUCTION_ITEM_SEARCH
 ----------------------------
 
     struct PACKET_CZ_AUCTION_ITEM_SEARCH {
@@ -5324,7 +5408,7 @@
      /* this+0x20 */ unsigned short Page
     }
 
-## 0x252
+## 0x252 PACKET_ZC_AUCTION_ITEM_REQ_SEARCH
 ----------------------------
 
     struct PACKET_ZC_AUCTION_ITEM_REQ_SEARCH {
@@ -5332,7 +5416,9 @@
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ int MaxPage
      /* this+0x8 */ int Number
-     /* this+0xc */ struct AUCTION_ITEM_SEARCH_INFO auctionItemList[...] { // Size 83
+     /* this+0xc */ struct AUCTION_ITEM_SEARCH_INFO auctionItemList[...] 
+     { 
+        // Size 83
        /* this+0x0 */ unsigned long AuctionID
        /* this+0x4 */ char SellerName[24]
        /* this+0x1c */ unsigned short ITID
@@ -5354,7 +5440,7 @@
      }
     }
 
-## 0x253
+## 0x253 PACKET_ZC_STARPLACE
 ----------------------------
 
     struct PACKET_ZC_STARPLACE {
@@ -5362,7 +5448,7 @@
      /* this+0x2 */ char which
     }
 
-## 0x254
+## 0x254 PACKET_CZ_AGREE_STARPLACE
 ----------------------------
 
     struct PACKET_CZ_AGREE_STARPLACE {
@@ -5370,7 +5456,7 @@
      /* this+0x2 */ char which
     }
 
-## 0x255
+## 0x255 PACKET_ZC_ACK_MAIL_ADD_ITEM
 ----------------------------
 
     struct PACKET_ZC_ACK_MAIL_ADD_ITEM {
@@ -5379,7 +5465,7 @@
      /* this+0x4 */ unsigned char result
     }
 
-## 0x256
+## 0x256 PACKET_ZC_ACK_AUCTION_ADD_ITEM
 ----------------------------
 
     struct PACKET_ZC_ACK_AUCTION_ADD_ITEM {
@@ -5388,7 +5474,7 @@
      /* this+0x4 */ unsigned char result
     }
 
-## 0x257
+## 0x257 PACKET_ZC_ACK_MAIL_DELETE
 ----------------------------
 
     struct PACKET_ZC_ACK_MAIL_DELETE {
@@ -5397,14 +5483,14 @@
      /* this+0x6 */ unsigned short Result
     }
 
-## 0x258
+## 0x258 PACKET_CA_REQ_GAME_GUARD_CHECK
 ----------------------------
 
     struct PACKET_CA_REQ_GAME_GUARD_CHECK {
      /* this+0x0 */ short PacketType
     }
 
-## 0x259
+## 0x259 PACKET_AC_ACK_GAME_GUARD
 ----------------------------
 
     struct PACKET_AC_ACK_GAME_GUARD {
@@ -5412,7 +5498,7 @@
      /* this+0x2 */ unsigned char ucAnswer
     }
 
-## 0x25a
+## 0x25a PACKET_ZC_MAKINGITEM_LIST
 ----------------------------
 
     struct PACKET_ZC_MAKINGITEM_LIST {
@@ -5421,7 +5507,7 @@
      /* this+0x4 */ unsigned short idList[...]
     }
 
-## 0x25b
+## 0x25b PACKET_CZ_REQ_MAKINGITEM
 ----------------------------
 
     struct PACKET_CZ_REQ_MAKINGITEM {
@@ -5430,7 +5516,7 @@
      /* this+0x4 */ unsigned short id
     }
 
-## 0x25c
+## 0x25c PACKET_CZ_AUCTION_REQ_MY_INFO
 ----------------------------
 
     struct PACKET_CZ_AUCTION_REQ_MY_INFO {
@@ -5438,7 +5524,7 @@
      /* this+0x2 */ short Type
     }
 
-## 0x25d
+## 0x25d PACKET_CZ_AUCTION_REQ_MY_SELL_STOP
 ----------------------------
 
     struct PACKET_CZ_AUCTION_REQ_MY_SELL_STOP {
@@ -5446,7 +5532,7 @@
      /* this+0x2 */ unsigned long AuctionID
     }
 
-## 0x25e
+## 0x25e PACKET_ZC_AUCTION_ACK_MY_SELL_STOP
 ----------------------------
 
     struct PACKET_ZC_AUCTION_ACK_MY_SELL_STOP {
@@ -5454,7 +5540,7 @@
      /* this+0x2 */ short Result
     }
 
-## 0x25f
+## 0x25f PACKET_ZC_AUCTION_WINDOWS
 ----------------------------
 
     struct PACKET_ZC_AUCTION_WINDOWS {
@@ -5462,7 +5548,7 @@
      /* this+0x2 */ int Type
     }
 
-## 0x260
+## 0x260 PACKET_ZC_MAIL_WINDOWS
 ----------------------------
 
     struct PACKET_ZC_MAIL_WINDOWS {
@@ -5470,7 +5556,7 @@
      /* this+0x2 */ int Type
     }
 
-## 0x261
+## 0x261 PACKET_AC_REQ_LOGIN_OLDEKEY
 ----------------------------
 
     struct PACKET_AC_REQ_LOGIN_OLDEKEY {
@@ -5478,7 +5564,7 @@
      /* this+0x2 */ char m_SeedValue[9]
     }
 
-## 0x262
+## 0x262 PACKET_AC_REQ_LOGIN_NEWEKEY
 ----------------------------
 
     struct PACKET_AC_REQ_LOGIN_NEWEKEY {
@@ -5486,7 +5572,7 @@
      /* this+0x2 */ char m_SeedValue[9]
     }
 
-## 0x263
+## 0x263 PACKET_AC_REQ_LOGIN_CARDPASS
 ----------------------------
 
     struct PACKET_AC_REQ_LOGIN_CARDPASS {
@@ -5494,7 +5580,7 @@
      /* this+0x2 */ char m_SeedValue[9]
     }
 
-## 0x264
+## 0x264 PACKET_CA_ACK_LOGIN_OLDEKEY
 ----------------------------
 
     struct PACKET_CA_ACK_LOGIN_OLDEKEY {
@@ -5503,7 +5589,7 @@
      /* this+0xb */ char m_EKey[9]
     }
 
-## 0x265
+## 0x265 PACKET_CA_ACK_LOGIN_NEWEKEY
 ----------------------------
 
     struct PACKET_CA_ACK_LOGIN_NEWEKEY {
@@ -5512,7 +5598,7 @@
      /* this+0xb */ char m_EKey[9]
     }
 
-## 0x266
+## 0x266 PACKET_CA_ACK_LOGIN_CARDPASS
 ----------------------------
 
     struct PACKET_CA_ACK_LOGIN_CARDPASS {
@@ -5520,7 +5606,7 @@
      /* this+0x2 */ char m_cardPass[28]
     }
 
-## 0x267
+## 0x267 PACKET_AC_ACK_EKEY_FAIL_NOTEXIST
 ----------------------------
 
     struct PACKET_AC_ACK_EKEY_FAIL_NOTEXIST {
@@ -5528,7 +5614,7 @@
      /* this+0x2 */ short errorCode
     }
 
-## 0x268
+## 0x268 PACKET_AC_ACK_EKEY_FAIL_NOTUSESEKEY
 ----------------------------
 
     struct PACKET_AC_ACK_EKEY_FAIL_NOTUSESEKEY {
@@ -5536,7 +5622,7 @@
      /* this+0x2 */ short errorCode
     }
 
-## 0x269
+## 0x269 PACKET_AC_ACK_EKEY_FAIL_NOTUSEDEKEY
 ----------------------------
 
     struct PACKET_AC_ACK_EKEY_FAIL_NOTUSEDEKEY {
@@ -5544,7 +5630,7 @@
      /* this+0x2 */ short errorCode
     }
 
-## 0x26a
+## 0x26a PACKET_AC_ACK_EKEY_FAIL_AUTHREFUSE
 ----------------------------
 
     struct PACKET_AC_ACK_EKEY_FAIL_AUTHREFUSE {
@@ -5552,7 +5638,7 @@
      /* this+0x2 */ short errorCode
     }
 
-## 0x26b
+## 0x26b PACKET_AC_ACK_EKEY_FAIL_INPUTEKEY
 ----------------------------
 
     struct PACKET_AC_ACK_EKEY_FAIL_INPUTEKEY {
@@ -5560,7 +5646,7 @@
      /* this+0x2 */ short errorCode
     }
 
-## 0x26c
+## 0x26c PACKET_AC_ACK_EKEY_FAIL_NOTICE
 ----------------------------
 
     struct PACKET_AC_ACK_EKEY_FAIL_NOTICE {
@@ -5568,7 +5654,7 @@
      /* this+0x2 */ short errorCode
     }
 
-## 0x26d
+## 0x26d PACKET_AC_ACK_EKEY_FAIL_NEEDCARDPASS
 ----------------------------
 
     struct PACKET_AC_ACK_EKEY_FAIL_NEEDCARDPASS {
@@ -5576,7 +5662,7 @@
      /* this+0x2 */ short errorCode
     }
 
-## 0x26e
+## 0x26e PACKET_AC_ACK_AUTHEKEY_FAIL_NOTMATCHCARDPASS
 ----------------------------
 
     struct PACKET_AC_ACK_AUTHEKEY_FAIL_NOTMATCHCARDPASS {
@@ -5584,21 +5670,21 @@
      /* this+0x2 */ short errorCode
     }
 
-## 0x26f
+## 0x26f PACKET_AC_ACK_FIRST_LOGIN
 ----------------------------
 
     struct PACKET_AC_ACK_FIRST_LOGIN {
      /* this+0x0 */ short PacketType
     }
 
-## 0x270
+## 0x270 PACKET_AC_REQ_LOGIN_ACCOUNT_INFO
 ----------------------------
 
     struct PACKET_AC_REQ_LOGIN_ACCOUNT_INFO {
      /* this+0x0 */ short PacketType
     }
 
-## 0x271
+## 0x271 PACKET_CA_ACK_LOGIN_ACCOUNT_INFO
 ----------------------------
 
     struct PACKET_CA_ACK_LOGIN_ACCOUNT_INFO {
@@ -5608,7 +5694,7 @@
      /* this+0x6 */ char E_mail[34]
     }
 
-## 0x272
+## 0x272 PACKET_AC_ACK_PT_ID_INFO
 ----------------------------
 
     struct PACKET_AC_ACK_PT_ID_INFO {
@@ -5617,7 +5703,7 @@
      /* this+0x17 */ char szPTNumID[21]
     }
 
-## 0x273
+## 0x273 PACKET_CZ_REQ_MAIL_RETURN
 ----------------------------
 
     struct PACKET_CZ_REQ_MAIL_RETURN {
@@ -5626,7 +5712,7 @@
      /* this+0x6 */ char ReceiveName[24]
     }
 
-## 0x274
+## 0x274 PACKET_ZC_ACK_MAIL_RETURN
 ----------------------------
 
     struct PACKET_ZC_ACK_MAIL_RETURN {
@@ -5635,7 +5721,7 @@
      /* this+0x6 */ short Result
     }
 
-## 0x275
+## 0x275 PACKET_CH_ENTER2
 ----------------------------
 
     struct PACKET_CH_ENTER2 {
@@ -5649,7 +5735,7 @@
      /* this+0x21 */ int iAccountSID
     }
 
-## 0x276
+## 0x276 PACKET_AC_ACCEPT_LOGIN2
 ----------------------------
 
     struct PACKET_AC_ACCEPT_LOGIN2 {
@@ -5664,7 +5750,7 @@
      /* this+0x2f */ int iAccountSID
     }
 
-## 0x277
+## 0x277 PACKET_CA_LOGIN_PCBANG
 ----------------------------
 
     struct PACKET_CA_LOGIN_PCBANG {
@@ -5677,27 +5763,29 @@
      /* this+0x47 */ unsigned char MacAdress[13]
     }
 
-## 0x278
+## 0x278 PACKET_ZC_NOTIFY_PCBANG
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_PCBANG {
      /* this+0x0 */ short PacketType
     }
 
-## 0x279
+## 0x279 PACKET_CZ_HUNTINGLIST
 ----------------------------
 
     struct PACKET_CZ_HUNTINGLIST {
      /* this+0x0 */ short PacketType
     }
 
-## 0x27a
+## 0x27a PACKET_ZC_HUNTINGLIST
 ----------------------------
 
     struct PACKET_ZC_HUNTINGLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */  struct PACKET_MOB_HUNTING HuntingList[...] { // Size 12
+     /* this+0x4 */  struct PACKET_MOB_HUNTING HuntingList[...] 
+     { 
+        // Size 12
        /* this+0x0 */ unsigned long questID
        /* this+0x4 */ unsigned long mobGID
        /* this+0x8 */ short maxCount
@@ -5705,7 +5793,7 @@
      }
     }
 
-## 0x27b
+## 0x27b PACKET_ZC_PCBANG_EFFECT
 ----------------------------
 
     struct PACKET_ZC_PCBANG_EFFECT {
@@ -5715,7 +5803,7 @@
      /* this+0xa */ int DropFactor
     }
 
-## 0x27c
+## 0x27c PACKET_CA_LOGIN4
 ----------------------------
 
     struct PACKET_CA_LOGIN4 {
@@ -5727,7 +5815,7 @@
      /* this+0x2f */ char macData[13]
     }
 
-## 0x27d
+## 0x27d PACKET_ZC_PROPERTY_MERCE
 ----------------------------
 
     struct PACKET_ZC_PROPERTY_MERCE {
@@ -5752,7 +5840,7 @@
      /* this+0x3a */ int exp
     }
 
-## 0x27e
+## 0x27e PACKET_ZC_SHANDA_PROTECT
 ----------------------------
 
     struct PACKET_ZC_SHANDA_PROTECT {
@@ -5762,7 +5850,7 @@
      /* this+0x6 */ unsigned char Code[...]
     }
 
-## 0x27f
+## 0x27f PACKET_CA_CLIENT_TYPE
 ----------------------------
 
     struct PACKET_CA_CLIENT_TYPE {
@@ -5771,7 +5859,7 @@
      /* this+0x4 */ int nVer
     }
 
-## 0x280
+## 0x280 PACKET_ZC_GANGSI_POINT
 ----------------------------
 
     struct PACKET_ZC_GANGSI_POINT {
@@ -5781,7 +5869,7 @@
      /* this+0xa */ short PacketSwitch
     }
 
-## 0x281
+## 0x281 PACKET_CZ_GANGSI_RANK
 ----------------------------
 
     struct PACKET_CZ_GANGSI_RANK {
@@ -5789,7 +5877,7 @@
      /* this+0x2 */ short PacketSwitch
     }
 
-## 0x282
+## 0x282 PACKET_ZC_GANGSI_RANK
 ----------------------------
 
     struct PACKET_ZC_GANGSI_RANK {
@@ -5799,7 +5887,7 @@
      /* this+0x11a */ short PacketSwitch
     }
 
-## 0x283
+## 0x283 PACKET_ZC_AID
 ----------------------------
 
     struct PACKET_ZC_AID {
@@ -5807,7 +5895,7 @@
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x284
+## 0x284 PACKET_ZC_NOTIFY_EFFECT3
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_EFFECT3 {
@@ -5817,7 +5905,7 @@
      /* this+0xa */ int numdata
     }
 
-## 0x285
+## 0x285 PACKET_ZC_DEATH_QUESTION
 ----------------------------
 
     struct PACKET_ZC_DEATH_QUESTION {
@@ -5826,7 +5914,7 @@
      /* this+0x4 */ short Qnum
     }
 
-## 0x286
+## 0x286 PACKET_CZ_DEATH_QUESTION
 ----------------------------
 
     struct PACKET_CZ_DEATH_QUESTION {
@@ -5834,14 +5922,16 @@
      /* this+0x2 */ short Qanswer
     }
 
-## 0x287
+## 0x287 PACKET_ZC_PC_CASH_POINT_ITEMLIST
 ----------------------------
 
     struct PACKET_ZC_PC_CASH_POINT_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ unsigned long CashPoint
-     /* this+0x8 */ struct PURCHASE_ITEM itemList[...] { // Size 11
+     /* this+0x8 */ struct PURCHASE_ITEM itemList[...] 
+     { 
+        // Size 11
        /* this+0x0 */ int price
        /* this+0x4 */ int discountprice
        /* this+0x8 */ unsigned char type
@@ -5849,7 +5939,7 @@
      }
     }
 
-## 0x288
+## 0x288 PACKET_CZ_PC_BUY_CASH_POINT_ITEM
 ----------------------------
 
     struct PACKET_CZ_PC_BUY_CASH_POINT_ITEM {
@@ -5858,7 +5948,7 @@
      /* this+0x4 */ short count
     }
 
-## 0x289
+## 0x289 PACKET_ZC_PC_CASH_POINT_UPDATE
 ----------------------------
 
     struct PACKET_ZC_PC_CASH_POINT_UPDATE {
@@ -5867,7 +5957,7 @@
      /* this+0x6 */ short Error
     }
 
-## 0x28a
+## 0x28a PACKET_ZC_NPC_SHOWEFST_UPDATE
 ----------------------------
 
     struct PACKET_ZC_NPC_SHOWEFST_UPDATE {
@@ -5878,7 +5968,7 @@
      /* this+0xe */ int showEFST
     }
 
-## 0x28c
+## 0x28c PACKET_CH_SELECT_CHAR_GOINGTOBEUSED
 ----------------------------
 
     struct PACKET_CH_SELECT_CHAR_GOINGTOBEUSED {
@@ -5888,7 +5978,7 @@
      /* this+0xa */ unsigned long ardwSelectedGID[9]
     }
 
-## 0x28d
+## 0x28d PACKET_CH_REQ_IS_VALID_CHARNAME
 ----------------------------
 
     struct PACKET_CH_REQ_IS_VALID_CHARNAME {
@@ -5898,7 +5988,7 @@
      /* this+0xa */ char szCharName[24]
     }
 
-## 0x28e
+## 0x28e PACKET_HC_ACK_IS_VALID_CHARNAME
 ----------------------------
 
     struct PACKET_HC_ACK_IS_VALID_CHARNAME {
@@ -5906,7 +5996,7 @@
      /* this+0x2 */ short sResult
     }
 
-## 0x28f
+## 0x28f PACKET_CH_REQ_CHANGE_CHARNAME
 ----------------------------
 
     struct PACKET_CH_REQ_CHANGE_CHARNAME {
@@ -5914,7 +6004,7 @@
      /* this+0x2 */ unsigned long dwGID
     }
 
-## 0x290
+## 0x290 PACKET_HC_ACK_CHANGE_CHARNAME
 ----------------------------
 
     struct PACKET_HC_ACK_CHANGE_CHARNAME {
@@ -5922,7 +6012,7 @@
      /* this+0x2 */ short sResult
     }
 
-## 0x291
+## 0x291 PACKET_ZC_MSG
 ----------------------------
 
     struct PACKET_ZC_MSG {
@@ -5930,14 +6020,14 @@
      /* this+0x2 */ unsigned short msg
     }
 
-## 0x292
+## 0x292 PACKET_CZ_STANDING_RESURRECTION
 ----------------------------
 
     struct PACKET_CZ_STANDING_RESURRECTION {
      /* this+0x0 */ short PacketType
     }
 
-## 0x293
+## 0x293 PACKET_ZC_BOSS_INFO
 ----------------------------
 
     struct PACKET_ZC_BOSS_INFO {
@@ -5952,7 +6042,7 @@
      /* this+0x13 */ char name[51]
     }
 
-## 0x294
+## 0x294 PACKET_ZC_READ_BOOK
 ----------------------------
 
     struct PACKET_ZC_READ_BOOK {
@@ -5961,13 +6051,15 @@
      /* this+0x6 */ unsigned long page
     }
 
-## 0x295
+## 0x295 PACKET_ZC_EQUIPMENT_ITEMLIST2
 ----------------------------
 
     struct PACKET_ZC_EQUIPMENT_ITEMLIST2 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO2 ItemInfo[...] { // Size 24
+     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO2 ItemInfo[...] 
+     { 
+        // Size 24
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -5986,13 +6078,15 @@
      }
     }
 
-## 0x296
+## 0x296 PACKET_ZC_STORE_EQUIPMENT_ITEMLIST2
 ----------------------------
 
     struct PACKET_ZC_STORE_EQUIPMENT_ITEMLIST2 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO2 ItemInfo[...] { // Size 24
+     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO2 ItemInfo[...] 
+     { 
+        // Size 24
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -6011,13 +6105,15 @@
      }
     }
 
-## 0x297
+## 0x297 PACKET_ZC_CART_EQUIPMENT_ITEMLIST2
 ----------------------------
 
     struct PACKET_ZC_CART_EQUIPMENT_ITEMLIST2 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO2 ItemInfo[...] { // Size 24
+     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO2 ItemInfo[...] 
+     { 
+        // Size 24
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -6036,7 +6132,7 @@
      }
     }
 
-## 0x298
+## 0x298 PACKET_ZC_CASH_TIME_COUNTER
 ----------------------------
 
     struct PACKET_ZC_CASH_TIME_COUNTER {
@@ -6045,7 +6141,7 @@
      /* this+0x4 */ unsigned long RemainSecond
     }
 
-## 0x299
+## 0x299 PACKET_ZC_CASH_ITEM_DELETE
 ----------------------------
 
     struct PACKET_ZC_CASH_ITEM_DELETE {
@@ -6054,7 +6150,7 @@
      /* this+0x4 */ unsigned short ITID
     }
 
-## 0x29a
+## 0x29a PACKET_ZC_ITEM_PICKUP_ACK2
 ----------------------------
 
     struct PACKET_ZC_ITEM_PICKUP_ACK2 {
@@ -6077,7 +6173,7 @@
      /* this+0x17 */ long HireExpireDate
     }
 
-## 0x29b
+## 0x29b PACKET_ZC_MER_INIT
 ----------------------------
 
     struct PACKET_ZC_MER_INIT {
@@ -6104,7 +6200,7 @@
      /* this+0x4e */ short ATKRange
     }
 
-## 0x29c
+## 0x29c PACKET_ZC_MER_PROPERTY
 ----------------------------
 
     struct PACKET_ZC_MER_PROPERTY {
@@ -6129,13 +6225,15 @@
      /* this+0x3e */ int approval_monster_kill_counter
     }
 
-## 0x29d
+## 0x29d PACKET_ZC_MER_SKILLINFO_LIST
 ----------------------------
 
     struct PACKET_ZC_MER_SKILLINFO_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct SKILLINFO skillList[...] { // Size 37
+     /* this+0x4 */ struct SKILLINFO skillList[...] 
+     { 
+        // Size 37
        /* this+0x0 */ short SKID
        /* this+0x2 */ int type
        /* this+0x6 */ short level
@@ -6146,7 +6244,7 @@
      }
     }
 
-## 0x29e
+## 0x29e PACKET_ZC_MER_SKILLINFO_UPDATE
 ----------------------------
 
     struct PACKET_ZC_MER_SKILLINFO_UPDATE {
@@ -6158,7 +6256,7 @@
      /* this+0xa */ bool upgradable
     }
 
-## 0x29f
+## 0x29f PACKET_CZ_MER_COMMAND
 ----------------------------
 
     struct PACKET_CZ_MER_COMMAND {
@@ -6186,7 +6284,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned short SKID
     }
 
-## 0x2a2
+## 0x2a2 PACKET_ZC_MER_PAR_CHANGE
 ----------------------------
 
     struct PACKET_ZC_MER_PAR_CHANGE {
@@ -6195,7 +6293,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ int value
     }
 
-## 0x2a3
+## 0x2a3 PACKET_ZC_GAMEGUARD_LINGO_KEY
 ----------------------------
 
     struct PACKET_ZC_GAMEGUARD_LINGO_KEY {
@@ -6208,7 +6306,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x2a5
+## 0x2a5 PACKET_CZ_KSY_EVENT
 ----------------------------
 
     struct PACKET_CZ_KSY_EVENT {
@@ -6217,7 +6315,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ int count
     }
 
-## 0x2aa
+## 0x2aa PACKET_ZC_REQ_CASH_PASSWORD
 ----------------------------
 
     struct PACKET_ZC_REQ_CASH_PASSWORD {
@@ -6225,7 +6323,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short Info
     }
 
-## 0x2ab
+## 0x2ab PACKET_CZ_ACK_CASH_PASSWORD
 ----------------------------
 
     struct PACKET_CZ_ACK_CASH_PASSWORD {
@@ -6235,7 +6333,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x14 */ unsigned char NewPassword[16]
     }
 
-## 0x2ac
+## 0x2ac PACKET_ZC_RESULT_CASH_PASSWORD
 ----------------------------
 
     struct PACKET_ZC_RESULT_CASH_PASSWORD {
@@ -6244,7 +6342,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ short ErrorCount
     }
 
-## 0x2ad
+## 0x2ad PACKET_AC_REQUEST_SECOND_PASSWORD
 ----------------------------
 
     struct PACKET_AC_REQUEST_SECOND_PASSWORD {
@@ -6253,7 +6351,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ unsigned long dwSeed
     }
 
-## 0x2b0
+## 0x2b0 PACKET_CA_LOGIN_HAN
 ----------------------------
 
     struct PACKET_CA_LOGIN_HAN {
@@ -6267,32 +6365,38 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x54 */ unsigned char isHanGameUser
     }
 
-## 0x2b1
+## 0x2b1 PACKET_ZC_ALL_QUEST_LIST
 ----------------------------
 
     struct PACKET_ZC_ALL_QUEST_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ int questCount
-     /* this+0x8 */  struct PACKET_ZC_QUEST_INFO QuestList[...] { // Size 5
+     /* this+0x8 */  struct PACKET_ZC_QUEST_INFO QuestList[...] 
+     { 
+        // Size 5
        /* this+0x0 */ unsigned long questID
        /* this+0x4 */ bool active
      }
     }
 
-## 0x2b2
+## 0x2b2 PACKET_ZC_ALL_QUEST_MISSION
 ----------------------------
 
     struct PACKET_ZC_ALL_QUEST_MISSION {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ int count
-     /* this+0x8 */  struct PACKET_ZC_QUEST_MISSION_INFO QuestMissionList[...] { // Size 104
+     /* this+0x8 */  struct PACKET_ZC_QUEST_MISSION_INFO QuestMissionList[...] 
+     { 
+        // Size 104
        /* this+0x0 */ unsigned long questID
        /* this+0x4 */ long quest_svrTime
        /* this+0x8 */ long quest_endTime
        /* this+0xc */ short count
-       /* this+0xe */  struct PACKET_ZC_MISSION_HUNT hunt[3] { // Size 30
+       /* this+0xe */  struct PACKET_ZC_MISSION_HUNT hunt[3] 
+       { 
+        // Size 30
          /* this+0x0 */ unsigned long mobGID
          /* this+0x4 */ short huntCount
          /* this+0x6 */ char mobName[24]
@@ -6300,7 +6404,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x2b3
+## 0x2b3 PACKET_ZC_ADD_QUEST
 ----------------------------
 
     struct PACKET_ZC_ADD_QUEST {
@@ -6310,14 +6414,16 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x7 */ long quest_svrTime
      /* this+0xb */ long quest_endTime
      /* this+0xf */ short count
-     /* this+0x11 */  struct PACKET_ZC_MISSION_HUNT hunt[3] { // Size 30
+     /* this+0x11 */  struct PACKET_ZC_MISSION_HUNT hunt[3] 
+     { 
+        // Size 30
        /* this+0x0 */ unsigned long mobGID
        /* this+0x4 */ short huntCount
        /* this+0x6 */ char mobName[24]
      }
     }
 
-## 0x2b4
+## 0x2b4 PACKET_ZC_DEL_QUEST
 ----------------------------
 
     struct PACKET_ZC_DEL_QUEST {
@@ -6325,14 +6431,16 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long questID
     }
 
-## 0x2b5
+## 0x2b5 PACKET_ZC_UPDATE_MISSION_HUNT
 ----------------------------
 
     struct PACKET_ZC_UPDATE_MISSION_HUNT {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ short count
-     /* this+0x6 */  struct PACKET_MOB_HUNTING MobHuntList[...] { // Size 12
+     /* this+0x6 */  struct PACKET_MOB_HUNTING MobHuntList[...] 
+     { 
+        // Size 12
        /* this+0x0 */ unsigned long questID
        /* this+0x4 */ unsigned long mobGID
        /* this+0x8 */ short maxCount
@@ -6340,7 +6448,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x2b6
+## 0x2b6 PACKET_CZ_ACTIVE_QUEST
 ----------------------------
 
     struct PACKET_CZ_ACTIVE_QUEST {
@@ -6349,7 +6457,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ bool active
     }
 
-## 0x2b7
+## 0x2b7 PACKET_ZC_ACTIVE_QUEST
 ----------------------------
 
     struct PACKET_ZC_ACTIVE_QUEST {
@@ -6358,7 +6466,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ bool active
     }
 
-## 0x2b8
+## 0x2b8 PACKET_ZC_ITEM_PICKUP_PARTY
 ----------------------------
 
     struct PACKET_ZC_ITEM_PICKUP_PARTY {
@@ -6378,19 +6486,21 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x15 */ unsigned char type
     }
 
-## 0x2b9
+## 0x2b9 PACKET_ZC_SHORTCUT_KEY_LIST
 ----------------------------
 
     struct PACKET_ZC_SHORTCUT_KEY_LIST {
      /* this+0x0 */ short PacketType
-     /* this+0x2 */ struct ShortCutKey ShortCutKey[27] { // Size 7
+     /* this+0x2 */ struct ShortCutKey ShortCutKey[27] 
+     { 
+        // Size 7
        /* this+0x0 */ char isSkill
        /* this+0x1 */ unsigned long ID
        /* this+0x5 */ short count
      }
     }
 
-## 0x2ba
+## 0x2ba PACKET_CZ_SHORTCUT_KEY_CHANGE
 ----------------------------
 
     struct PACKET_CZ_SHORTCUT_KEY_CHANGE {
@@ -6403,7 +6513,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x2bb
+## 0x2bb PACKET_ZC_EQUIPITEM_DAMAGED
 ----------------------------
 
     struct PACKET_ZC_EQUIPITEM_DAMAGED {
@@ -6412,7 +6522,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ unsigned long accountID
     }
 
-## 0x2bc
+## 0x2bc PACKET_ZC_NOTIFY_PCBANG_PLAYING_TIME
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_PCBANG_PLAYING_TIME {
@@ -6420,7 +6530,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ int TimeMinute
     }
 
-## 0x2bf
+## 0x2bf PACKET_ZC_SRPACKETR2_INIT
 ----------------------------
 
     struct PACKET_ZC_SRPACKETR2_INIT {
@@ -6430,7 +6540,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x8 */ unsigned int DeformAddFactor
     }
 
-## 0x2c0
+## 0x2c0 PACKET_CZ_SRPACKETR2_START
 ----------------------------
 
     struct PACKET_CZ_SRPACKETR2_START {
@@ -6438,7 +6548,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned short ProtectFactor
     }
 
-## 0x2c1
+## 0x2c1 PACKET_ZC_NPC_CHAT
 ----------------------------
 
     struct PACKET_ZC_NPC_CHAT {
@@ -6449,7 +6559,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xc */ char msg[...]
     }
 
-## 0x2c2
+## 0x2c2 PACKET_ZC_FORMATSTRING_MSG
 ----------------------------
 
     struct PACKET_ZC_FORMATSTRING_MSG {
@@ -6459,7 +6569,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ char value[...]
     }
 
-## 0x2c4
+## 0x2c4 PACKET_CZ_PARTY_JOIN_REQ
 ----------------------------
 
     struct PACKET_CZ_PARTY_JOIN_REQ {
@@ -6467,7 +6577,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ char characterName[24]
     }
 
-## 0x2c5
+## 0x2c5 PACKET_ZC_PARTY_JOIN_REQ_ACK
 ----------------------------
 
     struct PACKET_ZC_PARTY_JOIN_REQ_ACK {
@@ -6476,7 +6586,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x1a */ long answer
     }
 
-## 0x2c6
+## 0x2c6 PACKET_ZC_PARTY_JOIN_REQ
 ----------------------------
 
     struct PACKET_ZC_PARTY_JOIN_REQ {
@@ -6485,7 +6595,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ char groupName[24]
     }
 
-## 0x2c7
+## 0x2c7 PACKET_CZ_PARTY_JOIN_REQ_ACK
 ----------------------------
 
     struct PACKET_CZ_PARTY_JOIN_REQ_ACK {
@@ -6494,7 +6604,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ bool bAccept
     }
 
-## 0x2c8
+## 0x2c8 PACKET_CZ_PARTY_CONFIG
 ----------------------------
 
     struct PACKET_CZ_PARTY_CONFIG {
@@ -6502,7 +6612,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ bool bRefuseJoinMsg
     }
 
-## 0x2c9
+## 0x2c9 PACKET_ZC_PARTY_CONFIG
 ----------------------------
 
     struct PACKET_ZC_PARTY_CONFIG {
@@ -6510,7 +6620,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ bool bRefuseJoinMsg
     }
 
-## 0x2ca
+## 0x2ca PACKET_HC_REFUSE_SELECTCHAR
 ----------------------------
 
     struct PACKET_HC_REFUSE_SELECTCHAR {
@@ -6518,7 +6628,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned char ErrorCode
     }
 
-## 0x2cb
+## 0x2cb PACKET_ZC_MEMORIALDUNGEON_SUBSCRIPTION_INFO
 ----------------------------
 
     struct PACKET_ZC_MEMORIALDUNGEON_SUBSCRIPTION_INFO {
@@ -6527,7 +6637,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x3f */ short PriorityOrderNum
     }
 
-## 0x2cc
+## 0x2cc PACKET_ZC_MEMORIALDUNGEON_SUBSCRIPTION_NOTIFY
 ----------------------------
 
     struct PACKET_ZC_MEMORIALDUNGEON_SUBSCRIPTION_NOTIFY {
@@ -6535,7 +6645,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short PriorityOrderNum
     }
 
-## 0x2cd
+## 0x2cd PACKET_ZC_MEMORIALDUNGEON_INFO
 ----------------------------
 
     struct PACKET_ZC_MEMORIALDUNGEON_INFO {
@@ -6545,7 +6655,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x43 */ unsigned long EnterTimeOutDate
     }
 
-## 0x2ce
+## 0x2ce PACKET_ZC_MEMORIALDUNGEON_NOTIFY
 ----------------------------
 
     struct PACKET_ZC_MEMORIALDUNGEON_NOTIFY {
@@ -6554,7 +6664,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ unsigned long EnterLimitDate
     }
 
-## 0x2cf
+## 0x2cf PACKET_CZ_MEMORIALDUNGEON_COMMAND
 ----------------------------
 
     struct PACKET_CZ_MEMORIALDUNGEON_COMMAND {
@@ -6562,13 +6672,15 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ long Command
     }
 
-## 0x2d0
+## 0x2d0 PACKET_ZC_EQUIPMENT_ITEMLIST3
 ----------------------------
 
     struct PACKET_ZC_EQUIPMENT_ITEMLIST3 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO301 ItemInfo[...] { // Size 28
+     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO301 ItemInfo[...] 
+     { 
+        // Size 28
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -6589,13 +6701,15 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x2d1
+## 0x2d1 PACKET_ZC_STORE_EQUIPMENT_ITEMLIST3
 ----------------------------
 
     struct PACKET_ZC_STORE_EQUIPMENT_ITEMLIST3 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO301 ItemInfo[...] { // Size 28
+     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO301 ItemInfo[...] 
+     { 
+        // Size 28
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -6616,13 +6730,15 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x2d2
+## 0x2d2 PACKET_ZC_CART_EQUIPMENT_ITEMLIST3
 ----------------------------
 
     struct PACKET_ZC_CART_EQUIPMENT_ITEMLIST3 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO301 ItemInfo[...] { // Size 28
+     /* this+0x4 */ struct EQUIPMENTITEM_EXTRAINFO301 ItemInfo[...] 
+     { 
+        // Size 28
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -6643,7 +6759,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x2d3
+## 0x2d3 PACKET_ZC_NOTIFY_BIND_ON_EQUIP
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_BIND_ON_EQUIP {
@@ -6651,7 +6767,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned short index
     }
 
-## 0x2d4
+## 0x2d4 PACKET_ZC_ITEM_PICKUP_ACK3
 ----------------------------
 
     struct PACKET_ZC_ITEM_PICKUP_ACK3 {
@@ -6675,14 +6791,14 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x1b */ unsigned short bindOnEquipType
     }
 
-## 0x2d5
+## 0x2d5 PACKET_ZC_ISVR_DISCONNECT
 ----------------------------
 
     struct PACKET_ZC_ISVR_DISCONNECT {
      /* this+0x0 */ short PacketType
     }
 
-## 0x2d6
+## 0x2d6 PACKET_CZ_EQUIPWIN_MICROSCOPE
 ----------------------------
 
     struct PACKET_CZ_EQUIPWIN_MICROSCOPE {
@@ -6690,7 +6806,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x2d7
+## 0x2d7 PACKET_ZC_EQUIPWIN_MICROSCOPE
 ----------------------------
 
     struct PACKET_ZC_EQUIPWIN_MICROSCOPE {
@@ -6705,7 +6821,9 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x26 */ short headpalette
      /* this+0x28 */ short bodypalette
      /* this+0x2a */ unsigned char sex
-     /* this+0x2b */ struct EQUIPMENTITEM_EXTRAINFO301 ItemInfo[...] { // Size 28
+     /* this+0x2b */ struct EQUIPMENTITEM_EXTRAINFO301 ItemInfo[...] 
+     { 
+        // Size 28
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -6726,7 +6844,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x2d8
+## 0x2d8 PACKET_CZ_CONFIG
 ----------------------------
 
     struct PACKET_CZ_CONFIG {
@@ -6735,7 +6853,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ int Value
     }
 
-## 0x2d9
+## 0x2d9 PACKET_ZC_CONFIG
 ----------------------------
 
     struct PACKET_ZC_CONFIG {
@@ -6744,7 +6862,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ int Value
     }
 
-## 0x2da
+## 0x2da PACKET_ZC_CONFIG_NOTIFY
 ----------------------------
 
     struct PACKET_ZC_CONFIG_NOTIFY {
@@ -6752,7 +6870,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ bool bOpenEquipmentWin
     }
 
-## 0x2db
+## 0x2db PACKET_CZ_BATTLEFIELD_CHAT
 ----------------------------
 
     struct PACKET_CZ_BATTLEFIELD_CHAT {
@@ -6761,7 +6879,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ char msg[...]
     }
 
-## 0x2dc
+## 0x2dc PACKET_ZC_BATTLEFIELD_CHAT
 ----------------------------
 
     struct PACKET_ZC_BATTLEFIELD_CHAT {
@@ -6772,7 +6890,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x20 */ char msg[...]
     }
 
-## 0x2dd
+## 0x2dd PACKET_ZC_BATTLEFIELD_NOTIFY_CAMPINFO
 ----------------------------
 
     struct PACKET_ZC_BATTLEFIELD_NOTIFY_CAMPINFO {
@@ -6782,7 +6900,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x1e */ short camp
     }
 
-## 0x2de
+## 0x2de PACKET_ZC_BATTLEFIELD_NOTIFY_POINT
 ----------------------------
 
     struct PACKET_ZC_BATTLEFIELD_NOTIFY_POINT {
@@ -6791,7 +6909,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ short pointCampB
     }
 
-## 0x2df
+## 0x2df PACKET_ZC_BATTLEFIELD_NOTIFY_POSITION
 ----------------------------
 
     struct PACKET_ZC_BATTLEFIELD_NOTIFY_POSITION {
@@ -6803,7 +6921,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x22 */ short y
     }
 
-## 0x2e0
+## 0x2e0 PACKET_ZC_BATTLEFIELD_NOTIFY_HP
 ----------------------------
 
     struct PACKET_ZC_BATTLEFIELD_NOTIFY_HP {
@@ -6814,7 +6932,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x20 */ short maxHp
     }
 
-## 0x2e1
+## 0x2e1 PACKET_ZC_NOTIFY_ACT2
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_ACT2 {
@@ -6830,7 +6948,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x1d */ int leftDamage
     }
 
-## 0x2e6
+## 0x2e6 PACKET_CZ_BOT_CHECK
 ----------------------------
 
     struct PACKET_CZ_BOT_CHECK {
@@ -6838,7 +6956,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ int IsBot
     }
 
-## 0x2e7
+## 0x2e7 PACKET_ZC_MAPPROPERTY
 ----------------------------
 
     struct PACKET_ZC_MAPPROPERTY {
@@ -6848,13 +6966,15 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ int mapInfoTable[...]
     }
 
-## 0x2e8
+## 0x2e8 PACKET_ZC_NORMAL_ITEMLIST3
 ----------------------------
 
     struct PACKET_ZC_NORMAL_ITEMLIST3 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct NORMALITEM_EXTRAINFO3 ItemInfo[...] { // Size 22
+     /* this+0x4 */ struct NORMALITEM_EXTRAINFO3 ItemInfo[...] 
+     { 
+        // Size 22
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -6871,13 +6991,15 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x2e9
+## 0x2e9 PACKET_ZC_CART_NORMAL_ITEMLIST3
 ----------------------------
 
     struct PACKET_ZC_CART_NORMAL_ITEMLIST3 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct NORMALITEM_EXTRAINFO3 ItemInfo[...] { // Size 22
+     /* this+0x4 */ struct NORMALITEM_EXTRAINFO3 ItemInfo[...] 
+     { 
+        // Size 22
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -6894,13 +7016,15 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x2ea
+## 0x2ea PACKET_ZC_STORE_NORMAL_ITEMLIST3
 ----------------------------
 
     struct PACKET_ZC_STORE_NORMAL_ITEMLIST3 {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct NORMALITEM_EXTRAINFO3 ItemInfo[...] { // Size 22
+     /* this+0x4 */ struct NORMALITEM_EXTRAINFO3 ItemInfo[...] 
+     { 
+        // Size 22
        /* this+0x0 */ short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ unsigned char type
@@ -6917,7 +7041,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x2eb
+## 0x2eb PACKET_ZC_ACCEPT_ENTER2
 ----------------------------
 
     struct PACKET_ZC_ACCEPT_ENTER2 {
@@ -6929,7 +7053,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xb */ short font
     }
 
-## 0x2ec
+## 0x2ec PACKET_ZC_NOTIFY_MOVEENTRY4
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_MOVEENTRY4 {
@@ -6963,7 +7087,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x41 */ short font
     }
 
-## 0x2ed
+## 0x2ed PACKET_ZC_NOTIFY_NEWENTRY4
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_NEWENTRY4 {
@@ -6995,7 +7119,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x39 */ short font
     }
 
-## 0x2ee
+## 0x2ee PACKET_ZC_NOTIFY_STANDENTRY4
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_STANDENTRY4 {
@@ -7028,7 +7152,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x3a */ short font
     }
 
-## 0x2ef
+## 0x2ef PACKET_ZC_NOTIFY_FONT
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_FONT {
@@ -7037,7 +7161,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ short font
     }
 
-## 0x2f0
+## 0x2f0 PACKET_ZC_PROGRESS
 ----------------------------
 
     struct PACKET_ZC_PROGRESS {
@@ -7046,28 +7170,28 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ unsigned long time
     }
 
-## 0x2f1
+## 0x2f1 PACKET_CZ_PROGRESS
 ----------------------------
 
     struct PACKET_CZ_PROGRESS {
      /* this+0x0 */ short PacketType
     }
 
-## 0x2f2
+## 0x2f2 PACKET_ZC_PROGRESS_CANCEL
 ----------------------------
 
     struct PACKET_ZC_PROGRESS_CANCEL {
      /* this+0x0 */ short PacketType
     }
 
-## 0x35c
+## 0x35c PACKET_CZ_OPEN_SIMPLE_CASHSHOP_ITEMLIST
 ----------------------------
 
     struct PACKET_CZ_OPEN_SIMPLE_CASHSHOP_ITEMLIST {
      /* this+0x0 */ short PacketType
     }
 
-## 0x35d
+## 0x35d PACKET_ZC_SIMPLE_CASHSHOP_POINT_ITEMLIST
 ----------------------------
 
     struct PACKET_ZC_SIMPLE_CASHSHOP_POINT_ITEMLIST {
@@ -7078,7 +7202,9 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xa */ short md_itemSize
      /* this+0xc */ short best_itemcount
      /* this+0xe */ short best_itemsize
-     /* this+0x10 */ struct PURCHASE_ITEM ItemList[...] { // Size 11
+     /* this+0x10 */ struct PURCHASE_ITEM ItemList[...] 
+     { 
+        // Size 11
        /* this+0x0 */ int price
        /* this+0x4 */ int discountprice
        /* this+0x8 */ unsigned char type
@@ -7086,14 +7212,14 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x35e
+## 0x35e PACKET_CZ_CLOSE_WINDOW
 ----------------------------
 
     struct PACKET_CZ_CLOSE_WINDOW {
      /* this+0x0 */ short PacketType
     }
 
-## 0x3dd
+## 0x3dd PACKET_AHC_GAME_GUARD
 ----------------------------
 
     struct PACKET_AHC_GAME_GUARD {
@@ -7101,7 +7227,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long AuthData[4]
     }
 
-## 0x3de
+## 0x3de PACKET_CAH_ACK_GAME_GUARD
 ----------------------------
 
     struct PACKET_CAH_ACK_GAME_GUARD {
@@ -7109,7 +7235,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long AuthData[4]
     }
 
-## 0x436
+## 0x436 PACKET_CZ_ENTER2
 ----------------------------
 
     struct PACKET_CZ_ENTER2 {
@@ -7121,7 +7247,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x12 */ unsigned char Sex
     }
 
-## 0x437
+## 0x437 PACKET_CZ_REQUEST_ACT2
 ----------------------------
 
     struct PACKET_CZ_REQUEST_ACT2 {
@@ -7130,7 +7256,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ unsigned char action
     }
 
-## 0x438
+## 0x438 PACKET_CZ_USE_SKILL2
 ----------------------------
 
     struct PACKET_CZ_USE_SKILL2 {
@@ -7140,7 +7266,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ unsigned long targetID
     }
 
-## 0x439
+## 0x439 PACKET_CZ_USE_ITEM2
 ----------------------------
 
     struct PACKET_CZ_USE_ITEM2 {
@@ -7149,7 +7275,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ unsigned long AID
     }
 
-## 0x43d
+## 0x43d PACKET_ZC_SKILL_POSTDELAY
 ----------------------------
 
     struct PACKET_ZC_SKILL_POSTDELAY {
@@ -7158,19 +7284,21 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ unsigned long DelayTM
     }
 
-## 0x43e
+## 0x43e PACKET_ZC_SKILL_POSTDELAY_LIST
 ----------------------------
 
     struct PACKET_ZC_SKILL_POSTDELAY_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct SKILL_POSTDELAY delayList[...] { // Size 6
+     /* this+0x4 */ struct SKILL_POSTDELAY delayList[...] 
+     { 
+        // Size 6
        /* this+0x0 */ unsigned short SKID
        /* this+0x2 */ unsigned long DelayTM
      }
     }
 
-## 0x43f
+## 0x43f PACKET_ZC_MSG_STATE_CHANGE2
 ----------------------------
 
     struct PACKET_ZC_MSG_STATE_CHANGE2 {
@@ -7182,7 +7310,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xd */ int val[3]
     }
 
-## 0x440
+## 0x440 PACKET_ZC_MILLENNIUMSHIELD
 ----------------------------
 
     struct PACKET_ZC_MILLENNIUMSHIELD {
@@ -7192,7 +7320,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x8 */ short state
     }
 
-## 0x441
+## 0x441 PACKET_ZC_SKILLINFO_DELETE
 ----------------------------
 
     struct PACKET_ZC_SKILLINFO_DELETE {
@@ -7200,7 +7328,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned short SKID
     }
 
-## 0x442
+## 0x442 PACKET_ZC_SKILL_SELECT_REQUEST
 ----------------------------
 
     struct PACKET_ZC_SKILL_SELECT_REQUEST {
@@ -7210,7 +7338,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x8 */ unsigned short SKIDList[...]
     }
 
-## 0x443
+## 0x443 PACKET_CZ_SKILL_SELECT_RESPONSE
 ----------------------------
 
     struct PACKET_CZ_SKILL_SELECT_RESPONSE {
@@ -7219,14 +7347,16 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ unsigned short SKID
     }
 
-## 0x444
+## 0x444 PACKET_ZC_SIMPLE_CASH_POINT_ITEMLIST
 ----------------------------
 
     struct PACKET_ZC_SIMPLE_CASH_POINT_ITEMLIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ unsigned long CashPoint
-     /* this+0x8 */ struct PURCHASE_ITEM ItemList[...] { // Size 11
+     /* this+0x8 */ struct PURCHASE_ITEM ItemList[...] 
+     { 
+        // Size 11
        /* this+0x0 */ int price
        /* this+0x4 */ int discountprice
        /* this+0x8 */ unsigned char type
@@ -7234,7 +7364,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x445
+## 0x445 PACKET_CZ_SIMPLE_BUY_CASH_POINT_ITEM
 ----------------------------
 
     struct PACKET_CZ_SIMPLE_BUY_CASH_POINT_ITEM {
@@ -7243,7 +7373,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ short count
     }
 
-## 0x446
+## 0x446 PACKET_ZC_QUEST_NOTIFY_EFFECT
 ----------------------------
 
     struct PACKET_ZC_QUEST_NOTIFY_EFFECT {
@@ -7255,26 +7385,28 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xc */ short type
     }
 
-## 0x447
+## 0x447 PACKET_CZ_BLOCKING_PLAY_CANCEL
 ----------------------------
 
     struct PACKET_CZ_BLOCKING_PLAY_CANCEL {
      /* this+0x0 */ short PacketType
     }
 
-## 0x448
+## 0x448 PACKET_HC_CHARACTER_LIST
 ----------------------------
 
     struct PACKET_HC_CHARACTER_LIST {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
-     /* this+0x4 */ struct CHARACTER_LIST CharacterList[...] { // Size 5
+     /* this+0x4 */ struct CHARACTER_LIST CharacterList[...] 
+     { 
+        // Size 5
        /* this+0x0 */ unsigned long dwGID
        /* this+0x4 */ unsigned char SlotIdx
      }
     }
 
-## 0x449
+## 0x449 PACKET_ZC_HACKSH_ERROR_MSG
 ----------------------------
 
     struct PACKET_ZC_HACKSH_ERROR_MSG {
@@ -7282,7 +7414,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short ErrorID
     }
 
-## 0x44a
+## 0x44a PACKET_CZ_CLIENT_VERSION
 ----------------------------
 
     struct PACKET_CZ_CLIENT_VERSION {
@@ -7290,14 +7422,14 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ long clientVer
     }
 
-## 0x44b
+## 0x44b PACKET_CZ_CLOSE_SIMPLECASH_SHOP
 ----------------------------
 
     struct PACKET_CZ_CLOSE_SIMPLECASH_SHOP {
      /* this+0x0 */ short PacketType
     }
 
-## 0x7d0
+## 0x7d0 PACKET_ZC_ES_RESULT
 ----------------------------
 
     struct PACKET_ZC_ES_RESULT {
@@ -7306,14 +7438,14 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ short esMsg
     }
 
-## 0x7d1
+## 0x7d1 PACKET_CZ_ES_GET_LIST
 ----------------------------
 
     struct PACKET_CZ_ES_GET_LIST {
      /* this+0x0 */ short PacketType
     }
 
-## 0x7d2
+## 0x7d2 PACKET_ZC_ES_LIST
 ----------------------------
 
     struct PACKET_ZC_ES_LIST {
@@ -7322,7 +7454,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ short Count
     }
 
-## 0x7d3
+## 0x7d3 PACKET_CZ_ES_CHOOSE
 ----------------------------
 
     struct PACKET_CZ_ES_CHOOSE {
@@ -7330,7 +7462,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short esNo
     }
 
-## 0x7d4
+## 0x7d4 PACKET_CZ_ES_CANCEL
 ----------------------------
 
     struct PACKET_CZ_ES_CANCEL {
@@ -7338,7 +7470,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short esNo
     }
 
-## 0x7d5
+## 0x7d5 PACKET_ZC_ES_READY
 ----------------------------
 
     struct PACKET_ZC_ES_READY {
@@ -7346,7 +7478,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short esNo
     }
 
-## 0x7d6
+## 0x7d6 PACKET_ZC_ES_GOTO
 ----------------------------
 
     struct PACKET_ZC_ES_GOTO {
@@ -7354,7 +7486,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short esNo
     }
 
-## 0x7d7
+## 0x7d7 PACKET_CZ_GROUPINFO_CHANGE_V2
 ----------------------------
 
     struct PACKET_CZ_GROUPINFO_CHANGE_V2 {
@@ -7364,7 +7496,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x7 */ unsigned char ItemDivisionRule
     }
 
-## 0x7d8
+## 0x7d8 PACKET_ZC_REQ_GROUPINFO_CHANGE_V2
 ----------------------------
 
     struct PACKET_ZC_REQ_GROUPINFO_CHANGE_V2 {
@@ -7374,19 +7506,21 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x7 */ unsigned char ItemDivisionRule
     }
 
-## 0x7d9
+## 0x7d9 PACKET_ZC_SHORTCUT_KEY_LIST_V2
 ----------------------------
 
     struct PACKET_ZC_SHORTCUT_KEY_LIST_V2 {
      /* this+0x0 */ short PacketType
-     /* this+0x2 */ struct ShortCutKey ShortCutKey[38] { // Size 7
+     /* this+0x2 */ struct ShortCutKey ShortCutKey[38] 
+     { 
+        // Size 7
        /* this+0x0 */ char isSkill
        /* this+0x1 */ unsigned long ID
        /* this+0x5 */ short count
      }
     }
 
-## 0x7da
+## 0x7da PACKET_CZ_CHANGE_GROUP_MASTER
 ----------------------------
 
     struct PACKET_CZ_CHANGE_GROUP_MASTER {
@@ -7394,7 +7528,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long AID
     }
 
-## 0x7db
+## 0x7db PACKET_ZC_HO_PAR_CHANGE
 ----------------------------
 
     struct PACKET_ZC_HO_PAR_CHANGE {
@@ -7403,7 +7537,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ int value
     }
 
-## 0x7dc
+## 0x7dc PACKET_CZ_SEEK_PARTY
 ----------------------------
 
     struct PACKET_CZ_SEEK_PARTY {
@@ -7411,7 +7545,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long Option
     }
 
-## 0x7dd
+## 0x7dd PACKET_ZC_SEEK_PARTY
 ----------------------------
 
     struct PACKET_ZC_SEEK_PARTY {
@@ -7423,7 +7557,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x32 */ unsigned long Option
     }
 
-## 0x7de
+## 0x7de PACKET_CZ_SEEK_PARTY_MEMBER
 ----------------------------
 
     struct PACKET_CZ_SEEK_PARTY_MEMBER {
@@ -7434,7 +7568,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x1a */ unsigned long Option
     }
 
-## 0x7df
+## 0x7df PACKET_ZC_SEEK_PARTY_MEMBER
 ----------------------------
 
     struct PACKET_ZC_SEEK_PARTY_MEMBER {
@@ -7446,7 +7580,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x32 */ unsigned long Option
     }
 
-## 0x7e0
+## 0x7e0 PACKET_ZC_ES_NOTI_MYINFO
 ----------------------------
 
     struct PACKET_ZC_ES_NOTI_MYINFO {
@@ -7455,7 +7589,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ char esname[54]
     }
 
-## 0x7e1
+## 0x7e1 PACKET_ZC_SKILLINFO_UPDATE2
 ----------------------------
 
     struct PACKET_ZC_SKILLINFO_UPDATE2 {
@@ -7468,7 +7602,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xe */ bool upgradable
     }
 
-## 0x7e2
+## 0x7e2 PACKET_ZC_MSG_VALUE
 ----------------------------
 
     struct PACKET_ZC_MSG_VALUE {
@@ -7477,7 +7611,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ int value
     }
 
-## 0x7e3
+## 0x7e3 PACKET_ZC_ITEMLISTWIN_OPEN
 ----------------------------
 
     struct PACKET_ZC_ITEMLISTWIN_OPEN {
@@ -7485,7 +7619,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ long Type
     }
 
-## 0x7e4
+## 0x7e4 PACKET_CZ_ITEMLISTWIN_RES
 ----------------------------
 
     struct PACKET_CZ_ITEMLISTWIN_RES {
@@ -7496,7 +7630,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xc */ unsigned short MaterialList
     }
 
-## 0x7e5
+## 0x7e5 PACKET_CH_ENTER_CHECKBOT
 ----------------------------
 
     struct PACKET_CH_ENTER_CHECKBOT {
@@ -7506,7 +7640,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x8 */ char szStringInfo[...]
     }
 
-## 0x7e6
+## 0x7e6 PACKET_ZC_MSG_SKILL
 ----------------------------
 
     struct PACKET_ZC_MSG_SKILL {
@@ -7515,7 +7649,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ int MSGID
     }
 
-## 0x7e7
+## 0x7e7 PACKET_CH_CHECKBOT
 ----------------------------
 
     struct PACKET_CH_CHECKBOT {
@@ -7525,7 +7659,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x8 */ char szStringInfo[24]
     }
 
-## 0x7e8
+## 0x7e8 PACKET_HC_CHECKBOT
 ----------------------------
 
     struct PACKET_HC_CHECKBOT {
@@ -7534,7 +7668,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ unsigned char img[...]
     }
 
-## 0x7e9
+## 0x7e9 PACKET_HC_CHECKBOT_RESULT
 ----------------------------
 
     struct PACKET_HC_CHECKBOT_RESULT {
@@ -7543,14 +7677,14 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ unsigned char Result
     }
 
-## 0x7ea
+## 0x7ea PACKET_CZ_BATTLE_FIELD_LIST
 ----------------------------
 
     struct PACKET_CZ_BATTLE_FIELD_LIST {
      /* this+0x0 */ short PacketType
     }
 
-## 0x7eb
+## 0x7eb PACKET_ZC_BATTLE_FIELD_LIST
 ----------------------------
 
     struct PACKET_ZC_BATTLE_FIELD_LIST {
@@ -7558,14 +7692,16 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ short Count
      /* this+0x6 */ short ack_type
-     /* this+0x8 */ struct BATTLE_FIELD_INFO InfoList[...] { // Size 62
+     /* this+0x8 */ struct BATTLE_FIELD_INFO InfoList[...] 
+     { 
+        // Size 62
        /* this+0x0 */ unsigned long BFNO
        /* this+0x4 */ char BattleFieldName[56]
        /* this+0x3c */ short JoinTeam
      }
     }
 
-## 0x7ec
+## 0x7ec PACKET_CZ_JOIN_BATTLE_FIELD
 ----------------------------
 
     struct PACKET_CZ_JOIN_BATTLE_FIELD {
@@ -7574,7 +7710,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ short JoinTeam
     }
 
-## 0x7ed
+## 0x7ed PACKET_ZC_JOIN_BATTLE_FIELD
 ----------------------------
 
     struct PACKET_ZC_JOIN_BATTLE_FIELD {
@@ -7584,7 +7720,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x8 */ short Result
     }
 
-## 0x7ee
+## 0x7ee PACKET_CZ_CANCEL_BATTLE_FIELD
 ----------------------------
 
     struct PACKET_CZ_CANCEL_BATTLE_FIELD {
@@ -7592,7 +7728,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long BFNO
     }
 
-## 0x7ef
+## 0x7ef PACKET_ZC_CANCEL_BATTLE_FIELD
 ----------------------------
 
     struct PACKET_ZC_CANCEL_BATTLE_FIELD {
@@ -7601,7 +7737,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ short Result
     }
 
-## 0x7f0
+## 0x7f0 PACKET_CZ_REQ_BATTLE_STATE_MONITOR
 ----------------------------
 
     struct PACKET_CZ_REQ_BATTLE_STATE_MONITOR {
@@ -7610,7 +7746,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ short PowerSwitch
     }
 
-## 0x7f1
+## 0x7f1 PACKET_ZC_ACK_BATTLE_STATE_MONITOR
 ----------------------------
 
     struct PACKET_ZC_ACK_BATTLE_STATE_MONITOR {
@@ -7624,7 +7760,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x10 */ short JoinTeam
     }
 
-## 0x7f2
+## 0x7f2 PACKET_ZC_BATTLE_NOTI_START_STEP
 ----------------------------
 
     struct PACKET_ZC_BATTLE_NOTI_START_STEP {
@@ -7633,7 +7769,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ short Result
     }
 
-## 0x7f3
+## 0x7f3 PACKET_ZC_BATTLE_JOIN_NOTI_DEFER
 ----------------------------
 
     struct PACKET_ZC_BATTLE_JOIN_NOTI_DEFER {
@@ -7641,7 +7777,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long BFNO
     }
 
-## 0x7f4
+## 0x7f4 PACKET_ZC_BATTLE_JOIN_DISABLE_STATE
 ----------------------------
 
     struct PACKET_ZC_BATTLE_JOIN_DISABLE_STATE {
@@ -7649,7 +7785,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ bool Enable
     }
 
-## 0x7f5
+## 0x7f5 PACKET_CZ_GM_FULLSTRIP
 ----------------------------
 
     struct PACKET_CZ_GM_FULLSTRIP {
@@ -7657,7 +7793,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long TargetAID
     }
 
-## 0x7f6
+## 0x7f6 PACKET_ZC_NOTIFY_EXP
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_EXP {
@@ -7668,7 +7804,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xc */ short expType
     }
 
-## 0x7f7
+## 0x7f7 PACKET_ZC_NOTIFY_MOVEENTRY7
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_MOVEENTRY7 {
@@ -7704,7 +7840,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x45 */ unsigned char name[24]
     }
 
-## 0x7f8
+## 0x7f8 PACKET_ZC_NOTIFY_NEWENTRY5
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_NEWENTRY5 {
@@ -7739,7 +7875,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x3e */ unsigned char name[24]
     }
 
-## 0x7f9
+## 0x7f9 PACKET_ZC_NOTIFY_STANDENTRY5
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_STANDENTRY5 {
@@ -7775,7 +7911,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x3f */ unsigned char name[24]
     }
 
-## 0x7fa
+## 0x7fa PACKET_ZC_DELETE_ITEM_FROM_BODY
 ----------------------------
 
     struct PACKET_ZC_DELETE_ITEM_FROM_BODY {
@@ -7785,7 +7921,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ short Count
     }
 
-## 0x7fb
+## 0x7fb PACKET_ZC_USESKILL_ACK2
 ----------------------------
 
     struct PACKET_ZC_USESKILL_ACK2 {
@@ -7800,7 +7936,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x18 */ bool isDisposable
     }
 
-## 0x7fc
+## 0x7fc PACKET_ZC_CHANGE_GROUP_MASTER
 ----------------------------
 
     struct PACKET_ZC_CHANGE_GROUP_MASTER {
@@ -7809,7 +7945,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ unsigned long NewMasterAID
     }
 
-## 0x7fe
+## 0x7fe PACKET_ZC_PLAY_NPC_BGM
 ----------------------------
 
     struct PACKET_ZC_PLAY_NPC_BGM {
@@ -7817,7 +7953,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ char Bgm[24]
     }
 
-## 0x7ff
+## 0x7ff PACKET_ZC_DEFINE_CHECK
 ----------------------------
 
     struct PACKET_ZC_DEFINE_CHECK {
@@ -7826,7 +7962,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ int Result
     }
 
-## 0x800
+## 0x800 PACKET_ZC_PC_PURCHASE_ITEMLIST_FROMMC2
 ----------------------------
 
     struct PACKET_ZC_PC_PURCHASE_ITEMLIST_FROMMC2 {
@@ -7834,7 +7970,9 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ unsigned long AID
      /* this+0x8 */ unsigned long UniqueID
-     /* this+0xc */ struct PURCHASE_ITEM_FROMMC itemList[...] { // Size 22
+     /* this+0xc */ struct PURCHASE_ITEM_FROMMC itemList[...] 
+     { 
+        // Size 22
        /* this+0x0 */ int price
        /* this+0x4 */ short count
        /* this+0x6 */ short index
@@ -7852,7 +7990,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x801
+## 0x801 PACKET_CZ_PC_PURCHASE_ITEMLIST_FROMMC2
 ----------------------------
 
     struct PACKET_CZ_PC_PURCHASE_ITEMLIST_FROMMC2 {
@@ -7860,13 +7998,15 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ unsigned long AID
      /* this+0x8 */ unsigned long UniqueID
-     /* this+0xc */ struct CZ_PURCHASE_ITEM_FROMMC itemList[...] { // Size 4
+     /* this+0xc */ struct CZ_PURCHASE_ITEM_FROMMC itemList[...] 
+     { 
+        // Size 4
        /* this+0x0 */ short count
        /* this+0x2 */ short index
      }
     }
 
-## 0x802
+## 0x802 PACKET_CZ_PARTY_BOOKING_REQ_REGISTER
 ----------------------------
 
     struct PACKET_CZ_PARTY_BOOKING_REQ_REGISTER {
@@ -7878,7 +8018,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x803
+## 0x803 PACKET_ZC_PARTY_BOOKING_ACK_REGISTER
 ----------------------------
 
     struct PACKET_ZC_PARTY_BOOKING_ACK_REGISTER {
@@ -7886,7 +8026,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short Result
     }
 
-## 0x804
+## 0x804 PACKET_CZ_PARTY_BOOKING_REQ_SEARCH
 ----------------------------
 
     struct PACKET_CZ_PARTY_BOOKING_REQ_SEARCH {
@@ -7898,14 +8038,16 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xc */ short ResultCount
     }
 
-## 0x805
+## 0x805 PACKET_ZC_PARTY_BOOKING_ACK_SEARCH
 ----------------------------
 
     struct PACKET_ZC_PARTY_BOOKING_ACK_SEARCH {
      /* this+0x0 */ short PacketType
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ bool IsExistMoreResult
-     /* this+0x5 */ struct PARTY_BOOKING_AD_INFO Info[...] { // Size 48
+     /* this+0x5 */ struct PARTY_BOOKING_AD_INFO Info[...] 
+     { 
+        // Size 48
        /* this+0x0 */ unsigned long Index
        /* this+0x4 */ char CharName[24]
        /* this+0x1c */ long ExpireTime
@@ -7917,14 +8059,14 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x806
+## 0x806 PACKET_CZ_PARTY_BOOKING_REQ_DELETE
 ----------------------------
 
     struct PACKET_CZ_PARTY_BOOKING_REQ_DELETE {
      /* this+0x0 */ short PacketType
     }
 
-## 0x807
+## 0x807 PACKET_ZC_PARTY_BOOKING_ACK_DELETE
 ----------------------------
 
     struct PACKET_ZC_PARTY_BOOKING_ACK_DELETE {
@@ -7932,7 +8074,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short Result
     }
 
-## 0x808
+## 0x808 PACKET_CZ_PARTY_BOOKING_REQ_UPDATE
 ----------------------------
 
     struct PACKET_CZ_PARTY_BOOKING_REQ_UPDATE {
@@ -7940,7 +8082,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short Job[6]
     }
 
-## 0x809
+## 0x809 PACKET_ZC_PARTY_BOOKING_NOTIFY_INSERT
 ----------------------------
 
     struct PACKET_ZC_PARTY_BOOKING_NOTIFY_INSERT {
@@ -7962,7 +8104,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x80a
+## 0x80a PACKET_ZC_PARTY_BOOKING_NOTIFY_UPDATE
 ----------------------------
 
     struct PACKET_ZC_PARTY_BOOKING_NOTIFY_UPDATE {
@@ -7976,7 +8118,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x10 */ short Job6
     }
 
-## 0x80b
+## 0x80b PACKET_ZC_PARTY_BOOKING_NOTIFY_DELETE
 ----------------------------
 
     struct PACKET_ZC_PARTY_BOOKING_NOTIFY_DELETE {
@@ -7984,14 +8126,14 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long Index
     }
 
-## 0x80c
+## 0x80c PACKET_CZ_SIMPLE_CASH_BTNSHOW
 ----------------------------
 
     struct PACKET_CZ_SIMPLE_CASH_BTNSHOW {
      /* this+0x0 */ short PacketType
     }
 
-## 0x80d
+## 0x80d PACKET_ZC_SIMPLE_CASH_BTNSHOW
 ----------------------------
 
     struct PACKET_ZC_SIMPLE_CASH_BTNSHOW {
@@ -7999,7 +8141,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ bool show
     }
 
-## 0x80e
+## 0x80e PACKET_ZC_NOTIFY_HP_TO_GROUPM_R2
 ----------------------------
 
     struct PACKET_ZC_NOTIFY_HP_TO_GROUPM_R2 {
@@ -8009,7 +8151,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xa */ int maxhp
     }
 
-## 0x80f
+## 0x80f PACKET_ZC_ADD_EXCHANGE_ITEM2
 ----------------------------
 
     struct PACKET_ZC_ADD_EXCHANGE_ITEM2 {
@@ -8028,7 +8170,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x810
+## 0x810 PACKET_ZC_OPEN_BUYING_STORE
 ----------------------------
 
     struct PACKET_ZC_OPEN_BUYING_STORE {
@@ -8036,7 +8178,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned char count
     }
 
-## 0x811
+## 0x811 PACKET_CZ_REQ_OPEN_BUYING_STORE
 ----------------------------
 
     struct PACKET_CZ_REQ_OPEN_BUYING_STORE {
@@ -8045,14 +8187,16 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ unsigned long LimitZeny
      /* this+0x8 */ unsigned char result
      /* this+0x9 */ char storeName[80]
-     /* this+0x59 */ struct PRODUCTINFO_IN_BUYING_STORE ItemList[...] { // Size 8
+     /* this+0x59 */ struct PRODUCTINFO_IN_BUYING_STORE ItemList[...] 
+     { 
+        // Size 8
        /* this+0x0 */ unsigned short ITID
        /* this+0x2 */ short count
        /* this+0x4 */ int price
      }
     }
 
-## 0x812
+## 0x812 PACKET_ZC_FAILED_OPEN_BUYING_STORE_TO_BUYER
 ----------------------------
 
     struct PACKET_ZC_FAILED_OPEN_BUYING_STORE_TO_BUYER {
@@ -8061,7 +8205,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ int total_weight
     }
 
-## 0x813
+## 0x813 PACKET_ZC_MYITEMLIST_BUYING_STORE
 ----------------------------
 
     struct PACKET_ZC_MYITEMLIST_BUYING_STORE {
@@ -8069,7 +8213,9 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ unsigned long AID
      /* this+0x8 */ int limitZeny
-     /* this+0xc */ struct BUYING_STORE_ITEMLIST ItemList[...] { // Size 9
+     /* this+0xc */ struct BUYING_STORE_ITEMLIST ItemList[...] 
+     { 
+        // Size 9
        /* this+0x0 */ int price
        /* this+0x4 */ short count
        /* this+0x6 */ unsigned char type
@@ -8077,7 +8223,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x814
+## 0x814 PACKET_ZC_BUYING_STORE_ENTRY
 ----------------------------
 
     struct PACKET_ZC_BUYING_STORE_ENTRY {
@@ -8086,14 +8232,14 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ char storeName[80]
     }
 
-## 0x815
+## 0x815 PACKET_CZ_REQ_CLOSE_BUYING_STORE
 ----------------------------
 
     struct PACKET_CZ_REQ_CLOSE_BUYING_STORE {
      /* this+0x0 */ short PacketType
     }
 
-## 0x816
+## 0x816 PACKET_ZC_DISAPPEAR_BUYING_STORE_ENTRY
 ----------------------------
 
     struct PACKET_ZC_DISAPPEAR_BUYING_STORE_ENTRY {
@@ -8101,7 +8247,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long makerAID
     }
 
-## 0x817
+## 0x817 PACKET_CZ_REQ_CLICK_TO_BUYING_STORE
 ----------------------------
 
     struct PACKET_CZ_REQ_CLICK_TO_BUYING_STORE {
@@ -8109,7 +8255,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long makerAID
     }
 
-## 0x818
+## 0x818 PACKET_ZC_ACK_ITEMLIST_BUYING_STORE
 ----------------------------
 
     struct PACKET_ZC_ACK_ITEMLIST_BUYING_STORE {
@@ -8118,7 +8264,9 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ unsigned long makerAID
      /* this+0x8 */ unsigned long StoreID
      /* this+0xc */ int limitZeny
-     /* this+0x10 */ struct BUYING_STORE_ITEMLIST ItemList[...] { // Size 9
+     /* this+0x10 */ struct BUYING_STORE_ITEMLIST ItemList[...] 
+     { 
+        // Size 9
        /* this+0x0 */ int price
        /* this+0x4 */ short count
        /* this+0x6 */ unsigned char type
@@ -8126,7 +8274,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x819
+## 0x819 PACKET_CZ_REQ_TRADE_BUYING_STORE
 ----------------------------
 
     struct PACKET_CZ_REQ_TRADE_BUYING_STORE {
@@ -8134,14 +8282,16 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short PacketLength
      /* this+0x4 */ unsigned long makerAID
      /* this+0x8 */ unsigned long StoreID
-     /* this+0xc */ struct TRADE_ITEM_BUYING_STORE ItemList[...] { // Size 6
+     /* this+0xc */ struct TRADE_ITEM_BUYING_STORE ItemList[...] 
+     { 
+        // Size 6
        /* this+0x0 */ unsigned short index
        /* this+0x2 */ unsigned short ITID
        /* this+0x4 */ short count
      }
     }
 
-## 0x81a
+## 0x81a PACKET_ZC_FAILED_TRADE_BUYING_STORE_TO_BUYER
 ----------------------------
 
     struct PACKET_ZC_FAILED_TRADE_BUYING_STORE_TO_BUYER {
@@ -8149,7 +8299,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ short Result
     }
 
-## 0x81b
+## 0x81b PACKET_ZC_UPDATE_ITEM_FROM_BUYING_STORE
 ----------------------------
 
     struct PACKET_ZC_UPDATE_ITEM_FROM_BUYING_STORE {
@@ -8159,7 +8309,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ int limitZeny
     }
 
-## 0x81c
+## 0x81c PACKET_ZC_ITEM_DELETE_BUYING_STORE
 ----------------------------
 
     struct PACKET_ZC_ITEM_DELETE_BUYING_STORE {
@@ -8169,7 +8319,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ int zeny
     }
 
-## 0x81d
+## 0x81d PACKET_ZC_EL_INIT
 ----------------------------
 
     struct PACKET_ZC_EL_INIT {
@@ -8181,7 +8331,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x12 */ int maxSP
     }
 
-## 0x81e
+## 0x81e PACKET_ZC_EL_PAR_CHANGE
 ----------------------------
 
     struct PACKET_ZC_EL_PAR_CHANGE {
@@ -8190,7 +8340,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ int value
     }
 
-## 0x81f
+## 0x81f PACKET_ZC_BROADCAST4
 ----------------------------
 
     struct PACKET_ZC_BROADCAST4 {
@@ -8201,7 +8351,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x9 */ char msg[...]
     }
 
-## 0x820
+## 0x820 PACKET_ZC_COSTUME_SPRITE_CHANGE
 ----------------------------
 
     struct PACKET_ZC_COSTUME_SPRITE_CHANGE {
@@ -8211,14 +8361,14 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x7 */ int value
     }
 
-## 0x821
+## 0x821 PACKET_AC_OTP_USER
 ----------------------------
 
     struct PACKET_AC_OTP_USER {
      /* this+0x0 */ short PacketType
     }
 
-## 0x822
+## 0x822 PACKET_CA_OTP_AUTH_REQ
 ----------------------------
 
     struct PACKET_CA_OTP_AUTH_REQ {
@@ -8226,7 +8376,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ char OTPCode[7]
     }
 
-## 0x823
+## 0x823 PACKET_AC_OTP_AUTH_ACK
 ----------------------------
 
     struct PACKET_AC_OTP_AUTH_ACK {
@@ -8235,7 +8385,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ unsigned short LoginResult
     }
 
-## 0x824
+## 0x824 PACKET_ZC_FAILED_TRADE_BUYING_STORE_TO_SELLER
 ----------------------------
 
     struct PACKET_ZC_FAILED_TRADE_BUYING_STORE_TO_SELLER {
@@ -8244,7 +8394,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ unsigned short ITID
     }
 
-## 0x825a
+## 0x825a PACKET_CA_SSO_LOGIN_REQa
 ------------------------------
 
     struct PACKET_CA_SSO_LOGIN_REQa {
@@ -8258,7 +8408,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x41 */ char t1[...]
     }
 
-## 0x825
+## 0x825 PACKET_CA_SSO_LOGIN_REQ
 ----------------------------
 
     struct PACKET_CA_SSO_LOGIN_REQ {
@@ -8273,7 +8423,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x5c */ char t1[...]
     }
 
-## 0x826
+## 0x826 PACKET_AC_SSO_LOGIN_ACK
 ----------------------------
 
     struct PACKET_AC_SSO_LOGIN_ACK {
@@ -8281,7 +8431,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned short Result
     }
 
-## 0x827
+## 0x827 PACKET_CH_DELETE_CHAR3_RESERVED
 ----------------------------
 
     struct PACKET_CH_DELETE_CHAR3_RESERVED {
@@ -8289,7 +8439,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long GID
     }
 
-## 0x828
+## 0x828 PACKET_HC_DELETE_CHAR3_RESERVED
 ----------------------------
 
     struct PACKET_HC_DELETE_CHAR3_RESERVED {
@@ -8299,7 +8449,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xa */ long DeleteReservedDate
     }
 
-## 0x829
+## 0x829 PACKET_CH_DELETE_CHAR3
 ----------------------------
 
     struct PACKET_CH_DELETE_CHAR3 {
@@ -8308,7 +8458,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ char Birth[6]
     }
 
-## 0x82a
+## 0x82a PACKET_HC_DELETE_CHAR3
 ----------------------------
 
     struct PACKET_HC_DELETE_CHAR3 {
@@ -8317,7 +8467,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ int Result
     }
 
-## 0x82b
+## 0x82b PACKET_CH_DELETE_CHAR3_CANCEL
 ----------------------------
 
     struct PACKET_CH_DELETE_CHAR3_CANCEL {
@@ -8325,7 +8475,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned long GID
     }
 
-## 0x82c
+## 0x82c PACKET_HC_DELETE_CHAR3_CANCEL
 ----------------------------
 
     struct PACKET_HC_DELETE_CHAR3_CANCEL {
@@ -8334,7 +8484,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ int Result
     }
 
-## 0x835
+## 0x835 PACKET_CZ_SEARCH_STORE_INFO
 ----------------------------
 
     struct PACKET_CZ_SEARCH_STORE_INFO {
@@ -8347,7 +8497,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xe */ unsigned char CardIDListSize
     }
 
-## 0x836
+## 0x836 PACKET_ZC_SEARCH_STORE_INFO_ACK
 ----------------------------
 
     struct PACKET_ZC_SEARCH_STORE_INFO_ACK {
@@ -8356,7 +8506,9 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ bool IsFirstPage
      /* this+0x5 */ bool IsNexPage
      /* this+0x6 */ unsigned char RemainedSearchCnt
-     /* this+0x7 */ struct ResultItemInfo SSI_List[...] { // Size 106
+     /* this+0x7 */ struct ResultItemInfo SSI_List[...] 
+     { 
+        // Size 106
        /* this+0x0 */ unsigned int SSI_ID
        /* this+0x4 */ unsigned int AID
        /* this+0x8 */ char StoreName[80]
@@ -8372,7 +8524,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      }
     }
 
-## 0x837
+## 0x837 PACKET_ZC_SEARCH_STORE_INFO_FAILED
 ----------------------------
 
     struct PACKET_ZC_SEARCH_STORE_INFO_FAILED {
@@ -8380,14 +8532,14 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x2 */ unsigned char Reason
     }
 
-## 0x838
+## 0x838 PACKET_CZ_SEARCH_STORE_INFO_NEXT_PAGE
 ----------------------------
 
     struct PACKET_CZ_SEARCH_STORE_INFO_NEXT_PAGE {
      /* this+0x0 */ short PacketType
     }
 
-## 0x839
+## 0x839 PACKET_ZC_ACK_BAN_GUILD_SSO
 ----------------------------
 
     struct PACKET_ZC_ACK_BAN_GUILD_SSO {
@@ -8396,7 +8548,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x1a */ char reasonDesc[40]
     }
 
-## 0x83a
+## 0x83a PACKET_ZC_OPEN_SEARCH_STORE_INFO
 ----------------------------
 
     struct PACKET_ZC_OPEN_SEARCH_STORE_INFO {
@@ -8405,14 +8557,14 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ unsigned char SearchCntMax
     }
 
-## 0x83b
+## 0x83b PACKET_CZ_CLOSE_SEARCH_STORE_INFO
 ----------------------------
 
     struct PACKET_CZ_CLOSE_SEARCH_STORE_INFO {
      /* this+0x0 */ short PacketType
     }
 
-## 0x83c
+## 0x83c PACKET_CZ_SSILIST_ITEM_CLICK
 ----------------------------
 
     struct PACKET_CZ_SSILIST_ITEM_CLICK {
@@ -8422,7 +8574,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0xa */ unsigned short ITID
     }
 
-## 0x83d
+## 0x83d PACKET_ZC_SSILIST_ITEM_CLICK_ACK
 ----------------------------
 
     struct PACKET_ZC_SSILIST_ITEM_CLICK_ACK {
@@ -8431,7 +8583,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x4 */ short y
     }
 
-## 0x83e
+## 0x83e PACKET_AC_REFUSE_LOGIN_R2
 ----------------------------
 
     struct PACKET_AC_REFUSE_LOGIN_R2 {
@@ -8440,7 +8592,7 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x6 */ char blockDate[20]
     }
 
-## 0x841
+## 0x841 PACKET_CH_SELECT_ACCESSIBLE_MAPNAME
 ----------------------------
 
     struct PACKET_CH_SELECT_ACCESSIBLE_MAPNAME {
@@ -8449,4 +8601,3 @@ struct UNUSED\_PACKET\_CZ\_MER\_UPGRADE\_SKILLLEVEL {
      /* this+0x3 */ unsigned char mapListNum
     }
 
-=====================
