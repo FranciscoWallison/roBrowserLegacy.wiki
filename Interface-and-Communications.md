@@ -1,6 +1,6 @@
-[From Rathena Doc](https://github.com/rathena/rathena/blob/master/doc/source_doc.txt)
+# [From Rathena Doc](https://github.com/rathena/rathena/blob/master/doc/source_doc.txt)
 
-# We have 3 types of communication:
+## We have 3 types of communication:
 
  ### 1. serv <=> serv  (AH,HA,HZ,ZH)
 ------------------------------------
