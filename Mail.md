@@ -1,4 +1,4 @@
-# **ZC** - Abre a janela do mail
+# **ZC** - Recebe o aviso para abrir a janela do mail
 `ZC_MAIL_WINDOWS`
 _____________________________________________________________________
 # **CZ** - Faz pedido da lista do mail
