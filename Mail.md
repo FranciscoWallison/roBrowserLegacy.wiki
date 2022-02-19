@@ -7,15 +7,7 @@ _____________________________________________________________________
 # **ZC** - Recebe a listagem dos mail
 `ZC_MAIL_REQ_GET_LIST`
 
-**read**
-
-`{`
-
-`MailNumber: int,`
-
- `mailList: Array(0)`
-
-`}`
+**read** = `{MailNumber: int,mailList: Array(0)}`
 _____________________________________________________________________
 
 
