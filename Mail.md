@@ -1,5 +1,5 @@
 # Iniciando mail
-## 1 - Caixa de entrada(Inbox)
+## :page_facing_up: 1 - Caixa de entrada(Inbox)
 ### 1. Iniciando com "Abrindo janela de listagem de mail"
 > #### **ZC** - Recebe o aviso para abrir a janela do mail
 > `ZC_MAIL_WINDOWS`
@@ -15,8 +15,8 @@
 > #### **CZ** - Solicitação para redefinir o item de correio e/ou Zeny
 > `CZ_MAIL_RESET_ITEM`
 
-## 2 - Escrever(Write)
-### 1. Adicionando um item
+## :page_facing_up: 2 - Escrever(Write)
+### 1. Adicionando um item no Email
 > #### **CZ** - Solicitação para adicionar um item ou Zeny ao e-mail
 > `CZ_MAIL_ADD_ITEM`
 > **index**, **count**
