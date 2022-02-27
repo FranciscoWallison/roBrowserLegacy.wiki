@@ -30,7 +30,6 @@
 
 [BtnSend]: CZ_MAIL_SEND
 [BtnSend]: ZC_MAIL_REQ_SEND
-
 [BtnCancel]: CZ_MAIL_RESET_ITEM
 [Btn-Inbox]: CZ_MAIL_GET_LIST
 [Btn-Inbox]: ZC_MAIL_REQ_GET_LIST
