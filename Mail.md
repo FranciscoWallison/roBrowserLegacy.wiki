@@ -39,6 +39,6 @@
 [OpenEmail]: ZC_MAIL_REQ_OPEN
 [OpenEmail]: CZ_MAIL_GET_LIST
 [OpenEmail]: ZC_MAIL_REQ_GET_LIST
-[OpenEmail] ??:?? ZC_MAIL_RECEIVE
+[OpenEmail]: ZC_MAIL_RECEIVE
 
 
