@@ -45,4 +45,15 @@
 [DeleteEmail]: ZC_ACK_MAIL_DELETE ZC_ACK_DELETE_MAIL
 [DeleteEmail]: ZC_MAIL_REQ_GET_LIST
 
+[ReturnEmail]: CZ_REQ_MAIL_RETURN
+[ReturnEmail]: ZC_MAIL_RECEIVE
+[ReturnEmail]: ZC_ACK_MAIL_RETURN
+[ReturnEmail]: CZ_MAIL_GET_LIST
+[ReturnEmail]: CZ_MAIL_GET_LIST
+[ReturnEmail]: ZC_MAIL_REQ_GET_LIST
+
+[GetItemMail]: CZ_MAIL_GET_ITEM
+[GetItemMail]: ZC_MAIL_REQ_GET_ITEM
+
+
 
