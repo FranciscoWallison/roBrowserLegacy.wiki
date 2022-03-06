@@ -31,7 +31,7 @@ Run
 ```js
  chunk_split_hexadecimal('ÀÌÆÑÆ®')
 ```
-Result
+Expected outcome
 
 ![image](https://user-images.githubusercontent.com/19413241/156925547-bf4a0526-e867-4aa5-b898-10e89f631803.png)
 
