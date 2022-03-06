@@ -25,7 +25,8 @@ function chunk_split_hexadecimal(str) {
     alert(finalValue);
 }
 ```
-Example: 
+Example:
+
 Run
 
 ```js
