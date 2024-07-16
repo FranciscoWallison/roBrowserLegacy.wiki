@@ -12,15 +12,24 @@ require.config({
     }
 });
 
-require(['three'], function(THREE) {
-    window.THREE = THREE; // Make THREE global for FBXLoader
-
-    require(['FBXLoader'], function() {
-        console.log('Three.js and FBXLoader loaded');
-        
-        var FBXLoader = new THREE.FBXLoader();
-        
-        console.log(THREE, FBXLoader);
-    });
+define(['require'], function(require) {
+    return {
+        loadTHREE: function() {
+            return new Promise((resolve) => {
+                require(['three'], function(THREE) {
+                    window.THREE = THREE; // Make THREE global for FBXLoader
+                    resolve(THREE);
+                });
+            });
+        },
+        loadFBXLoader: function() {
+            return new Promise((resolve) => {
+                require(['FBXLoader'], function() {
+                    resolve(new THREE.FBXLoader());
+                });
+            });
+        }
+    };
 });
+
 ```
