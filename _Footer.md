@@ -33,5 +33,7 @@
 16. **EntityView.js**: Pode gerenciar a lógica relacionada à visão ou percepção das entidades, como campo de visão e detecção de outras entidades.
 
 17. **EntityWalk.js**: Provavelmente contém lógica específica para o movimento das entidades, como algoritmos de caminhada, pathfinding e controle de velocidade.
+Lida principalmente com o movimento das entidades, incluindo lógica para andar em terrenos não caminháveis e cálculo de posições de overshoot. Ele também define a estrutura WalkStructure e várias funções relacionadas ao movimento.
+
 
 Se precisar de uma análise mais detalhada de algum arquivo específico ou quiser ver o código de um desses arquivos, é só me avisar!
